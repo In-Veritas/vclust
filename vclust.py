@@ -33,6 +33,7 @@ BIN_KMERDB = BIN_DIR / 'kmer-db'
 BIN_LZANI = BIN_DIR / 'lz-ani'
 BIN_CLUSTY = BIN_DIR / 'clusty'
 BIN_MFASTA = BIN_DIR / 'mfasta-tool'
+BIN_BENDPF = BIN_DIR / 'kmer-db-bend'
 
 # LZ-ANI output columns
 ALIGN_FIELDS = [
@@ -256,6 +257,15 @@ def get_parser() -> argparse.ArgumentParser:
         'reported. This option reduces RAM usage and speeds up processing '
         '(affects sensitivity). By default, all sequences that pass the '
         'prefilter are reported [%(default)s]'
+    )
+    prefilter_parser.add_argument(
+        '--engine',
+        metavar='<str>',
+        choices=['kmer-db', 'bend'],
+        default='kmer-db',
+        help='Prefilter implementation: kmer-db (Kmer-db build + all2all + '
+        'distance) or bend (a single-pass Bend implementation with '
+        'byte-identical output; multi-FASTA input only) [%(default)s]'
     )
     add_threads_argument(prefilter_parser)
     add_verbosity_argument(prefilter_parser)
@@ -733,6 +743,9 @@ def validate_args_prefilter(args, parser) -> argparse.Namespace:
     if args.batch_size and args.input_path.is_dir():
         parser.error('--batch-size only handles a multi-fasta file'
             ', not a directory.')
+    if args.engine == 'bend' and args.input_path.is_dir():
+        parser.error('--engine bend only handles a multi-fasta file'
+            ', not a directory.')
     return args
 
 
@@ -962,6 +975,47 @@ def cmd_kmerdb_build(
     if is_multisample_fasta:
         cmd.insert(2, '-multisample-fasta')
     return cmd
+
+
+def _decimal_arg(value: float) -> str:
+    """Formats a float as the plain decimal of its shortest repr (no exponent),
+    so that both engines parse the same number."""
+    import decimal
+    return format(decimal.Decimal(repr(float(value))), 'f')
+
+
+def cmd_bend_prefilter(
+        input_fasta: pathlib.Path,
+        output_path: pathlib.Path,
+        kmer_size: int,
+        min_kmers: int,
+        min_ident: float,
+        batch_size: int,
+        kmers_fraction: float,
+        max_seqs: int,
+        num_threads: int,
+        bin_path: pathlib.Path = BIN_BENDPF
+    ) -> typing.List[str]:
+    """Builds the command for the Bend prefilter (kmer-db-bend).
+
+    One process replaces `kmer-db build`, `all2all-sp`/`all2all-parts` and
+    `distance`, and writes the same sparse distance file byte for byte.
+
+    Returns:
+        list: The constructed command as a list of strings.
+    """
+    return [
+        f'{bin_path}',
+        '-i', f'{input_fasta}',
+        '-o', f'{output_path}',
+        '-k', f'{kmer_size}',
+        '--min-kmers', f'{min_kmers}',
+        '--min-ident', _decimal_arg(min_ident),
+        '--batch-size', f'{batch_size}',
+        '--kmers-fraction', _decimal_arg(kmers_fraction),
+        '--max-seqs', f'{max_seqs}',
+        '+RTS', '--threads', f'{num_threads}', '-RTS',
+    ]
 
 
 def cmd_kmerdb_all2all(
@@ -1391,9 +1445,11 @@ def handle_prefilter(args, parser, logger) -> None:
             Logger instance for logging messages.
 
     """
-    validate_binary(BIN_KMERDB)
     args = validate_args_prefilter(args, parser)
     args = validate_args_fasta_input(args, parser)
+    if args.engine == 'bend':
+        return handle_prefilter_bend(args, parser, logger)
+    validate_binary(BIN_KMERDB)
 
     out_dir = args.output_path.parent
 
@@ -1469,6 +1525,33 @@ def handle_prefilter(args, parser, logger) -> None:
             num_threads=args.num_threads,
         )
         run(cmd, args.verbosity_level, logger)    
+
+
+def handle_prefilter_bend(args, parser, logger) -> None:
+    """Runs the Bend prefilter on a multi-FASTA file (gzip is decompressed
+    to a temporary file first, since the Bend reader takes plain FASTA)."""
+    validate_binary(BIN_BENDPF)
+    input_path = args.input_path
+    with tempfile.TemporaryDirectory(dir=args.output_path.parent) as temp_dir:
+        if input_path.suffix == '.gz':
+            import gzip
+            plain = pathlib.Path(temp_dir) / input_path.stem
+            logger.info(f'Decompressing {input_path} to {plain}')
+            with gzip.open(input_path, 'rb') as ih, open(plain, 'wb') as oh:
+                shutil.copyfileobj(ih, oh)
+            input_path = plain
+        cmd = cmd_bend_prefilter(
+            input_fasta=input_path,
+            output_path=args.output_path,
+            kmer_size=args.k,
+            min_kmers=args.min_kmers,
+            min_ident=args.min_ident,
+            batch_size=args.batch_size,
+            kmers_fraction=args.kmers_fraction,
+            max_seqs=args.max_seqs,
+            num_threads=args.num_threads,
+        )
+        run(cmd, args.verbosity_level, logger)
 
 
 def handle_align(args, parser, logger) -> None:

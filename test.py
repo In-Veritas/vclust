@@ -720,3 +720,45 @@ def test_cluster_algorithm_leiden(test_dir, params):
     assert p.stderr == None
     assert out_file.exists()
     assert out_file.stat().st_size
+
+@pytest.mark.parametrize('input,params',[
+    (FASTA_FILE, []),
+    (FASTAGZ_FILE, []),
+    (FASTA_FILE, ['--batch-size', '4']),
+    (FASTA_FILE, ['--kmers-fraction', '0.2']),
+    (FASTA_FILE, ['--max-seqs', '2']),
+    (FASTA_FILE, ['-k', '20']),
+    (FASTA_FILE, ['-k', '15', '--kmers-fraction', '0.5']),
+    (FASTA_FILE, ['--min-kmers', '1', '--min-ident', '0']),
+    (FASTA_FILE, ['--min-ident', '0.95', '--max-seqs', '1']),
+])
+def test_prefilter_engine_bend_identical(test_dir, input, params):
+    """The Bend engine writes the same file as the Kmer-db engine."""
+    outputs = []
+    for engine in ['kmer-db', 'bend']:
+        out_file = test_dir.joinpath(f'filter.{engine}.txt')
+        cmd = [
+            f'{VCLUST.resolve()}', 'prefilter',
+            '-i', f'{input}', '-o', f'{out_file}', '-v', '0',
+            '--engine', engine,
+        ]
+        cmd.extend(params)
+        p = subprocess.run(cmd,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True)
+        assert p.returncode == 0, p.stderr
+        assert not p.stderr
+        outputs.append(out_file.read_bytes())
+    assert outputs[0] and outputs[0] == outputs[1]
+
+
+def test_prefilter_engine_bend_rejects_directory(test_dir):
+    cmd = [
+        f'{VCLUST.resolve()}', 'prefilter',
+        '-i', f'{FASTA_DIR}', '-o', f'{test_dir / "filter.txt"}',
+        '--engine', 'bend',
+    ]
+    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    assert p.returncode == 2
+    assert '--engine bend only handles a multi-fasta file' in p.stderr

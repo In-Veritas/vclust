@@ -13,15 +13,18 @@ prep:
 	cd 3rd_party/lz-ani && $(MAKE) -j 
 	cd 3rd_party/clusty && $(MAKE) -j 
 	cd 3rd_party/ref-utils && $(MAKE) -j 
+	cd 3rd_party/bend-prefilter && $(MAKE)
 	mkdir -p bin
 	cp 3rd_party/kmer-db/bin/kmer-db ./bin/
 	cp 3rd_party/lz-ani/bin/lz-ani ./bin/
 	cp 3rd_party/clusty/bin/clusty ./bin/
 	cp 3rd_party/ref-utils/bin/mfasta-tool ./bin/
+	cp 3rd_party/bend-prefilter/bin/kmer-db-bend ./bin/
 	
 clean:
 	cd 3rd_party/kmer-db && $(MAKE) clean
 	cd 3rd_party/lz-ani && $(MAKE) clean
 	cd 3rd_party/clusty && $(MAKE) clean
 	cd 3rd_party/ref-utils && $(MAKE) clean
+	cd 3rd_party/bend-prefilter && $(MAKE) clean
 	rm bin/*
