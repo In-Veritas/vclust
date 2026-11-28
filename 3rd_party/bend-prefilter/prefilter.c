@@ -344,348 +344,405 @@ typedef struct { u8 ar, hot; u16 spine; } Cid;
 #define CID_pf_fasta_Parsed 20
 #define CID_pf_fasta_RawNil 21
 #define CID_pf_fasta_RawCon 22
-#define CID_pf_fasta_PT 23
+#define CID_pf_fasta_FA 23
 #define CID_RSum 24
 #define CID_pf_fasta_Raw 25
-#define CID_pf_fasta_PS 26
-#define CID_pf_core_Cfg 27
-#define CID_pf_num_DV 28
-#define CID_pf_num_Thr 29
-#define CID_pf_num_Dec 30
-#define CID_Run 31
-#define CID_pf_core_STNil 32
-#define CID_pf_core_STLeaf 33
-#define CID_pf_core_STNode 34
-#define CID_pf_core_LY 35
-#define CID_pf_fasta_SegNil 36
-#define CID_pf_fasta_SegCon 37
-#define CID_pf_num_W2 38
-#define CID_pf_num_DVal 39
-#define CID_pf_num_DS 40
-#define CID_pf_core_FP 41
-#define CID_pf_core_SLNil 42
-#define CID_pf_core_SLCon 43
-#define CID_WA 44
-#define CID_pf_core_PR 45
-#define CID_pf_num_QR 46
-#define CID_pf_num_G6 47
-#define CID_WF 48
-#define CID_pf_core_RB 49
-#define CID_pf_core_BS 50
-#define CID_pf_core_DTNil 51
-#define CID_pf_core_DTLeaf 52
-#define CID_pf_core_DTNode 53
-#define CID_pf_core_BR 54
-#define CID_pf_core_BTNil 55
-#define CID_pf_core_BTLeaf 56
-#define CID_pf_core_BTNode 57
-#define CID_pf_num_FS 58
-#define CID_pf_num_W3 59
-#define CID_pf_core_HT 60
-#define CID_pf_core_RTNil 61
-#define CID_pf_core_RTLeaf 62
-#define CID_pf_core_RTNode 63
-#define CID_pf_core_BNil 64
-#define CID_pf_core_BCon 65
-#define CID_pf_core_SW 66
-#define CID_pf_core_CS 67
-#define CID_pf_core_CO 68
-#define CID_pf_core_GONil 69
-#define CID_pf_core_GOLeaf 70
-#define CID_pf_core_GONode 71
-#define CID_pf_core_GTNil 72
-#define CID_pf_core_GTLeaf 73
-#define CID_pf_core_GTNode 74
-#define CID_pf_core_GNil 75
-#define CID_pf_core_GCon 76
-#define CID_pf_core_BLNil 77
-#define CID_pf_core_BLCon 78
-#define CID_pf_core_PF 79
-#define CID_pf_core_Blk 80
-#define CID_pf_core_XS 81
-#define CID_pf_core_GOut 82
-#define CID_pf_sel_SE 83
-#define CID_pf_core_CX 84
-#define CID_pf_core_SS 85
-#define CID_pf_core_AD 86
-#define CID_pf_core_WW 87
-#define CID_pf_core_FO 88
-#define CID_pf_core_EF 89
-#define CID_pf_core_HX 90
-#define CID_pf_sel_RA 91
-#define CID_pf_core_AP 92
-#define CID_pf_core_CC 93
-#define CID_pf_core_RC 94
-#define CID_pf_core_RS 95
-#define CID_pf_core_SC 96
-#define CID_pf_core_GE 97
-#define CID_pf_core_RS2 98
-#define CID_pf_core_SB 99
-#define CID_pf_core_FR 100
-#define CID_pf_core_SN 101
-#define CID_pf_sel_RO 102
-#define CID_pf_core_HP 103
-#define CID_pf_sel_RW 104
-#define CID_pf_core_IS 105
-#define CID_pf_sel_EO 106
-#define CID_pf_core_R4A 107
-#define CID_pf_core_RH 108
-#define CID_pf_sel_TS 109
-#define CID_pf_num_Ani 110
-#define CID_pf_sel_SH 111
-#define CID_pf_core_EM 112
-#define CID_IO_args 113
-#define CID_IO_print_err 114
-#define CID_File_open 115
-#define CID_File_close 116
-#define CID_File_read_bytes 117
-#define CID_IO_get_env 118
-#define CID_File_write_bytes 119
-#define CID_IO_now 120
+#define CID_pf_fasta_PLNil 26
+#define CID_pf_fasta_PLCon 27
+#define CID_pf_fasta_RB 28
+#define CID_pf_fasta_Pc 29
+#define CID_pf_core_Cfg 30
+#define CID_pf_num_DV 31
+#define CID_pf_num_Thr 32
+#define CID_pf_num_Dec 33
+#define CID_Run 34
+#define CID_pf_core_STNil 35
+#define CID_pf_core_STLeaf 36
+#define CID_pf_core_STNode 37
+#define CID_pf_core_LY 38
+#define CID_pf_fasta_SegNil 39
+#define CID_pf_fasta_SegCon 40
+#define CID_pf_num_W2 41
+#define CID_pf_num_DVal 42
+#define CID_pf_num_DS 43
+#define CID_pf_core_FP 44
+#define CID_pf_core_SLNil 45
+#define CID_pf_core_SLCon 46
+#define CID_WA 47
+#define CID_pf_core_PR 48
+#define CID_pf_fasta_CTNil 49
+#define CID_pf_fasta_CTLeaf 50
+#define CID_pf_fasta_CTNode 51
+#define CID_pf_fasta_PT 52
+#define CID_pf_num_QR 53
+#define CID_pf_num_G6 54
+#define CID_WF 55
+#define CID_pf_core_RB 56
+#define CID_pf_core_BS 57
+#define CID_pf_core_DTNil 58
+#define CID_pf_core_DTLeaf 59
+#define CID_pf_core_DTNode 60
+#define CID_pf_core_BR 61
+#define CID_pf_core_BTNil 62
+#define CID_pf_core_BTLeaf 63
+#define CID_pf_core_BTNode 64
+#define CID_pf_fasta_CONil 65
+#define CID_pf_fasta_COLeaf 66
+#define CID_pf_fasta_CONode 67
+#define CID_pf_fasta_PS 68
+#define CID_pf_num_FS 69
+#define CID_pf_num_W3 70
+#define CID_pf_core_HT 71
+#define CID_pf_core_RTNil 72
+#define CID_pf_core_RTLeaf 73
+#define CID_pf_core_RTNode 74
+#define CID_pf_core_BNil 75
+#define CID_pf_core_BCon 76
+#define CID_pf_core_SW 77
+#define CID_pf_core_CS 78
+#define CID_pf_fasta_CR 79
+#define CID_pf_core_CO 80
+#define CID_pf_core_GONil 81
+#define CID_pf_core_GOLeaf 82
+#define CID_pf_core_GONode 83
+#define CID_pf_core_GTNil 84
+#define CID_pf_core_GTLeaf 85
+#define CID_pf_core_GTNode 86
+#define CID_pf_core_GNil 87
+#define CID_pf_core_GCon 88
+#define CID_pf_core_BLNil 89
+#define CID_pf_core_BLCon 90
+#define CID_pf_core_PF 91
+#define CID_pf_core_Blk 92
+#define CID_pf_core_XS 93
+#define CID_pf_fasta_SP 94
+#define CID_pf_core_GOut 95
+#define CID_pf_sel_SE 96
+#define CID_pf_core_CX 97
+#define CID_pf_core_SS 98
+#define CID_pf_core_AD 99
+#define CID_pf_core_WW 100
+#define CID_pf_core_FO 101
+#define CID_pf_core_EF 102
+#define CID_pf_core_HX 103
+#define CID_pf_sel_RA 104
+#define CID_pf_core_AP 105
+#define CID_pf_core_CC 106
+#define CID_pf_core_RC 107
+#define CID_pf_core_RS 108
+#define CID_pf_core_SC 109
+#define CID_pf_core_GE 110
+#define CID_pf_core_RS2 111
+#define CID_pf_core_SB 112
+#define CID_pf_core_FR 113
+#define CID_pf_core_SN 114
+#define CID_pf_sel_RO 115
+#define CID_pf_core_HP 116
+#define CID_pf_sel_RW 117
+#define CID_pf_core_IS 118
+#define CID_pf_sel_EO 119
+#define CID_pf_core_R4A 120
+#define CID_pf_core_RH 121
+#define CID_pf_sel_TS 122
+#define CID_pf_num_Ani 123
+#define CID_pf_sel_SH 124
+#define CID_pf_core_EM 125
+#define CID_IO_args 126
+#define CID_IO_print_err 127
+#define CID_IO_now 128
+#define CID_IO_get_env 129
+#define CID_File_open 130
+#define CID_File_close 131
+#define CID_File_read_bytes 132
+#define CID_File_write_bytes 133
 #define FID_pf_num_exp2 0
 #define FID_pf_num_exp2_k1 1
 #define FID_pf_num_sci_e 2
 #define FID_pf_num_sci_e_k1 3
 #define FID_pf_num_sci_e_k3 4
-#define FID_pf_core_zipcons 5
-#define FID_pf_core_zipcons_k1 6
-#define FID_pf_core_par_apply 7
-#define FID_pf_core_par_apply_k1 8
-#define FID_pf_core_par_apply_k2 9
-#define FID_pf_core_par_apply_j0 10
-#define FID_bytes_rows 11
-#define FID_bytes_rows_k1 12
-#define FID_Nat_show_fin 13
-#define FID_pf_core_gq_new 14
-#define FID_pf_core_gq_new_k1 15
-#define FID_pf_core_bt_flat 16
-#define FID_pf_core_bt_flat_k1 17
-#define FID_pf_core_transpose 18
-#define FID_pf_core_transpose_k1 19
-#define FID_pf_core_gq_tree 20
-#define FID_pf_core_gq_tree_k1 21
-#define FID_pf_core_gq_tree_c3 22
-#define FID_pf_core_gq_tree_k5 23
-#define FID_pf_core_gq_tree_c6 24
-#define FID_pf_core_gq_tree_k7 25
-#define FID_pf_core_par_groups 26
-#define FID_pf_core_par_groups_k1 27
-#define FID_pf_core_par_groups_k2 28
-#define FID_pf_core_par_groups_j0 29
-#define FID_pf_core_collect 30
-#define FID_pf_core_collect_k1 31
-#define FID_rt_list 32
-#define FID_rt_list_k1 33
-#define FID_pf_core_par_final 34
-#define FID_pf_core_par_final_c0 35
-#define FID_pf_core_par_final_k2 36
-#define FID_pf_core_par_final_k3 37
-#define FID_pf_core_par_final_j1 38
-#define FID_pf_core_bs_passed 39
-#define FID_pf_core_bs_passed_k1 40
-#define FID_pf_core_bs_passed_k3 41
-#define FID_pf_core_bs_passed_k5 42
-#define FID_pf_core_bs_passed_k7 43
-#define FID_pf_core_bs_passed_c9 44
-#define FID_pf_core_bs_passed_k11 45
-#define FID_pf_core_bs_passed_k13 46
-#define FID_pf_core_bs_passed_k15 47
-#define FID_pf_core_bs_passed_k17 48
-#define FID_pf_core_bs_passed_k19 49
-#define FID_pf_core_bs_passed_c20 50
-#define FID_pf_core_bs_passed_k22 51
-#define FID_pf_core_bs_passed_k23 52
-#define FID_U32_show_go 53
-#define FID_pf_core_apply 54
-#define FID_write_rows 55
-#define FID_write_rows_c0 56
-#define FID_write_rows_c1 57
-#define FID_write_rows_k3 58
-#define FID_write_rows_k5 59
-#define FID_write_rows_c6 60
-#define FID_write_rows_c7 61
-#define FID_ms_since 62
-#define FID_pf_core_br_fin 63
-#define FID_pf_core_br_fin_k1 64
-#define FID_pf_core_dt_build 65
-#define FID_pf_core_dt_build_k1 66
-#define FID_pf_core_dt_build_k3 67
-#define FID_pass_io 68
-#define FID_pass_io_c0 69
-#define FID_pass_io_c1 70
-#define FID_pass_io_c2 71
-#define FID_pass_io_k4 72
-#define FID_pass_io_c5 73
-#define FID_pass_io_c6 74
-#define FID_pass_io_k8 75
-#define FID_pass_io_c9 76
-#define FID_pass_io_c10 77
-#define FID_pass_io_k12 78
-#define FID_pass_io_k14 79
-#define FID_pass_io_k16 80
-#define FID_pass_io_k18 81
-#define FID_pass_io_k20 82
-#define FID_pass_io_k22 83
-#define FID_pass_io_k24 84
-#define FID_pass_io_k26 85
-#define FID_pass_io_c27 86
-#define FID_pass_io_c28 87
-#define FID_pf_core_build_st 88
-#define FID_pf_core_build_st_c1 89
-#define FID_pf_core_build_st_k2 90
-#define FID_pf_core_build_st_k4 91
-#define FID_pf_core_build_st_c6 92
-#define FID_pf_core_build_st_k8 93
-#define FID_pf_core_build_st_c9 94
-#define FID_pf_core_build_st_k10 95
-#define FID_pf_core_par_pass 96
-#define FID_pf_core_par_pass_k1 97
-#define FID_pf_core_par_pass_k2 98
-#define FID_pf_core_par_pass_j0 99
-#define FID_batch_loop 100
-#define FID_batch_loop_c0 101
-#define FID_batch_loop_k2 102
-#define FID_batch_loop_k4 103
-#define FID_batch_loop_c5 104
-#define FID_batch_loop_c6 105
-#define FID_batch_loop_c7 106
-#define FID_batch_loop_c8 107
-#define FID_batch_loop_k10 108
-#define FID_batch_loop_c11 109
-#define FID_batch_loop_c12 110
-#define FID_batch_loop_k14 111
-#define FID_batch_loop_k16 112
-#define FID_batch_loop_c17 113
-#define FID_batch_loop_c18 114
-#define FID_batch_loop_c19 115
-#define FID_batch_loop_c20 116
-#define FID_batch_loop_k22 117
-#define FID_batch_loop_k24 118
-#define FID_batch_loop_k26 119
-#define FID_batch_loop_k28 120
-#define FID_batch_loop_c29 121
-#define FID_batch_loop_c30 122
-#define FID_batch_loop_k32 123
-#define FID_names_line 124
-#define FID_pf_num_dec_g 125
-#define FID_pf_num_dec_g_k1 126
-#define FID_pf_num_dec_g_k3 127
-#define FID_pf_num_dec_g_k5 128
-#define FID_pf_num_dec_g_k7 129
-#define FID_pf_num_dec_g_k9 130
-#define FID_U32_show 131
-#define FID_String_append 132
-#define FID_String_append_k1 133
-#define FID_bytes_app 134
-#define FID_bytes_app_k1 135
-#define FID_tree_of 136
-#define FID_tree_of_k1 137
-#define FID_pf_core_count_pass 138
-#define FID_pf_core_count_pass_k1 139
-#define FID_U32_read_go 140
-#define FID_IO_pure 141
-#define FID_pf_fasta_read_loop 142
-#define FID_pf_fasta_read_loop_c0 143
-#define FID_pf_fasta_read_loop_c1 144
-#define FID_pf_fasta_read_loop_c2 145
-#define FID_pf_fasta_read_loop_c3 146
-#define FID_pf_fasta_read_loop_c4 147
-#define FID_pf_fasta_read_loop_c5 148
-#define FID_pf_fasta_read_loop_c6 149
-#define FID_pf_fasta_read_loop_c7 150
-#define FID_pf_fasta_read_loop_c8 151
-#define FID_pf_fasta_read_loop_c9 152
-#define FID_pf_fasta_read_loop_c10 153
-#define FID_pf_fasta_read_loop_c11 154
-#define FID_pf_fasta_read_loop_c12 155
-#define FID_pf_fasta_read_loop_k14 156
-#define FID_U32_read 157
-#define FID_pf_fasta_read_fasta 158
-#define FID_pf_fasta_read_fasta_c0 159
-#define FID_pf_fasta_read_fasta_c1 160
-#define FID_pf_fasta_read_fasta_k3 161
-#define FID_pf_fasta_read_fasta_c4 162
-#define FID_pf_fasta_read_fasta_c5 163
-#define FID_pf_fasta_read_fasta_c6 164
-#define FID_u32_or 165
-#define FID_u32_or_k1 166
-#define FID_is_flag 167
-#define FID_is_flag_k1 168
-#define FID_is_flag_k3 169
-#define FID_String_eq 170
-#define FID_set_opt 171
-#define FID_set_opt_k1 172
-#define FID_set_opt_k3 173
-#define FID_set_opt_k5 174
-#define FID_set_opt_k7 175
-#define FID_set_opt_k9 176
-#define FID_set_opt_k11 177
-#define FID_set_opt_k13 178
-#define FID_set_opt_k15 179
-#define FID_parse_args 180
-#define FID_parse_args_k1 181
-#define FID_IO_bind 182
-#define FID_IO_bind_c0 183
-#define FID_IO_bind_k2 184
-#define FID_main 185
-#define FID_main_c0 186
-#define FID_main_c1 187
-#define FID_main_k3 188
-#define FID_main_k5 189
-#define FID_main_k7 190
-#define FID_main_k9 191
-#define FID_main_c10 192
-#define FID_main_c11 193
-#define FID_main_k13 194
-#define FID_main_k15 195
-#define FID_main_k17 196
-#define FID_main_k19 197
-#define FID_main_k21 198
-#define FID_main_k23 199
-#define FID_main_k25 200
-#define FID_main_k27 201
-#define FID_main_k29 202
-#define FID_main_k31 203
-#define FID_main_k33 204
-#define FID_main_k35 205
-#define FID_main_k37 206
-#define FID_main_c38 207
-#define FID_main_c39 208
-#define FID_main_k41 209
-#define FID_main_c42 210
-#define FID_main_c43 211
-#define FID_main_c44 212
-#define FID_main_c45 213
-#define FID_main_k47 214
-#define FID_main_c48 215
-#define FID_main_c49 216
-#define FID_main_k51 217
-#define FID_main_c52 218
-#define FID_main_c53 219
-#define FID_IO_args 220
-#define FID_IO_print_err 221
-#define FID_File_open 222
-#define FID_File_close 223
-#define FID_File_read_bytes 224
-#define FID_IO_get_env 225
-#define FID_File_write_bytes 226
-#define FID_IO_now 227
-#define FID_spin_put_c0 228
-#define FID_spin_put_c1 229
-#define FID_spin_log_if_c0 230
-#define FID_spin_wrote_c0 231
-#define FID_spin_wrote_c1 232
-#define FID_spin_IO_try_c0 233
-#define FID_spin_IO_try_c1 234
-#define FID_spin_IO_pass_c0 235
-#define FID_spin_IO_pass_c1 236
-#define FID_IO_emit 237
-#define FID_Clo_apply 238
-#define FID_EXIT 239
-#define FID_ENTER 240
-CONSTV Fid FID_T[] = { { 1, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 1, 1, 0, 1 }, { 2, 0, 0, 1 }, { 6, 1, 0, 1 }, { 2, 0, 0, 0 }, { 3, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 4, 0, 0, 1 }, { 1, 0, 0, 1 }, { 1, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 1 }, { 1, 1, 0, 1 }, { 9, 0, 0, 0 }, { 10, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 4, 0, 0, 1 }, { 4, 2, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 9, 0, 0, 0 }, { 10, 0, 0, 0 }, { 10, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 14, 0, 0, 0 }, { 14, 1, 0, 0 }, { 15, 1, 0, 0 }, { 14, 1, 0, 0 }, { 15, 2, 0, 0 }, { 14, 0, 0, 0 }, { 14, 1, 0, 0 }, { 15, 2, 0, 0 }, { 9, 1, 0, 0 }, { 8, 1, 0, 0 }, { 8, 2, 0, 0 }, { 7, 0, 0, 0 }, { 6, 1, 0, 1 }, { 1, 1, 0, 1 }, { 3, 0, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 5, 1, 0, 0 }, { 4, 1, 0, 0 }, { 5, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 1 }, { 14, 0, 0, 0 }, { 2, 1, 0, 1 }, { 7, 0, 0, 1 }, { 9, 1, 0, 1 }, { 2, 1, 0, 1 }, { 28, 0, 0, 0 }, { 5, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 0, 0, 0 }, { 30, 2, 0, 0 }, { 31, 0, 0, 0 }, { 31, 0, 0, 0 }, { 31, 4, 0, 0 }, { 32, 0, 0, 0 }, { 32, 0, 0, 0 }, { 32, 1, 0, 0 }, { 32, 1, 0, 0 }, { 31, 1, 0, 0 }, { 31, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 29, 0, 0, 0 }, { 4, 0, 0, 0 }, { 3, 0, 0, 1 }, { 1, 1, 0, 1 }, { 6, 2, 0, 0 }, { 5, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 1 }, { 1, 1, 0, 1 }, { 17, 0, 0, 0 }, { 19, 2, 0, 0 }, { 4, 2, 0, 1 }, { 4, 0, 0, 1 }, { 31, 0, 0, 0 }, { 4, 0, 0, 0 }, { 37, 1, 0, 0 }, { 31, 1, 0, 0 }, { 32, 0, 0, 0 }, { 31, 0, 0, 0 }, { 35, 0, 0, 0 }, { 35, 0, 0, 0 }, { 33, 2, 0, 0 }, { 34, 0, 0, 0 }, { 34, 0, 0, 0 }, { 33, 1, 0, 0 }, { 33, 1, 0, 0 }, { 34, 0, 0, 0 }, { 33, 0, 0, 0 }, { 28, 0, 0, 0 }, { 29, 0, 0, 0 }, { 5, 1, 0, 0 }, { 5, 1, 0, 0 }, { 6, 1, 0, 0 }, { 4, 1, 0, 0 }, { 5, 0, 0, 0 }, { 4, 0, 0, 0 }, { 4, 1, 0, 0 }, { 2, 0, 0, 1 }, { 5, 0, 0, 1 }, { 2, 1, 0, 1 }, { 4, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 1, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 0 }, { 2, 2, 0, 1 }, { 18, 0, 0, 0 }, { 2, 2, 0, 1 }, { 2, 0, 0, 1 }, { 2, 0, 0, 0 }, { 15, 0, 0, 0 }, { 15, 0, 0, 0 }, { 14, 0, 0, 0 }, { 14, 0, 0, 0 }, { 16, 0, 0, 0 }, { 15, 0, 0, 0 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 15, 0, 0, 0 }, { 14, 0, 0, 0 }, { 14, 0, 0, 0 }, { 15, 0, 0, 0 }, { 14, 0, 0, 0 }, { 14, 0, 0, 0 }, { 16, 1, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 1, 1, 0, 0 }, { 2, 0, 0, 0 }, { 1, 0, 0, 0 }, { 14, 0, 0, 0 }, { 2, 0, 0, 1 }, { 3, 2, 0, 1 }, { 3, 0, 0, 1 }, { 3, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 10, 0, 0, 1 }, { 11, 1, 0, 1 }, { 12, 1, 0, 1 }, { 13, 1, 0, 1 }, { 14, 1, 0, 1 }, { 15, 1, 0, 1 }, { 16, 1, 0, 1 }, { 17, 1, 0, 1 }, { 18, 1, 0, 1 }, { 9, 0, 0, 1 }, { 9, 8, 0, 1 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 1, 0, 0 }, { 0, 0, 0, 0 }, { 1, 0, 0, 0 }, { 1, 0, 0, 0 }, { 8, 8, 0, 0 }, { 9, 1, 0, 0 }, { 9, 1, 0, 0 }, { 10, 1, 0, 0 }, { 11, 0, 0, 0 }, { 10, 0, 0, 0 }, { 27, 1, 0, 0 }, { 27, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 28, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 0, 0, 0 }, { 25, 1, 0, 0 }, { 26, 0, 0, 0 }, { 25, 0, 0, 0 }, { 1, 1, 0, 0 }, { 2, 0, 0, 0 }, { 1, 0, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 3, 0, 0, 1 }, { 2, 0, 0, 1 }, { 3, 0, 0, 1 }, { 2, 0, 0, 1 }, { 3, 0, 0, 1 }, { 1, 0, 0, 1 }, { 3, 0, 0, 0 }, { 1, 0, 0, 1 }, { 1, 0, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 }, { 2, 0, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 } };
-CONSTV Cid CID_T[] = { { 2, 0, 0 }, { 0, 1, 0 }, { 2, 1, 0 }, { 2, 1, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 0, 1, 0 }, { 0, 1, 0 }, { 0, 0, 0 }, { 1, 1, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 8, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 13, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 12, 0, 0 }, { 13, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 5, 0, 0 }, { 24, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 7, 0, 0 }, { 6, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 0, 0, 0 }, { 5, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 7, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 5, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 6, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 8, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 12, 0, 0 }, { 3, 0, 0 }, { 7, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 1, 0, 0 } };
-#define STAT_LEN 644
+#define FID_pf_fasta_take 5
+#define FID_pf_fasta_take_k1 6
+#define FID_pf_fasta_app 7
+#define FID_pf_fasta_app_k1 8
+#define FID_pf_core_zipcons 9
+#define FID_pf_core_zipcons_k1 10
+#define FID_pf_core_par_apply 11
+#define FID_pf_core_par_apply_k1 12
+#define FID_pf_core_par_apply_k2 13
+#define FID_pf_core_par_apply_j0 14
+#define FID_bytes_rows 15
+#define FID_bytes_rows_k1 16
+#define FID_pf_core_gq_new 17
+#define FID_pf_core_gq_new_k1 18
+#define FID_pf_core_bt_flat 19
+#define FID_pf_core_bt_flat_k1 20
+#define FID_pf_core_transpose 21
+#define FID_pf_core_transpose_k1 22
+#define FID_pf_core_gq_tree 23
+#define FID_pf_core_gq_tree_k1 24
+#define FID_pf_core_gq_tree_c3 25
+#define FID_pf_core_gq_tree_k5 26
+#define FID_pf_core_gq_tree_c6 27
+#define FID_pf_core_gq_tree_k7 28
+#define FID_pf_core_par_groups 29
+#define FID_pf_core_par_groups_k1 30
+#define FID_pf_core_par_groups_k2 31
+#define FID_pf_core_par_groups_j0 32
+#define FID_pf_core_collect 33
+#define FID_pf_core_collect_k1 34
+#define FID_pf_fasta_chunk_task 35
+#define FID_pf_fasta_chunk_task_k1 36
+#define FID_rt_list 37
+#define FID_rt_list_k1 38
+#define FID_pf_core_par_final 39
+#define FID_pf_core_par_final_c0 40
+#define FID_pf_core_par_final_k2 41
+#define FID_pf_core_par_final_k3 42
+#define FID_pf_core_par_final_j1 43
+#define FID_pf_core_bs_passed 44
+#define FID_pf_core_bs_passed_k1 45
+#define FID_pf_core_bs_passed_k3 46
+#define FID_pf_core_bs_passed_k5 47
+#define FID_pf_core_bs_passed_k7 48
+#define FID_pf_core_bs_passed_c9 49
+#define FID_pf_core_bs_passed_k11 50
+#define FID_pf_core_bs_passed_k13 51
+#define FID_pf_core_bs_passed_k15 52
+#define FID_pf_core_bs_passed_k17 53
+#define FID_pf_core_bs_passed_k19 54
+#define FID_pf_core_bs_passed_c20 55
+#define FID_pf_core_bs_passed_k22 56
+#define FID_pf_core_bs_passed_k23 57
+#define FID_U32_show_go 58
+#define FID_pf_fasta_ap 59
+#define FID_pf_fasta_par_chunks 60
+#define FID_pf_fasta_par_chunks_k1 61
+#define FID_pf_fasta_par_chunks_k3 62
+#define FID_pf_fasta_par_chunks_k4 63
+#define FID_pf_fasta_par_chunks_j2 64
+#define FID_pf_fasta_co_fold 65
+#define FID_pf_fasta_co_fold_k1 66
+#define FID_pf_fasta_co_fold_k3 67
+#define FID_pf_fasta_co_fold_k5 68
+#define FID_pf_core_apply 69
+#define FID_write_rows 70
+#define FID_write_rows_c0 71
+#define FID_write_rows_c1 72
+#define FID_write_rows_k3 73
+#define FID_write_rows_k5 74
+#define FID_write_rows_c6 75
+#define FID_write_rows_c7 76
+#define FID_pf_core_br_fin 77
+#define FID_pf_core_br_fin_k1 78
+#define FID_pf_core_dt_build 79
+#define FID_pf_core_dt_build_k1 80
+#define FID_pf_core_dt_build_k3 81
+#define FID_pass_io 82
+#define FID_pass_io_c0 83
+#define FID_pass_io_c1 84
+#define FID_pass_io_c2 85
+#define FID_pass_io_k4 86
+#define FID_pass_io_c5 87
+#define FID_pass_io_c6 88
+#define FID_pass_io_k8 89
+#define FID_pass_io_c9 90
+#define FID_pass_io_c10 91
+#define FID_pass_io_k12 92
+#define FID_pass_io_k14 93
+#define FID_pass_io_k16 94
+#define FID_pass_io_k18 95
+#define FID_pass_io_k20 96
+#define FID_pass_io_k22 97
+#define FID_pass_io_k24 98
+#define FID_pass_io_k26 99
+#define FID_pass_io_c27 100
+#define FID_pass_io_c28 101
+#define FID_pf_fasta_ct_tree 102
+#define FID_pf_fasta_ct_tree_k1 103
+#define FID_pf_fasta_ct_tree_c3 104
+#define FID_pf_fasta_ct_tree_k5 105
+#define FID_pf_fasta_ct_tree_c6 106
+#define FID_pf_fasta_ct_tree_k7 107
+#define FID_pf_core_build_st 108
+#define FID_pf_core_build_st_c1 109
+#define FID_pf_core_build_st_k2 110
+#define FID_pf_core_build_st_k4 111
+#define FID_pf_core_build_st_c6 112
+#define FID_pf_core_build_st_k8 113
+#define FID_pf_core_build_st_c9 114
+#define FID_pf_core_build_st_k10 115
+#define FID_pf_core_par_pass 116
+#define FID_pf_core_par_pass_k1 117
+#define FID_pf_core_par_pass_k2 118
+#define FID_pf_core_par_pass_j0 119
+#define FID_batch_loop 120
+#define FID_batch_loop_c0 121
+#define FID_batch_loop_k2 122
+#define FID_batch_loop_k4 123
+#define FID_batch_loop_c5 124
+#define FID_batch_loop_c6 125
+#define FID_batch_loop_c7 126
+#define FID_batch_loop_c8 127
+#define FID_batch_loop_k10 128
+#define FID_batch_loop_c11 129
+#define FID_batch_loop_c12 130
+#define FID_batch_loop_k14 131
+#define FID_batch_loop_k16 132
+#define FID_batch_loop_c17 133
+#define FID_batch_loop_c18 134
+#define FID_batch_loop_c19 135
+#define FID_batch_loop_c20 136
+#define FID_batch_loop_k22 137
+#define FID_batch_loop_k24 138
+#define FID_batch_loop_k26 139
+#define FID_batch_loop_k28 140
+#define FID_batch_loop_c29 141
+#define FID_batch_loop_c30 142
+#define FID_batch_loop_k32 143
+#define FID_names_line 144
+#define FID_pf_num_dec_g 145
+#define FID_pf_num_dec_g_k1 146
+#define FID_pf_num_dec_g_k3 147
+#define FID_pf_num_dec_g_k5 148
+#define FID_pf_num_dec_g_k7 149
+#define FID_pf_num_dec_g_k9 150
+#define FID_U32_show 151
+#define FID_bytes_app 152
+#define FID_bytes_app_k1 153
+#define FID_pf_fasta_fa_batch 154
+#define FID_pf_fasta_fa_batch_k1 155
+#define FID_pf_fasta_fa_batch_k3 156
+#define FID_tree_of 157
+#define FID_tree_of_k1 158
+#define FID_pf_core_count_pass 159
+#define FID_pf_core_count_pass_k1 160
+#define FID_Nat_show_fin 161
+#define FID_pf_fasta_rb_loop 162
+#define FID_pf_fasta_rb_loop_c0 163
+#define FID_pf_fasta_rb_loop_c1 164
+#define FID_pf_fasta_rb_loop_c2 165
+#define FID_pf_fasta_rb_loop_c3 166
+#define FID_pf_fasta_rb_loop_c4 167
+#define FID_pf_fasta_rb_loop_c5 168
+#define FID_pf_fasta_rb_loop_c6 169
+#define FID_pf_fasta_rb_loop_k8 170
+#define FID_U32_read_go 171
+#define FID_IO_pure 172
+#define FID_pf_fasta_fa_loop 173
+#define FID_pf_fasta_fa_loop_c0 174
+#define FID_pf_fasta_fa_loop_c1 175
+#define FID_pf_fasta_fa_loop_c2 176
+#define FID_pf_fasta_fa_loop_k4 177
+#define FID_pf_fasta_fa_loop_c5 178
+#define FID_pf_fasta_fa_loop_c6 179
+#define FID_pf_fasta_fa_loop_c7 180
+#define FID_pf_fasta_fa_loop_c8 181
+#define FID_pf_fasta_fa_loop_c9 182
+#define FID_pf_fasta_fa_loop_c10 183
+#define FID_pf_fasta_fa_loop_k12 184
+#define FID_pf_fasta_fa_loop_c13 185
+#define FID_pf_fasta_fa_loop_k15 186
+#define FID_pf_fasta_fa_loop_k17 187
+#define FID_U32_read 188
+#define FID_ms_since 189
+#define FID_String_append 190
+#define FID_String_append_k1 191
+#define FID_pf_fasta_read_fasta 192
+#define FID_pf_fasta_read_fasta_c0 193
+#define FID_pf_fasta_read_fasta_c1 194
+#define FID_pf_fasta_read_fasta_k3 195
+#define FID_pf_fasta_read_fasta_c4 196
+#define FID_pf_fasta_read_fasta_c5 197
+#define FID_pf_fasta_read_fasta_c6 198
+#define FID_u32_or 199
+#define FID_u32_or_k1 200
+#define FID_is_flag 201
+#define FID_is_flag_k1 202
+#define FID_is_flag_k3 203
+#define FID_String_eq 204
+#define FID_set_opt 205
+#define FID_set_opt_k1 206
+#define FID_set_opt_k3 207
+#define FID_set_opt_k5 208
+#define FID_set_opt_k7 209
+#define FID_set_opt_k9 210
+#define FID_set_opt_k11 211
+#define FID_set_opt_k13 212
+#define FID_set_opt_k15 213
+#define FID_parse_args 214
+#define FID_parse_args_k1 215
+#define FID_IO_bind 216
+#define FID_IO_bind_c0 217
+#define FID_IO_bind_k2 218
+#define FID_main 219
+#define FID_main_c0 220
+#define FID_main_c1 221
+#define FID_main_k3 222
+#define FID_main_k5 223
+#define FID_main_k7 224
+#define FID_main_c8 225
+#define FID_main_c9 226
+#define FID_main_k11 227
+#define FID_main_c12 228
+#define FID_main_c13 229
+#define FID_main_c14 230
+#define FID_main_c15 231
+#define FID_main_c16 232
+#define FID_main_c17 233
+#define FID_main_k19 234
+#define FID_main_k21 235
+#define FID_main_c22 236
+#define FID_main_c23 237
+#define FID_main_k25 238
+#define FID_main_k27 239
+#define FID_main_k29 240
+#define FID_main_k31 241
+#define FID_main_k33 242
+#define FID_main_k35 243
+#define FID_main_k37 244
+#define FID_main_k39 245
+#define FID_main_k41 246
+#define FID_main_k43 247
+#define FID_main_k45 248
+#define FID_main_k47 249
+#define FID_main_k49 250
+#define FID_main_c50 251
+#define FID_main_c51 252
+#define FID_main_k53 253
+#define FID_main_c54 254
+#define FID_main_c55 255
+#define FID_main_c56 256
+#define FID_main_c57 257
+#define FID_main_k59 258
+#define FID_main_c60 259
+#define FID_main_c61 260
+#define FID_main_k63 261
+#define FID_main_c64 262
+#define FID_main_c65 263
+#define FID_IO_args 264
+#define FID_IO_print_err 265
+#define FID_IO_now 266
+#define FID_IO_get_env 267
+#define FID_File_open 268
+#define FID_File_close 269
+#define FID_File_read_bytes 270
+#define FID_File_write_bytes 271
+#define FID_spin_put_c0 272
+#define FID_spin_put_c1 273
+#define FID_spin_log_if_c0 274
+#define FID_spin_wrote_c0 275
+#define FID_spin_wrote_c1 276
+#define FID_spin_IO_try_c0 277
+#define FID_spin_IO_try_c1 278
+#define FID_spin_IO_pass_c0 279
+#define FID_spin_IO_pass_c1 280
+#define FID_IO_emit 281
+#define FID_Clo_apply 282
+#define FID_EXIT 283
+#define FID_ENTER 284
+CONSTV Fid FID_T[] = { { 1, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 1, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 6, 1, 0, 1 }, { 2, 0, 0, 0 }, { 3, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 1, 0, 0, 1 }, { 1, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 1 }, { 1, 1, 0, 1 }, { 9, 0, 0, 0 }, { 10, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 4, 0, 0, 1 }, { 4, 2, 0, 1 }, { 2, 0, 0, 1 }, { 6, 1, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 9, 0, 0, 0 }, { 10, 0, 0, 0 }, { 10, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 14, 0, 0, 0 }, { 14, 1, 0, 0 }, { 15, 1, 0, 0 }, { 14, 1, 0, 0 }, { 15, 2, 0, 0 }, { 14, 0, 0, 0 }, { 14, 1, 0, 0 }, { 15, 2, 0, 0 }, { 9, 1, 0, 0 }, { 8, 1, 0, 0 }, { 8, 2, 0, 0 }, { 7, 0, 0, 0 }, { 6, 1, 0, 1 }, { 1, 1, 0, 1 }, { 3, 0, 0, 1 }, { 2, 0, 0, 0 }, { 2, 0, 0, 0 }, { 6, 6, 0, 1 }, { 3, 1, 0, 0 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 4, 0, 0, 1 }, { 7, 1, 0, 1 }, { 2, 1, 0, 1 }, { 4, 2, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 5, 1, 0, 0 }, { 4, 1, 0, 0 }, { 5, 0, 0, 0 }, { 3, 0, 0, 0 }, { 14, 0, 0, 0 }, { 2, 1, 0, 1 }, { 7, 0, 0, 1 }, { 9, 1, 0, 1 }, { 2, 1, 0, 1 }, { 28, 0, 0, 0 }, { 5, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 0, 0, 0 }, { 30, 2, 0, 0 }, { 31, 0, 0, 0 }, { 31, 0, 0, 0 }, { 31, 4, 0, 0 }, { 32, 0, 0, 0 }, { 32, 0, 0, 0 }, { 32, 1, 0, 0 }, { 32, 1, 0, 0 }, { 31, 1, 0, 0 }, { 31, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 29, 0, 0, 0 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 1 }, { 1, 1, 0, 1 }, { 4, 0, 0, 0 }, { 3, 0, 0, 1 }, { 1, 1, 0, 1 }, { 6, 2, 0, 0 }, { 5, 0, 0, 0 }, { 3, 2, 0, 0 }, { 2, 0, 0, 1 }, { 1, 1, 0, 1 }, { 17, 0, 0, 0 }, { 19, 2, 0, 0 }, { 4, 2, 0, 1 }, { 4, 0, 0, 1 }, { 31, 0, 0, 0 }, { 4, 0, 0, 0 }, { 37, 1, 0, 0 }, { 31, 1, 0, 0 }, { 32, 0, 0, 0 }, { 31, 0, 0, 0 }, { 35, 0, 0, 0 }, { 35, 0, 0, 0 }, { 33, 2, 0, 0 }, { 34, 0, 0, 0 }, { 34, 0, 0, 0 }, { 33, 1, 0, 0 }, { 33, 1, 0, 0 }, { 34, 0, 0, 0 }, { 33, 0, 0, 0 }, { 28, 0, 0, 0 }, { 29, 0, 0, 0 }, { 5, 1, 0, 0 }, { 5, 1, 0, 0 }, { 6, 1, 0, 0 }, { 4, 1, 0, 0 }, { 5, 0, 0, 0 }, { 4, 0, 0, 0 }, { 4, 1, 0, 0 }, { 2, 0, 0, 1 }, { 5, 0, 0, 1 }, { 2, 1, 0, 1 }, { 4, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 1, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 4, 0, 0, 0 }, { 5, 2, 0, 0 }, { 4, 1, 0, 1 }, { 2, 0, 0, 0 }, { 2, 2, 0, 1 }, { 18, 0, 0, 0 }, { 2, 2, 0, 1 }, { 4, 0, 0, 1 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 4, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 4, 1, 0, 0 }, { 2, 0, 0, 1 }, { 2, 0, 0, 0 }, { 5, 0, 0, 0 }, { 4, 0, 0, 0 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 5, 1, 0, 0 }, { 6, 0, 0, 0 }, { 5, 0, 0, 0 }, { 3, 0, 0, 0 }, { 4, 0, 0, 0 }, { 6, 0, 0, 0 }, { 5, 0, 0, 0 }, { 2, 2, 0, 0 }, { 3, 0, 0, 0 }, { 5, 1, 0, 0 }, { 3, 2, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 0, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 2, 1, 0, 0 }, { 3, 0, 0, 0 }, { 2, 0, 0, 0 }, { 4, 0, 0, 0 }, { 2, 0, 0, 1 }, { 3, 2, 0, 1 }, { 3, 0, 0, 1 }, { 3, 1, 0, 1 }, { 2, 1, 0, 1 }, { 2, 0, 0, 1 }, { 10, 0, 0, 1 }, { 11, 1, 0, 1 }, { 12, 1, 0, 1 }, { 13, 1, 0, 1 }, { 14, 1, 0, 1 }, { 15, 1, 0, 1 }, { 16, 1, 0, 1 }, { 17, 1, 0, 1 }, { 18, 1, 0, 1 }, { 9, 0, 0, 1 }, { 9, 8, 0, 1 }, { 3, 0, 0, 0 }, { 3, 0, 0, 0 }, { 2, 1, 0, 0 }, { 0, 0, 0, 0 }, { 1, 0, 0, 0 }, { 1, 0, 0, 0 }, { 8, 8, 0, 0 }, { 9, 1, 0, 0 }, { 9, 1, 0, 0 }, { 10, 0, 0, 0 }, { 10, 0, 0, 0 }, { 11, 1, 0, 0 }, { 12, 0, 0, 0 }, { 11, 0, 0, 0 }, { 14, 0, 0, 0 }, { 14, 0, 0, 0 }, { 15, 0, 0, 0 }, { 15, 0, 0, 0 }, { 16, 1, 0, 0 }, { 16, 1, 0, 0 }, { 17, 0, 0, 0 }, { 13, 0, 0, 0 }, { 27, 1, 0, 0 }, { 27, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 1, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 1, 0, 0 }, { 30, 0, 0, 0 }, { 28, 0, 0, 0 }, { 29, 0, 0, 0 }, { 29, 0, 0, 0 }, { 25, 1, 0, 0 }, { 26, 0, 0, 0 }, { 25, 0, 0, 0 }, { 1, 1, 0, 0 }, { 2, 0, 0, 0 }, { 1, 0, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 1 }, { 3, 0, 0, 1 }, { 2, 0, 0, 1 }, { 3, 0, 0, 1 }, { 3, 0, 0, 1 }, { 3, 0, 0, 0 }, { 1, 0, 0, 1 }, { 1, 0, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 }, { 2, 0, 0, 0 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 }, { 3, 0, 0, 1 }, { 1, 0, 0, 1 }, { 2, 0, 0, 0 } };
+CONSTV Cid CID_T[] = { { 2, 0, 0 }, { 0, 1, 0 }, { 2, 1, 0 }, { 2, 1, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 1, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 0, 1, 0 }, { 0, 1, 0 }, { 0, 0, 0 }, { 1, 1, 0 }, { 0, 1, 0 }, { 2, 1, 0 }, { 8, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 13, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 5, 0, 0 }, { 24, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 7, 0, 0 }, { 6, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 13, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 0, 0, 0 }, { 5, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 6, 0, 0 }, { 2, 0, 0 }, { 12, 0, 0 }, { 7, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 6, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 0, 0, 0 }, { 3, 0, 0 }, { 0, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 5, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 6, 0, 0 }, { 5, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 8, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 4, 0, 0 }, { 5, 0, 0 }, { 12, 0, 0 }, { 3, 0, 0 }, { 7, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 5, 0, 0 }, { 4, 0, 0 }, { 2, 0, 0 }, { 4, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 1, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 2, 0, 0 }, { 3, 0, 0 }, { 3, 0, 0 } };
+#define STAT_LEN 652
 #define WL_RESW 8
 #define BANGS 0
 #define WL_BANK Term r0, r1, r2, r3, r4, r5, rp, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r30, r31, r32, r33, r34;
@@ -695,7 +752,7 @@ CONSTV Cid CID_T[] = { { 2, 0, 0 }, { 0, 1, 0 }, { 2, 1, 0 }, { 2, 1, 0 }, { 1, 
 #define WL_TAKE(V) r0 = (V)[0]; r1 = (V)[1]; r2 = (V)[2]; r3 = (V)[3]; r4 = (V)[4]; r5 = (V)[5]; r6 = (V)[6]; r7 = (V)[7];
 #define WL_SIG Env e, DEV Term* sp, u32 seq, u32 rn, Term r0, Term r1, Term r2, Term r3, Term r4, Term r5, Term rp, Term r6, Term r7, Term r8, Term r9, Term r10, Term r11, Term r12, Term r13, Term r14, Term r15, Term r16, Term r17, Term r18, Term r19, Term r20, Term r21, Term r22, Term r23, Term r24, Term r25, Term r26, Term r27, Term r28, Term r29, Term r30, Term r31, Term r32, Term r33, Term r34
 #define WL_ALL e, sp, seq, rn, r0, r1, r2, r3, r4, r5, rp, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r30, r31, r32, r33, r34
-#define WL_TABLE WL_X(FID_pf_num_exp2) WL_X(FID_pf_num_exp2_k1) WL_X(FID_pf_num_sci_e) WL_X(FID_pf_num_sci_e_k1) WL_X(FID_pf_num_sci_e_k3) WL_X(FID_pf_core_zipcons) WL_X(FID_pf_core_zipcons_k1) WL_X(FID_pf_core_par_apply) WL_X(FID_pf_core_par_apply_k1) WL_X(FID_pf_core_par_apply_k2) WL_X(FID_pf_core_par_apply_j0) WL_X(FID_bytes_rows) WL_X(FID_bytes_rows_k1) WL_X(FID_Nat_show_fin) WL_X(FID_pf_core_gq_new) WL_X(FID_pf_core_gq_new_k1) WL_X(FID_pf_core_bt_flat) WL_X(FID_pf_core_bt_flat_k1) WL_X(FID_pf_core_transpose) WL_X(FID_pf_core_transpose_k1) WL_X(FID_pf_core_gq_tree) WL_X(FID_pf_core_gq_tree_k1) WL_X(FID_pf_core_gq_tree_c3) WL_X(FID_pf_core_gq_tree_k5) WL_X(FID_pf_core_gq_tree_c6) WL_X(FID_pf_core_gq_tree_k7) WL_X(FID_pf_core_par_groups) WL_X(FID_pf_core_par_groups_k1) WL_X(FID_pf_core_par_groups_k2) WL_X(FID_pf_core_par_groups_j0) WL_X(FID_pf_core_collect) WL_X(FID_pf_core_collect_k1) WL_X(FID_rt_list) WL_X(FID_rt_list_k1) WL_X(FID_pf_core_par_final) WL_X(FID_pf_core_par_final_c0) WL_X(FID_pf_core_par_final_k2) WL_X(FID_pf_core_par_final_k3) WL_X(FID_pf_core_par_final_j1) WL_X(FID_pf_core_bs_passed) WL_X(FID_pf_core_bs_passed_k1) WL_X(FID_pf_core_bs_passed_k3) WL_X(FID_pf_core_bs_passed_k5) WL_X(FID_pf_core_bs_passed_k7) WL_X(FID_pf_core_bs_passed_c9) WL_X(FID_pf_core_bs_passed_k11) WL_X(FID_pf_core_bs_passed_k13) WL_X(FID_pf_core_bs_passed_k15) WL_X(FID_pf_core_bs_passed_k17) WL_X(FID_pf_core_bs_passed_k19) WL_X(FID_pf_core_bs_passed_c20) WL_X(FID_pf_core_bs_passed_k22) WL_X(FID_pf_core_bs_passed_k23) WL_X(FID_U32_show_go) WL_X(FID_pf_core_apply) WL_X(FID_write_rows) WL_X(FID_write_rows_c0) WL_X(FID_write_rows_c1) WL_X(FID_write_rows_k3) WL_X(FID_write_rows_k5) WL_X(FID_write_rows_c6) WL_X(FID_write_rows_c7) WL_X(FID_ms_since) WL_X(FID_pf_core_br_fin) WL_X(FID_pf_core_br_fin_k1) WL_X(FID_pf_core_dt_build) WL_X(FID_pf_core_dt_build_k1) WL_X(FID_pf_core_dt_build_k3) WL_X(FID_pass_io) WL_X(FID_pass_io_c0) WL_X(FID_pass_io_c1) WL_X(FID_pass_io_c2) WL_X(FID_pass_io_k4) WL_X(FID_pass_io_c5) WL_X(FID_pass_io_c6) WL_X(FID_pass_io_k8) WL_X(FID_pass_io_c9) WL_X(FID_pass_io_c10) WL_X(FID_pass_io_k12) WL_X(FID_pass_io_k14) WL_X(FID_pass_io_k16) WL_X(FID_pass_io_k18) WL_X(FID_pass_io_k20) WL_X(FID_pass_io_k22) WL_X(FID_pass_io_k24) WL_X(FID_pass_io_k26) WL_X(FID_pass_io_c27) WL_X(FID_pass_io_c28) WL_X(FID_pf_core_build_st) WL_X(FID_pf_core_build_st_c1) WL_X(FID_pf_core_build_st_k2) WL_X(FID_pf_core_build_st_k4) WL_X(FID_pf_core_build_st_c6) WL_X(FID_pf_core_build_st_k8) WL_X(FID_pf_core_build_st_c9) WL_X(FID_pf_core_build_st_k10) WL_X(FID_pf_core_par_pass) WL_X(FID_pf_core_par_pass_k1) WL_X(FID_pf_core_par_pass_k2) WL_X(FID_pf_core_par_pass_j0) WL_X(FID_batch_loop) WL_X(FID_batch_loop_c0) WL_X(FID_batch_loop_k2) WL_X(FID_batch_loop_k4) WL_X(FID_batch_loop_c5) WL_X(FID_batch_loop_c6) WL_X(FID_batch_loop_c7) WL_X(FID_batch_loop_c8) WL_X(FID_batch_loop_k10) WL_X(FID_batch_loop_c11) WL_X(FID_batch_loop_c12) WL_X(FID_batch_loop_k14) WL_X(FID_batch_loop_k16) WL_X(FID_batch_loop_c17) WL_X(FID_batch_loop_c18) WL_X(FID_batch_loop_c19) WL_X(FID_batch_loop_c20) WL_X(FID_batch_loop_k22) WL_X(FID_batch_loop_k24) WL_X(FID_batch_loop_k26) WL_X(FID_batch_loop_k28) WL_X(FID_batch_loop_c29) WL_X(FID_batch_loop_c30) WL_X(FID_batch_loop_k32) WL_X(FID_names_line) WL_X(FID_pf_num_dec_g) WL_X(FID_pf_num_dec_g_k1) WL_X(FID_pf_num_dec_g_k3) WL_X(FID_pf_num_dec_g_k5) WL_X(FID_pf_num_dec_g_k7) WL_X(FID_pf_num_dec_g_k9) WL_X(FID_U32_show) WL_X(FID_String_append) WL_X(FID_String_append_k1) WL_X(FID_bytes_app) WL_X(FID_bytes_app_k1) WL_X(FID_tree_of) WL_X(FID_tree_of_k1) WL_X(FID_pf_core_count_pass) WL_X(FID_pf_core_count_pass_k1) WL_X(FID_U32_read_go) WL_X(FID_IO_pure) WL_X(FID_pf_fasta_read_loop) WL_X(FID_pf_fasta_read_loop_c0) WL_X(FID_pf_fasta_read_loop_c1) WL_X(FID_pf_fasta_read_loop_c2) WL_X(FID_pf_fasta_read_loop_c3) WL_X(FID_pf_fasta_read_loop_c4) WL_X(FID_pf_fasta_read_loop_c5) WL_X(FID_pf_fasta_read_loop_c6) WL_X(FID_pf_fasta_read_loop_c7) WL_X(FID_pf_fasta_read_loop_c8) WL_X(FID_pf_fasta_read_loop_c9) WL_X(FID_pf_fasta_read_loop_c10) WL_X(FID_pf_fasta_read_loop_c11) WL_X(FID_pf_fasta_read_loop_c12) WL_X(FID_pf_fasta_read_loop_k14) WL_X(FID_U32_read) WL_X(FID_pf_fasta_read_fasta) WL_X(FID_pf_fasta_read_fasta_c0) WL_X(FID_pf_fasta_read_fasta_c1) WL_X(FID_pf_fasta_read_fasta_k3) WL_X(FID_pf_fasta_read_fasta_c4) WL_X(FID_pf_fasta_read_fasta_c5) WL_X(FID_pf_fasta_read_fasta_c6) WL_X(FID_u32_or) WL_X(FID_u32_or_k1) WL_X(FID_is_flag) WL_X(FID_is_flag_k1) WL_X(FID_is_flag_k3) WL_X(FID_String_eq) WL_X(FID_set_opt) WL_X(FID_set_opt_k1) WL_X(FID_set_opt_k3) WL_X(FID_set_opt_k5) WL_X(FID_set_opt_k7) WL_X(FID_set_opt_k9) WL_X(FID_set_opt_k11) WL_X(FID_set_opt_k13) WL_X(FID_set_opt_k15) WL_X(FID_parse_args) WL_X(FID_parse_args_k1) WL_X(FID_IO_bind) WL_X(FID_IO_bind_c0) WL_X(FID_IO_bind_k2) WL_X(FID_main) WL_X(FID_main_c0) WL_X(FID_main_c1) WL_X(FID_main_k3) WL_X(FID_main_k5) WL_X(FID_main_k7) WL_X(FID_main_k9) WL_X(FID_main_c10) WL_X(FID_main_c11) WL_X(FID_main_k13) WL_X(FID_main_k15) WL_X(FID_main_k17) WL_X(FID_main_k19) WL_X(FID_main_k21) WL_X(FID_main_k23) WL_X(FID_main_k25) WL_X(FID_main_k27) WL_X(FID_main_k29) WL_X(FID_main_k31) WL_X(FID_main_k33) WL_X(FID_main_k35) WL_X(FID_main_k37) WL_X(FID_main_c38) WL_X(FID_main_c39) WL_X(FID_main_k41) WL_X(FID_main_c42) WL_X(FID_main_c43) WL_X(FID_main_c44) WL_X(FID_main_c45) WL_X(FID_main_k47) WL_X(FID_main_c48) WL_X(FID_main_c49) WL_X(FID_main_k51) WL_X(FID_main_c52) WL_X(FID_main_c53) WL_X(FID_IO_args) WL_X(FID_IO_print_err) WL_X(FID_File_open) WL_X(FID_File_close) WL_X(FID_File_read_bytes) WL_X(FID_IO_get_env) WL_X(FID_File_write_bytes) WL_X(FID_IO_now) WL_X(FID_spin_put_c0) WL_X(FID_spin_put_c1) WL_X(FID_spin_log_if_c0) WL_X(FID_spin_wrote_c0) WL_X(FID_spin_wrote_c1) WL_X(FID_spin_IO_try_c0) WL_X(FID_spin_IO_try_c1) WL_X(FID_spin_IO_pass_c0) WL_X(FID_spin_IO_pass_c1) WL_X(FID_IO_emit) WL_X(FID_Clo_apply) WL_X(FID_EXIT)
+#define WL_TABLE WL_X(FID_pf_num_exp2) WL_X(FID_pf_num_exp2_k1) WL_X(FID_pf_num_sci_e) WL_X(FID_pf_num_sci_e_k1) WL_X(FID_pf_num_sci_e_k3) WL_X(FID_pf_fasta_take) WL_X(FID_pf_fasta_take_k1) WL_X(FID_pf_fasta_app) WL_X(FID_pf_fasta_app_k1) WL_X(FID_pf_core_zipcons) WL_X(FID_pf_core_zipcons_k1) WL_X(FID_pf_core_par_apply) WL_X(FID_pf_core_par_apply_k1) WL_X(FID_pf_core_par_apply_k2) WL_X(FID_pf_core_par_apply_j0) WL_X(FID_bytes_rows) WL_X(FID_bytes_rows_k1) WL_X(FID_pf_core_gq_new) WL_X(FID_pf_core_gq_new_k1) WL_X(FID_pf_core_bt_flat) WL_X(FID_pf_core_bt_flat_k1) WL_X(FID_pf_core_transpose) WL_X(FID_pf_core_transpose_k1) WL_X(FID_pf_core_gq_tree) WL_X(FID_pf_core_gq_tree_k1) WL_X(FID_pf_core_gq_tree_c3) WL_X(FID_pf_core_gq_tree_k5) WL_X(FID_pf_core_gq_tree_c6) WL_X(FID_pf_core_gq_tree_k7) WL_X(FID_pf_core_par_groups) WL_X(FID_pf_core_par_groups_k1) WL_X(FID_pf_core_par_groups_k2) WL_X(FID_pf_core_par_groups_j0) WL_X(FID_pf_core_collect) WL_X(FID_pf_core_collect_k1) WL_X(FID_pf_fasta_chunk_task) WL_X(FID_pf_fasta_chunk_task_k1) WL_X(FID_rt_list) WL_X(FID_rt_list_k1) WL_X(FID_pf_core_par_final) WL_X(FID_pf_core_par_final_c0) WL_X(FID_pf_core_par_final_k2) WL_X(FID_pf_core_par_final_k3) WL_X(FID_pf_core_par_final_j1) WL_X(FID_pf_core_bs_passed) WL_X(FID_pf_core_bs_passed_k1) WL_X(FID_pf_core_bs_passed_k3) WL_X(FID_pf_core_bs_passed_k5) WL_X(FID_pf_core_bs_passed_k7) WL_X(FID_pf_core_bs_passed_c9) WL_X(FID_pf_core_bs_passed_k11) WL_X(FID_pf_core_bs_passed_k13) WL_X(FID_pf_core_bs_passed_k15) WL_X(FID_pf_core_bs_passed_k17) WL_X(FID_pf_core_bs_passed_k19) WL_X(FID_pf_core_bs_passed_c20) WL_X(FID_pf_core_bs_passed_k22) WL_X(FID_pf_core_bs_passed_k23) WL_X(FID_U32_show_go) WL_X(FID_pf_fasta_ap) WL_X(FID_pf_fasta_par_chunks) WL_X(FID_pf_fasta_par_chunks_k1) WL_X(FID_pf_fasta_par_chunks_k3) WL_X(FID_pf_fasta_par_chunks_k4) WL_X(FID_pf_fasta_par_chunks_j2) WL_X(FID_pf_fasta_co_fold) WL_X(FID_pf_fasta_co_fold_k1) WL_X(FID_pf_fasta_co_fold_k3) WL_X(FID_pf_fasta_co_fold_k5) WL_X(FID_pf_core_apply) WL_X(FID_write_rows) WL_X(FID_write_rows_c0) WL_X(FID_write_rows_c1) WL_X(FID_write_rows_k3) WL_X(FID_write_rows_k5) WL_X(FID_write_rows_c6) WL_X(FID_write_rows_c7) WL_X(FID_pf_core_br_fin) WL_X(FID_pf_core_br_fin_k1) WL_X(FID_pf_core_dt_build) WL_X(FID_pf_core_dt_build_k1) WL_X(FID_pf_core_dt_build_k3) WL_X(FID_pass_io) WL_X(FID_pass_io_c0) WL_X(FID_pass_io_c1) WL_X(FID_pass_io_c2) WL_X(FID_pass_io_k4) WL_X(FID_pass_io_c5) WL_X(FID_pass_io_c6) WL_X(FID_pass_io_k8) WL_X(FID_pass_io_c9) WL_X(FID_pass_io_c10) WL_X(FID_pass_io_k12) WL_X(FID_pass_io_k14) WL_X(FID_pass_io_k16) WL_X(FID_pass_io_k18) WL_X(FID_pass_io_k20) WL_X(FID_pass_io_k22) WL_X(FID_pass_io_k24) WL_X(FID_pass_io_k26) WL_X(FID_pass_io_c27) WL_X(FID_pass_io_c28) WL_X(FID_pf_fasta_ct_tree) WL_X(FID_pf_fasta_ct_tree_k1) WL_X(FID_pf_fasta_ct_tree_c3) WL_X(FID_pf_fasta_ct_tree_k5) WL_X(FID_pf_fasta_ct_tree_c6) WL_X(FID_pf_fasta_ct_tree_k7) WL_X(FID_pf_core_build_st) WL_X(FID_pf_core_build_st_c1) WL_X(FID_pf_core_build_st_k2) WL_X(FID_pf_core_build_st_k4) WL_X(FID_pf_core_build_st_c6) WL_X(FID_pf_core_build_st_k8) WL_X(FID_pf_core_build_st_c9) WL_X(FID_pf_core_build_st_k10) WL_X(FID_pf_core_par_pass) WL_X(FID_pf_core_par_pass_k1) WL_X(FID_pf_core_par_pass_k2) WL_X(FID_pf_core_par_pass_j0) WL_X(FID_batch_loop) WL_X(FID_batch_loop_c0) WL_X(FID_batch_loop_k2) WL_X(FID_batch_loop_k4) WL_X(FID_batch_loop_c5) WL_X(FID_batch_loop_c6) WL_X(FID_batch_loop_c7) WL_X(FID_batch_loop_c8) WL_X(FID_batch_loop_k10) WL_X(FID_batch_loop_c11) WL_X(FID_batch_loop_c12) WL_X(FID_batch_loop_k14) WL_X(FID_batch_loop_k16) WL_X(FID_batch_loop_c17) WL_X(FID_batch_loop_c18) WL_X(FID_batch_loop_c19) WL_X(FID_batch_loop_c20) WL_X(FID_batch_loop_k22) WL_X(FID_batch_loop_k24) WL_X(FID_batch_loop_k26) WL_X(FID_batch_loop_k28) WL_X(FID_batch_loop_c29) WL_X(FID_batch_loop_c30) WL_X(FID_batch_loop_k32) WL_X(FID_names_line) WL_X(FID_pf_num_dec_g) WL_X(FID_pf_num_dec_g_k1) WL_X(FID_pf_num_dec_g_k3) WL_X(FID_pf_num_dec_g_k5) WL_X(FID_pf_num_dec_g_k7) WL_X(FID_pf_num_dec_g_k9) WL_X(FID_U32_show) WL_X(FID_bytes_app) WL_X(FID_bytes_app_k1) WL_X(FID_pf_fasta_fa_batch) WL_X(FID_pf_fasta_fa_batch_k1) WL_X(FID_pf_fasta_fa_batch_k3) WL_X(FID_tree_of) WL_X(FID_tree_of_k1) WL_X(FID_pf_core_count_pass) WL_X(FID_pf_core_count_pass_k1) WL_X(FID_Nat_show_fin) WL_X(FID_pf_fasta_rb_loop) WL_X(FID_pf_fasta_rb_loop_c0) WL_X(FID_pf_fasta_rb_loop_c1) WL_X(FID_pf_fasta_rb_loop_c2) WL_X(FID_pf_fasta_rb_loop_c3) WL_X(FID_pf_fasta_rb_loop_c4) WL_X(FID_pf_fasta_rb_loop_c5) WL_X(FID_pf_fasta_rb_loop_c6) WL_X(FID_pf_fasta_rb_loop_k8) WL_X(FID_U32_read_go) WL_X(FID_IO_pure) WL_X(FID_pf_fasta_fa_loop) WL_X(FID_pf_fasta_fa_loop_c0) WL_X(FID_pf_fasta_fa_loop_c1) WL_X(FID_pf_fasta_fa_loop_c2) WL_X(FID_pf_fasta_fa_loop_k4) WL_X(FID_pf_fasta_fa_loop_c5) WL_X(FID_pf_fasta_fa_loop_c6) WL_X(FID_pf_fasta_fa_loop_c7) WL_X(FID_pf_fasta_fa_loop_c8) WL_X(FID_pf_fasta_fa_loop_c9) WL_X(FID_pf_fasta_fa_loop_c10) WL_X(FID_pf_fasta_fa_loop_k12) WL_X(FID_pf_fasta_fa_loop_c13) WL_X(FID_pf_fasta_fa_loop_k15) WL_X(FID_pf_fasta_fa_loop_k17) WL_X(FID_U32_read) WL_X(FID_ms_since) WL_X(FID_String_append) WL_X(FID_String_append_k1) WL_X(FID_pf_fasta_read_fasta) WL_X(FID_pf_fasta_read_fasta_c0) WL_X(FID_pf_fasta_read_fasta_c1) WL_X(FID_pf_fasta_read_fasta_k3) WL_X(FID_pf_fasta_read_fasta_c4) WL_X(FID_pf_fasta_read_fasta_c5) WL_X(FID_pf_fasta_read_fasta_c6) WL_X(FID_u32_or) WL_X(FID_u32_or_k1) WL_X(FID_is_flag) WL_X(FID_is_flag_k1) WL_X(FID_is_flag_k3) WL_X(FID_String_eq) WL_X(FID_set_opt) WL_X(FID_set_opt_k1) WL_X(FID_set_opt_k3) WL_X(FID_set_opt_k5) WL_X(FID_set_opt_k7) WL_X(FID_set_opt_k9) WL_X(FID_set_opt_k11) WL_X(FID_set_opt_k13) WL_X(FID_set_opt_k15) WL_X(FID_parse_args) WL_X(FID_parse_args_k1) WL_X(FID_IO_bind) WL_X(FID_IO_bind_c0) WL_X(FID_IO_bind_k2) WL_X(FID_main) WL_X(FID_main_c0) WL_X(FID_main_c1) WL_X(FID_main_k3) WL_X(FID_main_k5) WL_X(FID_main_k7) WL_X(FID_main_c8) WL_X(FID_main_c9) WL_X(FID_main_k11) WL_X(FID_main_c12) WL_X(FID_main_c13) WL_X(FID_main_c14) WL_X(FID_main_c15) WL_X(FID_main_c16) WL_X(FID_main_c17) WL_X(FID_main_k19) WL_X(FID_main_k21) WL_X(FID_main_c22) WL_X(FID_main_c23) WL_X(FID_main_k25) WL_X(FID_main_k27) WL_X(FID_main_k29) WL_X(FID_main_k31) WL_X(FID_main_k33) WL_X(FID_main_k35) WL_X(FID_main_k37) WL_X(FID_main_k39) WL_X(FID_main_k41) WL_X(FID_main_k43) WL_X(FID_main_k45) WL_X(FID_main_k47) WL_X(FID_main_k49) WL_X(FID_main_c50) WL_X(FID_main_c51) WL_X(FID_main_k53) WL_X(FID_main_c54) WL_X(FID_main_c55) WL_X(FID_main_c56) WL_X(FID_main_c57) WL_X(FID_main_k59) WL_X(FID_main_c60) WL_X(FID_main_c61) WL_X(FID_main_k63) WL_X(FID_main_c64) WL_X(FID_main_c65) WL_X(FID_IO_args) WL_X(FID_IO_print_err) WL_X(FID_IO_now) WL_X(FID_IO_get_env) WL_X(FID_File_open) WL_X(FID_File_close) WL_X(FID_File_read_bytes) WL_X(FID_File_write_bytes) WL_X(FID_spin_put_c0) WL_X(FID_spin_put_c1) WL_X(FID_spin_log_if_c0) WL_X(FID_spin_wrote_c0) WL_X(FID_spin_wrote_c1) WL_X(FID_spin_IO_try_c0) WL_X(FID_spin_IO_try_c1) WL_X(FID_spin_IO_pass_c0) WL_X(FID_spin_IO_pass_c1) WL_X(FID_IO_emit) WL_X(FID_Clo_apply) WL_X(FID_EXIT)
 #define MAIN_FID FID_main
 #define BLK_SHR 0
 
@@ -1574,7 +1631,7 @@ static u32 root_take(DEV u64* H, THR Term* v) {
 // Spins
 // =====
 
-CONSTV u64 STAT_IMG[] = { 48ull, term_pak(CID_SNil, 0), 45ull, term_pak(CID_SNil, 0), 43ull, term_pak(CID_SNil, 0), 101ull, term_pak(CID_SNil, 0), 46ull, term_pak(CID_SNil, 0), 48ull, term_ctr(CID_SCon, STAT_OFF + 8), 10ull, term_pak(CID_Nil, 0), 32ull, term_pak(CID_SNil, 0), 121ull, term_ctr(CID_SCon, STAT_OFF + 14), 108ull, term_ctr(CID_SCon, STAT_OFF + 16), 112ull, term_ctr(CID_SCon, STAT_OFF + 18), 112ull, term_ctr(CID_SCon, STAT_OFF + 20), 97ull, term_ctr(CID_SCon, STAT_OFF + 22), 43ull, term_ctr(CID_SCon, STAT_OFF + 24), 115ull, term_ctr(CID_SCon, STAT_OFF + 26), 112ull, term_ctr(CID_SCon, STAT_OFF + 28), 117ull, term_ctr(CID_SCon, STAT_OFF + 30), 111ull, term_ctr(CID_SCon, STAT_OFF + 32), 114ull, term_ctr(CID_SCon, STAT_OFF + 34), 103ull, term_ctr(CID_SCon, STAT_OFF + 36), 32ull, term_ctr(CID_SCon, STAT_OFF + 38), 116ull, term_ctr(CID_SCon, STAT_OFF + 14), 99ull, term_ctr(CID_SCon, STAT_OFF + 42), 97ull, term_ctr(CID_SCon, STAT_OFF + 44), 114ull, term_ctr(CID_SCon, STAT_OFF + 46), 116ull, term_ctr(CID_SCon, STAT_OFF + 48), 120ull, term_ctr(CID_SCon, STAT_OFF + 50), 101ull, term_ctr(CID_SCon, STAT_OFF + 52), 32ull, term_ctr(CID_SCon, STAT_OFF + 54), 58ull, term_ctr(CID_SCon, STAT_OFF + 56), 115ull, term_ctr(CID_SCon, STAT_OFF + 14), 115ull, term_ctr(CID_SCon, STAT_OFF + 60), 97ull, term_ctr(CID_SCon, STAT_OFF + 62), 112ull, term_ctr(CID_SCon, STAT_OFF + 64), 100ull, term_pak(CID_SNil, 0), 101ull, term_ctr(CID_SCon, STAT_OFF + 68), 108ull, term_ctr(CID_SCon, STAT_OFF + 70), 105ull, term_ctr(CID_SCon, STAT_OFF + 72), 97ull, term_ctr(CID_SCon, STAT_OFF + 74), 102ull, term_ctr(CID_SCon, STAT_OFF + 76), 32ull, term_ctr(CID_SCon, STAT_OFF + 78), 101ull, term_ctr(CID_SCon, STAT_OFF + 80), 116ull, term_ctr(CID_SCon, STAT_OFF + 82), 105ull, term_ctr(CID_SCon, STAT_OFF + 84), 114ull, term_ctr(CID_SCon, STAT_OFF + 86), 119ull, term_ctr(CID_SCon, STAT_OFF + 88), 108ull, term_ctr(CID_SCon, STAT_OFF + 14), 97ull, term_ctr(CID_SCon, STAT_OFF + 92), 110ull, term_ctr(CID_SCon, STAT_OFF + 94), 105ull, term_ctr(CID_SCon, STAT_OFF + 96), 102ull, term_ctr(CID_SCon, STAT_OFF + 98), 58ull, term_ctr(CID_SCon, STAT_OFF + 14), 110ull, term_ctr(CID_SCon, STAT_OFF + 102), 111ull, term_ctr(CID_SCon, STAT_OFF + 104), 105ull, term_ctr(CID_SCon, STAT_OFF + 106), 116ull, term_ctr(CID_SCon, STAT_OFF + 108), 99ull, term_ctr(CID_SCon, STAT_OFF + 110), 97ull, term_ctr(CID_SCon, STAT_OFF + 112), 114ull, term_ctr(CID_SCon, STAT_OFF + 114), 102ull, term_ctr(CID_SCon, STAT_OFF + 116), 32ull, term_ctr(CID_SCon, STAT_OFF + 118), 104ull, term_ctr(CID_SCon, STAT_OFF + 102), 116ull, term_ctr(CID_SCon, STAT_OFF + 122), 103ull, term_ctr(CID_SCon, STAT_OFF + 124), 110ull, term_ctr(CID_SCon, STAT_OFF + 126), 101ull, term_ctr(CID_SCon, STAT_OFF + 128), 108ull, term_ctr(CID_SCon, STAT_OFF + 130), 45ull, term_ctr(CID_SCon, STAT_OFF + 132), 114ull, term_ctr(CID_SCon, STAT_OFF + 134), 101ull, term_ctr(CID_SCon, STAT_OFF + 136), 109ull, term_ctr(CID_SCon, STAT_OFF + 138), 107ull, term_ctr(CID_SCon, STAT_OFF + 140), 44ull, term_pak(CID_Nil, 0), 119ull, term_pak(CID_SNil, 0), 69ull, term_pak(CID_SNil, 0), 77ull, term_ctr(CID_SCon, STAT_OFF + 148), 73ull, term_ctr(CID_SCon, STAT_OFF + 150), 84ull, term_ctr(CID_SCon, STAT_OFF + 152), 95ull, term_ctr(CID_SCon, STAT_OFF + 154), 70ull, term_ctr(CID_SCon, STAT_OFF + 156), 80ull, term_ctr(CID_SCon, STAT_OFF + 158), 114ull, term_pak(CID_SNil, 0), 83ull, term_pak(CID_SNil, 0), 84ull, term_ctr(CID_SCon, STAT_OFF + 164), 82ull, term_ctr(CID_SCon, STAT_OFF + 166), 45ull, term_ctr(CID_SCon, STAT_OFF + 168), 32ull, term_ctr(CID_SCon, STAT_OFF + 170), 78ull, term_ctr(CID_SCon, STAT_OFF + 172), 32ull, term_ctr(CID_SCon, STAT_OFF + 174), 115ull, term_ctr(CID_SCon, STAT_OFF + 176), 100ull, term_ctr(CID_SCon, STAT_OFF + 178), 97ull, term_ctr(CID_SCon, STAT_OFF + 180), 101ull, term_ctr(CID_SCon, STAT_OFF + 182), 114ull, term_ctr(CID_SCon, STAT_OFF + 184), 104ull, term_ctr(CID_SCon, STAT_OFF + 186), 116ull, term_ctr(CID_SCon, STAT_OFF + 188), 45ull, term_ctr(CID_SCon, STAT_OFF + 190), 45ull, term_ctr(CID_SCon, STAT_OFF + 192), 32ull, term_ctr(CID_SCon, STAT_OFF + 194), 83ull, term_ctr(CID_SCon, STAT_OFF + 196), 84ull, term_ctr(CID_SCon, STAT_OFF + 198), 82ull, term_ctr(CID_SCon, STAT_OFF + 200), 43ull, term_ctr(CID_SCon, STAT_OFF + 202), 32ull, term_ctr(CID_SCon, STAT_OFF + 204), 93ull, term_ctr(CID_SCon, STAT_OFF + 206), 48ull, term_ctr(CID_SCon, STAT_OFF + 208), 32ull, term_ctr(CID_SCon, STAT_OFF + 210), 115ull, term_ctr(CID_SCon, STAT_OFF + 212), 113ull, term_ctr(CID_SCon, STAT_OFF + 214), 101ull, term_ctr(CID_SCon, STAT_OFF + 216), 115ull, term_ctr(CID_SCon, STAT_OFF + 218), 45ull, term_ctr(CID_SCon, STAT_OFF + 220), 120ull, term_ctr(CID_SCon, STAT_OFF + 222), 97ull, term_ctr(CID_SCon, STAT_OFF + 224), 109ull, term_ctr(CID_SCon, STAT_OFF + 226), 45ull, term_ctr(CID_SCon, STAT_OFF + 228), 45ull, term_ctr(CID_SCon, STAT_OFF + 230), 91ull, term_ctr(CID_SCon, STAT_OFF + 232), 32ull, term_ctr(CID_SCon, STAT_OFF + 234), 93ull, term_ctr(CID_SCon, STAT_OFF + 236), 49ull, term_ctr(CID_SCon, STAT_OFF + 238), 32ull, term_ctr(CID_SCon, STAT_OFF + 240), 110ull, term_ctr(CID_SCon, STAT_OFF + 242), 111ull, term_ctr(CID_SCon, STAT_OFF + 244), 105ull, term_ctr(CID_SCon, STAT_OFF + 246), 116ull, term_ctr(CID_SCon, STAT_OFF + 248), 99ull, term_ctr(CID_SCon, STAT_OFF + 250), 97ull, term_ctr(CID_SCon, STAT_OFF + 252), 114ull, term_ctr(CID_SCon, STAT_OFF + 254), 102ull, term_ctr(CID_SCon, STAT_OFF + 256), 45ull, term_ctr(CID_SCon, STAT_OFF + 258), 115ull, term_ctr(CID_SCon, STAT_OFF + 260), 114ull, term_ctr(CID_SCon, STAT_OFF + 262), 101ull, term_ctr(CID_SCon, STAT_OFF + 264), 109ull, term_ctr(CID_SCon, STAT_OFF + 266), 107ull, term_ctr(CID_SCon, STAT_OFF + 268), 45ull, term_ctr(CID_SCon, STAT_OFF + 270), 45ull, term_ctr(CID_SCon, STAT_OFF + 272), 91ull, term_ctr(CID_SCon, STAT_OFF + 274), 32ull, term_ctr(CID_SCon, STAT_OFF + 276), 93ull, term_ctr(CID_SCon, STAT_OFF + 278), 48ull, term_ctr(CID_SCon, STAT_OFF + 280), 32ull, term_ctr(CID_SCon, STAT_OFF + 282), 101ull, term_ctr(CID_SCon, STAT_OFF + 284), 122ull, term_ctr(CID_SCon, STAT_OFF + 286), 105ull, term_ctr(CID_SCon, STAT_OFF + 288), 115ull, term_ctr(CID_SCon, STAT_OFF + 290), 45ull, term_ctr(CID_SCon, STAT_OFF + 292), 104ull, term_ctr(CID_SCon, STAT_OFF + 294), 99ull, term_ctr(CID_SCon, STAT_OFF + 296), 116ull, term_ctr(CID_SCon, STAT_OFF + 298), 97ull, term_ctr(CID_SCon, STAT_OFF + 300), 98ull, term_ctr(CID_SCon, STAT_OFF + 302), 45ull, term_ctr(CID_SCon, STAT_OFF + 304), 45ull, term_ctr(CID_SCon, STAT_OFF + 306), 91ull, term_ctr(CID_SCon, STAT_OFF + 308), 32ull, term_ctr(CID_SCon, STAT_OFF + 310), 93ull, term_ctr(CID_SCon, STAT_OFF + 312), 55ull, term_ctr(CID_SCon, STAT_OFF + 314), 46ull, term_ctr(CID_SCon, STAT_OFF + 316), 48ull, term_ctr(CID_SCon, STAT_OFF + 318), 32ull, term_ctr(CID_SCon, STAT_OFF + 320), 116ull, term_ctr(CID_SCon, STAT_OFF + 322), 110ull, term_ctr(CID_SCon, STAT_OFF + 324), 101ull, term_ctr(CID_SCon, STAT_OFF + 326), 100ull, term_ctr(CID_SCon, STAT_OFF + 328), 105ull, term_ctr(CID_SCon, STAT_OFF + 330), 45ull, term_ctr(CID_SCon, STAT_OFF + 332), 110ull, term_ctr(CID_SCon, STAT_OFF + 334), 105ull, term_ctr(CID_SCon, STAT_OFF + 336), 109ull, term_ctr(CID_SCon, STAT_OFF + 338), 45ull, term_ctr(CID_SCon, STAT_OFF + 340), 45ull, term_ctr(CID_SCon, STAT_OFF + 342), 91ull, term_ctr(CID_SCon, STAT_OFF + 344), 32ull, term_ctr(CID_SCon, STAT_OFF + 346), 93ull, term_ctr(CID_SCon, STAT_OFF + 348), 48ull, term_ctr(CID_SCon, STAT_OFF + 350), 50ull, term_ctr(CID_SCon, STAT_OFF + 352), 32ull, term_ctr(CID_SCon, STAT_OFF + 354), 115ull, term_ctr(CID_SCon, STAT_OFF + 356), 114ull, term_ctr(CID_SCon, STAT_OFF + 358), 101ull, term_ctr(CID_SCon, STAT_OFF + 360), 109ull, term_ctr(CID_SCon, STAT_OFF + 362), 107ull, term_ctr(CID_SCon, STAT_OFF + 364), 45ull, term_ctr(CID_SCon, STAT_OFF + 366), 110ull, term_ctr(CID_SCon, STAT_OFF + 368), 105ull, term_ctr(CID_SCon, STAT_OFF + 370), 109ull, term_ctr(CID_SCon, STAT_OFF + 372), 45ull, term_ctr(CID_SCon, STAT_OFF + 374), 45ull, term_ctr(CID_SCon, STAT_OFF + 376), 91ull, term_ctr(CID_SCon, STAT_OFF + 378), 32ull, term_ctr(CID_SCon, STAT_OFF + 380), 93ull, term_ctr(CID_SCon, STAT_OFF + 382), 53ull, term_ctr(CID_SCon, STAT_OFF + 384), 50ull, term_ctr(CID_SCon, STAT_OFF + 386), 32ull, term_ctr(CID_SCon, STAT_OFF + 388), 107ull, term_ctr(CID_SCon, STAT_OFF + 390), 45ull, term_ctr(CID_SCon, STAT_OFF + 392), 91ull, term_ctr(CID_SCon, STAT_OFF + 394), 32ull, term_ctr(CID_SCon, STAT_OFF + 396), 116ull, term_ctr(CID_SCon, STAT_OFF + 398), 120ull, term_ctr(CID_SCon, STAT_OFF + 400), 116ull, term_ctr(CID_SCon, STAT_OFF + 402), 46ull, term_ctr(CID_SCon, STAT_OFF + 404), 114ull, term_ctr(CID_SCon, STAT_OFF + 406), 116ull, term_ctr(CID_SCon, STAT_OFF + 408), 108ull, term_ctr(CID_SCon, STAT_OFF + 410), 102ull, term_ctr(CID_SCon, STAT_OFF + 412), 32ull, term_ctr(CID_SCon, STAT_OFF + 414), 111ull, term_ctr(CID_SCon, STAT_OFF + 416), 45ull, term_ctr(CID_SCon, STAT_OFF + 418), 32ull, term_ctr(CID_SCon, STAT_OFF + 420), 97ull, term_ctr(CID_SCon, STAT_OFF + 422), 116ull, term_ctr(CID_SCon, STAT_OFF + 424), 115ull, term_ctr(CID_SCon, STAT_OFF + 426), 97ull, term_ctr(CID_SCon, STAT_OFF + 428), 102ull, term_ctr(CID_SCon, STAT_OFF + 430), 46ull, term_ctr(CID_SCon, STAT_OFF + 432), 110ull, term_ctr(CID_SCon, STAT_OFF + 434), 105ull, term_ctr(CID_SCon, STAT_OFF + 436), 32ull, term_ctr(CID_SCon, STAT_OFF + 438), 105ull, term_ctr(CID_SCon, STAT_OFF + 440), 45ull, term_ctr(CID_SCon, STAT_OFF + 442), 32ull, term_ctr(CID_SCon, STAT_OFF + 444), 100ull, term_ctr(CID_SCon, STAT_OFF + 446), 110ull, term_ctr(CID_SCon, STAT_OFF + 448), 101ull, term_ctr(CID_SCon, STAT_OFF + 450), 98ull, term_ctr(CID_SCon, STAT_OFF + 452), 45ull, term_ctr(CID_SCon, STAT_OFF + 454), 98ull, term_ctr(CID_SCon, STAT_OFF + 456), 100ull, term_ctr(CID_SCon, STAT_OFF + 458), 45ull, term_ctr(CID_SCon, STAT_OFF + 460), 114ull, term_ctr(CID_SCon, STAT_OFF + 462), 101ull, term_ctr(CID_SCon, STAT_OFF + 464), 109ull, term_ctr(CID_SCon, STAT_OFF + 466), 107ull, term_ctr(CID_SCon, STAT_OFF + 468), 32ull, term_ctr(CID_SCon, STAT_OFF + 470), 58ull, term_ctr(CID_SCon, STAT_OFF + 472), 101ull, term_ctr(CID_SCon, STAT_OFF + 474), 103ull, term_ctr(CID_SCon, STAT_OFF + 476), 97ull, term_ctr(CID_SCon, STAT_OFF + 478), 115ull, term_ctr(CID_SCon, STAT_OFF + 480), 117ull, term_ctr(CID_SCon, STAT_OFF + 482), 105ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 486), 110ull, term_pak(CID_SNil, 0), 105ull, term_ctr(CID_SCon, STAT_OFF + 490), 45ull, term_ctr(CID_SCon, STAT_OFF + 492), 45ull, term_ctr(CID_SCon, STAT_OFF + 494), 111ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 498), 116ull, term_pak(CID_SNil, 0), 117ull, term_ctr(CID_SCon, STAT_OFF + 502), 111ull, term_ctr(CID_SCon, STAT_OFF + 504), 45ull, term_ctr(CID_SCon, STAT_OFF + 506), 45ull, term_ctr(CID_SCon, STAT_OFF + 508), 107ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 512), 45ull, term_ctr(CID_SCon, STAT_OFF + 514), 115ull, term_pak(CID_SNil, 0), 114ull, term_ctr(CID_SCon, STAT_OFF + 518), 101ull, term_ctr(CID_SCon, STAT_OFF + 520), 109ull, term_ctr(CID_SCon, STAT_OFF + 522), 107ull, term_ctr(CID_SCon, STAT_OFF + 524), 45ull, term_ctr(CID_SCon, STAT_OFF + 526), 110ull, term_ctr(CID_SCon, STAT_OFF + 528), 105ull, term_ctr(CID_SCon, STAT_OFF + 530), 109ull, term_ctr(CID_SCon, STAT_OFF + 532), 45ull, term_ctr(CID_SCon, STAT_OFF + 534), 45ull, term_ctr(CID_SCon, STAT_OFF + 536), 110ull, term_ctr(CID_SCon, STAT_OFF + 502), 101ull, term_ctr(CID_SCon, STAT_OFF + 540), 100ull, term_ctr(CID_SCon, STAT_OFF + 542), 105ull, term_ctr(CID_SCon, STAT_OFF + 544), 45ull, term_ctr(CID_SCon, STAT_OFF + 546), 110ull, term_ctr(CID_SCon, STAT_OFF + 548), 105ull, term_ctr(CID_SCon, STAT_OFF + 550), 109ull, term_ctr(CID_SCon, STAT_OFF + 552), 45ull, term_ctr(CID_SCon, STAT_OFF + 554), 45ull, term_ctr(CID_SCon, STAT_OFF + 556), 122ull, term_ctr(CID_SCon, STAT_OFF + 6), 105ull, term_ctr(CID_SCon, STAT_OFF + 560), 115ull, term_ctr(CID_SCon, STAT_OFF + 562), 45ull, term_ctr(CID_SCon, STAT_OFF + 564), 104ull, term_ctr(CID_SCon, STAT_OFF + 566), 99ull, term_ctr(CID_SCon, STAT_OFF + 568), 116ull, term_ctr(CID_SCon, STAT_OFF + 570), 97ull, term_ctr(CID_SCon, STAT_OFF + 572), 98ull, term_ctr(CID_SCon, STAT_OFF + 574), 45ull, term_ctr(CID_SCon, STAT_OFF + 576), 45ull, term_ctr(CID_SCon, STAT_OFF + 578), 111ull, term_ctr(CID_SCon, STAT_OFF + 490), 105ull, term_ctr(CID_SCon, STAT_OFF + 582), 116ull, term_ctr(CID_SCon, STAT_OFF + 584), 99ull, term_ctr(CID_SCon, STAT_OFF + 586), 97ull, term_ctr(CID_SCon, STAT_OFF + 588), 114ull, term_ctr(CID_SCon, STAT_OFF + 590), 102ull, term_ctr(CID_SCon, STAT_OFF + 592), 45ull, term_ctr(CID_SCon, STAT_OFF + 594), 115ull, term_ctr(CID_SCon, STAT_OFF + 596), 114ull, term_ctr(CID_SCon, STAT_OFF + 598), 101ull, term_ctr(CID_SCon, STAT_OFF + 600), 109ull, term_ctr(CID_SCon, STAT_OFF + 602), 107ull, term_ctr(CID_SCon, STAT_OFF + 604), 45ull, term_ctr(CID_SCon, STAT_OFF + 606), 45ull, term_ctr(CID_SCon, STAT_OFF + 608), 113ull, term_ctr(CID_SCon, STAT_OFF + 518), 101ull, term_ctr(CID_SCon, STAT_OFF + 612), 115ull, term_ctr(CID_SCon, STAT_OFF + 614), 45ull, term_ctr(CID_SCon, STAT_OFF + 616), 120ull, term_ctr(CID_SCon, STAT_OFF + 618), 97ull, term_ctr(CID_SCon, STAT_OFF + 620), 109ull, term_ctr(CID_SCon, STAT_OFF + 622), 45ull, term_ctr(CID_SCon, STAT_OFF + 624), 45ull, term_ctr(CID_SCon, STAT_OFF + 626), 53ull, term_pak(CID_SNil, 0), 50ull, term_ctr(CID_SCon, STAT_OFF + 630), 50ull, term_ctr(CID_SCon, STAT_OFF + 0), 55ull, term_pak(CID_SNil, 0), 46ull, term_ctr(CID_SCon, STAT_OFF + 636), 48ull, term_ctr(CID_SCon, STAT_OFF + 638), 49ull, term_pak(CID_SNil, 0) };
+CONSTV u64 STAT_IMG[] = { 48ull, term_pak(CID_SNil, 0), 45ull, term_pak(CID_SNil, 0), 43ull, term_pak(CID_SNil, 0), 101ull, term_pak(CID_SNil, 0), 46ull, term_pak(CID_SNil, 0), 48ull, term_ctr(CID_SCon, STAT_OFF + 8), 10ull, term_pak(CID_Nil, 0), 32ull, term_pak(CID_SNil, 0), 121ull, term_ctr(CID_SCon, STAT_OFF + 14), 108ull, term_ctr(CID_SCon, STAT_OFF + 16), 112ull, term_ctr(CID_SCon, STAT_OFF + 18), 112ull, term_ctr(CID_SCon, STAT_OFF + 20), 97ull, term_ctr(CID_SCon, STAT_OFF + 22), 43ull, term_ctr(CID_SCon, STAT_OFF + 24), 115ull, term_ctr(CID_SCon, STAT_OFF + 26), 112ull, term_ctr(CID_SCon, STAT_OFF + 28), 117ull, term_ctr(CID_SCon, STAT_OFF + 30), 111ull, term_ctr(CID_SCon, STAT_OFF + 32), 114ull, term_ctr(CID_SCon, STAT_OFF + 34), 103ull, term_ctr(CID_SCon, STAT_OFF + 36), 32ull, term_ctr(CID_SCon, STAT_OFF + 38), 116ull, term_ctr(CID_SCon, STAT_OFF + 14), 99ull, term_ctr(CID_SCon, STAT_OFF + 42), 97ull, term_ctr(CID_SCon, STAT_OFF + 44), 114ull, term_ctr(CID_SCon, STAT_OFF + 46), 116ull, term_ctr(CID_SCon, STAT_OFF + 48), 120ull, term_ctr(CID_SCon, STAT_OFF + 50), 101ull, term_ctr(CID_SCon, STAT_OFF + 52), 32ull, term_ctr(CID_SCon, STAT_OFF + 54), 58ull, term_ctr(CID_SCon, STAT_OFF + 56), 115ull, term_ctr(CID_SCon, STAT_OFF + 14), 115ull, term_ctr(CID_SCon, STAT_OFF + 60), 97ull, term_ctr(CID_SCon, STAT_OFF + 62), 112ull, term_ctr(CID_SCon, STAT_OFF + 64), 100ull, term_pak(CID_SNil, 0), 101ull, term_ctr(CID_SCon, STAT_OFF + 68), 108ull, term_ctr(CID_SCon, STAT_OFF + 70), 105ull, term_ctr(CID_SCon, STAT_OFF + 72), 97ull, term_ctr(CID_SCon, STAT_OFF + 74), 102ull, term_ctr(CID_SCon, STAT_OFF + 76), 32ull, term_ctr(CID_SCon, STAT_OFF + 78), 101ull, term_ctr(CID_SCon, STAT_OFF + 80), 116ull, term_ctr(CID_SCon, STAT_OFF + 82), 105ull, term_ctr(CID_SCon, STAT_OFF + 84), 114ull, term_ctr(CID_SCon, STAT_OFF + 86), 119ull, term_ctr(CID_SCon, STAT_OFF + 88), 108ull, term_ctr(CID_SCon, STAT_OFF + 14), 97ull, term_ctr(CID_SCon, STAT_OFF + 92), 110ull, term_ctr(CID_SCon, STAT_OFF + 94), 105ull, term_ctr(CID_SCon, STAT_OFF + 96), 102ull, term_ctr(CID_SCon, STAT_OFF + 98), 58ull, term_ctr(CID_SCon, STAT_OFF + 14), 110ull, term_ctr(CID_SCon, STAT_OFF + 102), 111ull, term_ctr(CID_SCon, STAT_OFF + 104), 105ull, term_ctr(CID_SCon, STAT_OFF + 106), 116ull, term_ctr(CID_SCon, STAT_OFF + 108), 99ull, term_ctr(CID_SCon, STAT_OFF + 110), 97ull, term_ctr(CID_SCon, STAT_OFF + 112), 114ull, term_ctr(CID_SCon, STAT_OFF + 114), 102ull, term_ctr(CID_SCon, STAT_OFF + 116), 32ull, term_ctr(CID_SCon, STAT_OFF + 118), 104ull, term_ctr(CID_SCon, STAT_OFF + 102), 116ull, term_ctr(CID_SCon, STAT_OFF + 122), 103ull, term_ctr(CID_SCon, STAT_OFF + 124), 110ull, term_ctr(CID_SCon, STAT_OFF + 126), 101ull, term_ctr(CID_SCon, STAT_OFF + 128), 108ull, term_ctr(CID_SCon, STAT_OFF + 130), 45ull, term_ctr(CID_SCon, STAT_OFF + 132), 114ull, term_ctr(CID_SCon, STAT_OFF + 134), 101ull, term_ctr(CID_SCon, STAT_OFF + 136), 109ull, term_ctr(CID_SCon, STAT_OFF + 138), 107ull, term_ctr(CID_SCon, STAT_OFF + 140), 44ull, term_pak(CID_Nil, 0), 119ull, term_pak(CID_SNil, 0), 69ull, term_pak(CID_SNil, 0), 77ull, term_ctr(CID_SCon, STAT_OFF + 148), 73ull, term_ctr(CID_SCon, STAT_OFF + 150), 84ull, term_ctr(CID_SCon, STAT_OFF + 152), 95ull, term_ctr(CID_SCon, STAT_OFF + 154), 70ull, term_ctr(CID_SCon, STAT_OFF + 156), 80ull, term_ctr(CID_SCon, STAT_OFF + 158), 114ull, term_pak(CID_SNil, 0), 100ull, term_ctr(CID_SCon, STAT_OFF + 14), 97ull, term_ctr(CID_SCon, STAT_OFF + 164), 101ull, term_ctr(CID_SCon, STAT_OFF + 166), 114ull, term_ctr(CID_SCon, STAT_OFF + 168), 83ull, term_pak(CID_SNil, 0), 84ull, term_ctr(CID_SCon, STAT_OFF + 172), 82ull, term_ctr(CID_SCon, STAT_OFF + 174), 45ull, term_ctr(CID_SCon, STAT_OFF + 176), 32ull, term_ctr(CID_SCon, STAT_OFF + 178), 78ull, term_ctr(CID_SCon, STAT_OFF + 180), 32ull, term_ctr(CID_SCon, STAT_OFF + 182), 115ull, term_ctr(CID_SCon, STAT_OFF + 184), 100ull, term_ctr(CID_SCon, STAT_OFF + 186), 97ull, term_ctr(CID_SCon, STAT_OFF + 188), 101ull, term_ctr(CID_SCon, STAT_OFF + 190), 114ull, term_ctr(CID_SCon, STAT_OFF + 192), 104ull, term_ctr(CID_SCon, STAT_OFF + 194), 116ull, term_ctr(CID_SCon, STAT_OFF + 196), 45ull, term_ctr(CID_SCon, STAT_OFF + 198), 45ull, term_ctr(CID_SCon, STAT_OFF + 200), 32ull, term_ctr(CID_SCon, STAT_OFF + 202), 83ull, term_ctr(CID_SCon, STAT_OFF + 204), 84ull, term_ctr(CID_SCon, STAT_OFF + 206), 82ull, term_ctr(CID_SCon, STAT_OFF + 208), 43ull, term_ctr(CID_SCon, STAT_OFF + 210), 32ull, term_ctr(CID_SCon, STAT_OFF + 212), 93ull, term_ctr(CID_SCon, STAT_OFF + 214), 48ull, term_ctr(CID_SCon, STAT_OFF + 216), 32ull, term_ctr(CID_SCon, STAT_OFF + 218), 115ull, term_ctr(CID_SCon, STAT_OFF + 220), 113ull, term_ctr(CID_SCon, STAT_OFF + 222), 101ull, term_ctr(CID_SCon, STAT_OFF + 224), 115ull, term_ctr(CID_SCon, STAT_OFF + 226), 45ull, term_ctr(CID_SCon, STAT_OFF + 228), 120ull, term_ctr(CID_SCon, STAT_OFF + 230), 97ull, term_ctr(CID_SCon, STAT_OFF + 232), 109ull, term_ctr(CID_SCon, STAT_OFF + 234), 45ull, term_ctr(CID_SCon, STAT_OFF + 236), 45ull, term_ctr(CID_SCon, STAT_OFF + 238), 91ull, term_ctr(CID_SCon, STAT_OFF + 240), 32ull, term_ctr(CID_SCon, STAT_OFF + 242), 93ull, term_ctr(CID_SCon, STAT_OFF + 244), 49ull, term_ctr(CID_SCon, STAT_OFF + 246), 32ull, term_ctr(CID_SCon, STAT_OFF + 248), 110ull, term_ctr(CID_SCon, STAT_OFF + 250), 111ull, term_ctr(CID_SCon, STAT_OFF + 252), 105ull, term_ctr(CID_SCon, STAT_OFF + 254), 116ull, term_ctr(CID_SCon, STAT_OFF + 256), 99ull, term_ctr(CID_SCon, STAT_OFF + 258), 97ull, term_ctr(CID_SCon, STAT_OFF + 260), 114ull, term_ctr(CID_SCon, STAT_OFF + 262), 102ull, term_ctr(CID_SCon, STAT_OFF + 264), 45ull, term_ctr(CID_SCon, STAT_OFF + 266), 115ull, term_ctr(CID_SCon, STAT_OFF + 268), 114ull, term_ctr(CID_SCon, STAT_OFF + 270), 101ull, term_ctr(CID_SCon, STAT_OFF + 272), 109ull, term_ctr(CID_SCon, STAT_OFF + 274), 107ull, term_ctr(CID_SCon, STAT_OFF + 276), 45ull, term_ctr(CID_SCon, STAT_OFF + 278), 45ull, term_ctr(CID_SCon, STAT_OFF + 280), 91ull, term_ctr(CID_SCon, STAT_OFF + 282), 32ull, term_ctr(CID_SCon, STAT_OFF + 284), 93ull, term_ctr(CID_SCon, STAT_OFF + 286), 48ull, term_ctr(CID_SCon, STAT_OFF + 288), 32ull, term_ctr(CID_SCon, STAT_OFF + 290), 101ull, term_ctr(CID_SCon, STAT_OFF + 292), 122ull, term_ctr(CID_SCon, STAT_OFF + 294), 105ull, term_ctr(CID_SCon, STAT_OFF + 296), 115ull, term_ctr(CID_SCon, STAT_OFF + 298), 45ull, term_ctr(CID_SCon, STAT_OFF + 300), 104ull, term_ctr(CID_SCon, STAT_OFF + 302), 99ull, term_ctr(CID_SCon, STAT_OFF + 304), 116ull, term_ctr(CID_SCon, STAT_OFF + 306), 97ull, term_ctr(CID_SCon, STAT_OFF + 308), 98ull, term_ctr(CID_SCon, STAT_OFF + 310), 45ull, term_ctr(CID_SCon, STAT_OFF + 312), 45ull, term_ctr(CID_SCon, STAT_OFF + 314), 91ull, term_ctr(CID_SCon, STAT_OFF + 316), 32ull, term_ctr(CID_SCon, STAT_OFF + 318), 93ull, term_ctr(CID_SCon, STAT_OFF + 320), 55ull, term_ctr(CID_SCon, STAT_OFF + 322), 46ull, term_ctr(CID_SCon, STAT_OFF + 324), 48ull, term_ctr(CID_SCon, STAT_OFF + 326), 32ull, term_ctr(CID_SCon, STAT_OFF + 328), 116ull, term_ctr(CID_SCon, STAT_OFF + 330), 110ull, term_ctr(CID_SCon, STAT_OFF + 332), 101ull, term_ctr(CID_SCon, STAT_OFF + 334), 100ull, term_ctr(CID_SCon, STAT_OFF + 336), 105ull, term_ctr(CID_SCon, STAT_OFF + 338), 45ull, term_ctr(CID_SCon, STAT_OFF + 340), 110ull, term_ctr(CID_SCon, STAT_OFF + 342), 105ull, term_ctr(CID_SCon, STAT_OFF + 344), 109ull, term_ctr(CID_SCon, STAT_OFF + 346), 45ull, term_ctr(CID_SCon, STAT_OFF + 348), 45ull, term_ctr(CID_SCon, STAT_OFF + 350), 91ull, term_ctr(CID_SCon, STAT_OFF + 352), 32ull, term_ctr(CID_SCon, STAT_OFF + 354), 93ull, term_ctr(CID_SCon, STAT_OFF + 356), 48ull, term_ctr(CID_SCon, STAT_OFF + 358), 50ull, term_ctr(CID_SCon, STAT_OFF + 360), 32ull, term_ctr(CID_SCon, STAT_OFF + 362), 115ull, term_ctr(CID_SCon, STAT_OFF + 364), 114ull, term_ctr(CID_SCon, STAT_OFF + 366), 101ull, term_ctr(CID_SCon, STAT_OFF + 368), 109ull, term_ctr(CID_SCon, STAT_OFF + 370), 107ull, term_ctr(CID_SCon, STAT_OFF + 372), 45ull, term_ctr(CID_SCon, STAT_OFF + 374), 110ull, term_ctr(CID_SCon, STAT_OFF + 376), 105ull, term_ctr(CID_SCon, STAT_OFF + 378), 109ull, term_ctr(CID_SCon, STAT_OFF + 380), 45ull, term_ctr(CID_SCon, STAT_OFF + 382), 45ull, term_ctr(CID_SCon, STAT_OFF + 384), 91ull, term_ctr(CID_SCon, STAT_OFF + 386), 32ull, term_ctr(CID_SCon, STAT_OFF + 388), 93ull, term_ctr(CID_SCon, STAT_OFF + 390), 53ull, term_ctr(CID_SCon, STAT_OFF + 392), 50ull, term_ctr(CID_SCon, STAT_OFF + 394), 32ull, term_ctr(CID_SCon, STAT_OFF + 396), 107ull, term_ctr(CID_SCon, STAT_OFF + 398), 45ull, term_ctr(CID_SCon, STAT_OFF + 400), 91ull, term_ctr(CID_SCon, STAT_OFF + 402), 32ull, term_ctr(CID_SCon, STAT_OFF + 404), 116ull, term_ctr(CID_SCon, STAT_OFF + 406), 120ull, term_ctr(CID_SCon, STAT_OFF + 408), 116ull, term_ctr(CID_SCon, STAT_OFF + 410), 46ull, term_ctr(CID_SCon, STAT_OFF + 412), 114ull, term_ctr(CID_SCon, STAT_OFF + 414), 116ull, term_ctr(CID_SCon, STAT_OFF + 416), 108ull, term_ctr(CID_SCon, STAT_OFF + 418), 102ull, term_ctr(CID_SCon, STAT_OFF + 420), 32ull, term_ctr(CID_SCon, STAT_OFF + 422), 111ull, term_ctr(CID_SCon, STAT_OFF + 424), 45ull, term_ctr(CID_SCon, STAT_OFF + 426), 32ull, term_ctr(CID_SCon, STAT_OFF + 428), 97ull, term_ctr(CID_SCon, STAT_OFF + 430), 116ull, term_ctr(CID_SCon, STAT_OFF + 432), 115ull, term_ctr(CID_SCon, STAT_OFF + 434), 97ull, term_ctr(CID_SCon, STAT_OFF + 436), 102ull, term_ctr(CID_SCon, STAT_OFF + 438), 46ull, term_ctr(CID_SCon, STAT_OFF + 440), 110ull, term_ctr(CID_SCon, STAT_OFF + 442), 105ull, term_ctr(CID_SCon, STAT_OFF + 444), 32ull, term_ctr(CID_SCon, STAT_OFF + 446), 105ull, term_ctr(CID_SCon, STAT_OFF + 448), 45ull, term_ctr(CID_SCon, STAT_OFF + 450), 32ull, term_ctr(CID_SCon, STAT_OFF + 452), 100ull, term_ctr(CID_SCon, STAT_OFF + 454), 110ull, term_ctr(CID_SCon, STAT_OFF + 456), 101ull, term_ctr(CID_SCon, STAT_OFF + 458), 98ull, term_ctr(CID_SCon, STAT_OFF + 460), 45ull, term_ctr(CID_SCon, STAT_OFF + 462), 98ull, term_ctr(CID_SCon, STAT_OFF + 464), 100ull, term_ctr(CID_SCon, STAT_OFF + 466), 45ull, term_ctr(CID_SCon, STAT_OFF + 468), 114ull, term_ctr(CID_SCon, STAT_OFF + 470), 101ull, term_ctr(CID_SCon, STAT_OFF + 472), 109ull, term_ctr(CID_SCon, STAT_OFF + 474), 107ull, term_ctr(CID_SCon, STAT_OFF + 476), 32ull, term_ctr(CID_SCon, STAT_OFF + 478), 58ull, term_ctr(CID_SCon, STAT_OFF + 480), 101ull, term_ctr(CID_SCon, STAT_OFF + 482), 103ull, term_ctr(CID_SCon, STAT_OFF + 484), 97ull, term_ctr(CID_SCon, STAT_OFF + 486), 115ull, term_ctr(CID_SCon, STAT_OFF + 488), 117ull, term_ctr(CID_SCon, STAT_OFF + 490), 105ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 494), 110ull, term_pak(CID_SNil, 0), 105ull, term_ctr(CID_SCon, STAT_OFF + 498), 45ull, term_ctr(CID_SCon, STAT_OFF + 500), 45ull, term_ctr(CID_SCon, STAT_OFF + 502), 111ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 506), 116ull, term_pak(CID_SNil, 0), 117ull, term_ctr(CID_SCon, STAT_OFF + 510), 111ull, term_ctr(CID_SCon, STAT_OFF + 512), 45ull, term_ctr(CID_SCon, STAT_OFF + 514), 45ull, term_ctr(CID_SCon, STAT_OFF + 516), 107ull, term_pak(CID_SNil, 0), 45ull, term_ctr(CID_SCon, STAT_OFF + 520), 45ull, term_ctr(CID_SCon, STAT_OFF + 522), 115ull, term_pak(CID_SNil, 0), 114ull, term_ctr(CID_SCon, STAT_OFF + 526), 101ull, term_ctr(CID_SCon, STAT_OFF + 528), 109ull, term_ctr(CID_SCon, STAT_OFF + 530), 107ull, term_ctr(CID_SCon, STAT_OFF + 532), 45ull, term_ctr(CID_SCon, STAT_OFF + 534), 110ull, term_ctr(CID_SCon, STAT_OFF + 536), 105ull, term_ctr(CID_SCon, STAT_OFF + 538), 109ull, term_ctr(CID_SCon, STAT_OFF + 540), 45ull, term_ctr(CID_SCon, STAT_OFF + 542), 45ull, term_ctr(CID_SCon, STAT_OFF + 544), 110ull, term_ctr(CID_SCon, STAT_OFF + 510), 101ull, term_ctr(CID_SCon, STAT_OFF + 548), 100ull, term_ctr(CID_SCon, STAT_OFF + 550), 105ull, term_ctr(CID_SCon, STAT_OFF + 552), 45ull, term_ctr(CID_SCon, STAT_OFF + 554), 110ull, term_ctr(CID_SCon, STAT_OFF + 556), 105ull, term_ctr(CID_SCon, STAT_OFF + 558), 109ull, term_ctr(CID_SCon, STAT_OFF + 560), 45ull, term_ctr(CID_SCon, STAT_OFF + 562), 45ull, term_ctr(CID_SCon, STAT_OFF + 564), 122ull, term_ctr(CID_SCon, STAT_OFF + 6), 105ull, term_ctr(CID_SCon, STAT_OFF + 568), 115ull, term_ctr(CID_SCon, STAT_OFF + 570), 45ull, term_ctr(CID_SCon, STAT_OFF + 572), 104ull, term_ctr(CID_SCon, STAT_OFF + 574), 99ull, term_ctr(CID_SCon, STAT_OFF + 576), 116ull, term_ctr(CID_SCon, STAT_OFF + 578), 97ull, term_ctr(CID_SCon, STAT_OFF + 580), 98ull, term_ctr(CID_SCon, STAT_OFF + 582), 45ull, term_ctr(CID_SCon, STAT_OFF + 584), 45ull, term_ctr(CID_SCon, STAT_OFF + 586), 111ull, term_ctr(CID_SCon, STAT_OFF + 498), 105ull, term_ctr(CID_SCon, STAT_OFF + 590), 116ull, term_ctr(CID_SCon, STAT_OFF + 592), 99ull, term_ctr(CID_SCon, STAT_OFF + 594), 97ull, term_ctr(CID_SCon, STAT_OFF + 596), 114ull, term_ctr(CID_SCon, STAT_OFF + 598), 102ull, term_ctr(CID_SCon, STAT_OFF + 600), 45ull, term_ctr(CID_SCon, STAT_OFF + 602), 115ull, term_ctr(CID_SCon, STAT_OFF + 604), 114ull, term_ctr(CID_SCon, STAT_OFF + 606), 101ull, term_ctr(CID_SCon, STAT_OFF + 608), 109ull, term_ctr(CID_SCon, STAT_OFF + 610), 107ull, term_ctr(CID_SCon, STAT_OFF + 612), 45ull, term_ctr(CID_SCon, STAT_OFF + 614), 45ull, term_ctr(CID_SCon, STAT_OFF + 616), 113ull, term_ctr(CID_SCon, STAT_OFF + 526), 101ull, term_ctr(CID_SCon, STAT_OFF + 620), 115ull, term_ctr(CID_SCon, STAT_OFF + 622), 45ull, term_ctr(CID_SCon, STAT_OFF + 624), 120ull, term_ctr(CID_SCon, STAT_OFF + 626), 97ull, term_ctr(CID_SCon, STAT_OFF + 628), 109ull, term_ctr(CID_SCon, STAT_OFF + 630), 45ull, term_ctr(CID_SCon, STAT_OFF + 632), 45ull, term_ctr(CID_SCon, STAT_OFF + 634), 53ull, term_pak(CID_SNil, 0), 50ull, term_ctr(CID_SCon, STAT_OFF + 638), 50ull, term_ctr(CID_SCon, STAT_OFF + 0), 55ull, term_pak(CID_SNil, 0), 46ull, term_ctr(CID_SCon, STAT_OFF + 644), 48ull, term_ctr(CID_SCon, STAT_OFF + 646), 49ull, term_pak(CID_SNil, 0) };
 
 INLINE Term spin_pf_core_em_r(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, Term r4, u32 r5);
 INLINE Term spin_pf_num_mulhi(Env e, THR Term* o, u32 r0, u32 r1);
@@ -1771,6 +1828,9 @@ INLINE Term spin_pf_core_gt_scattered(Env e, THR Term* o, u32 r0, u32 r1, u32 r2
 INLINE Term spin_pf_core_ap_step(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, u32 r4);
 INLINE Term spin_pf_core_ad_r(Env e, THR Term* o, Term r0, u32 r1, Term r2, u32 r3);
 INLINE Term spin_String_reverse_go(Env e, THR Term* o, Term r0, Term r1);
+INLINE Term spin_pf_fasta_drop_cr_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2);
+INLINE Term spin_pf_fasta_seg_reverse(Env e, THR Term* o, Term r0, Term r1);
+INLINE Term spin_pf_fasta_bytes_reverse(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_split_r(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, Term r6, u32 r7);
 INLINE Term spin_pf_core_ext_seg(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14, u32 r15, u32 r16, u32 r17, u32 r18, u32 r19, u32 r20, u32 r21, u32 r22, u32 r23, u32 r24, u32 r25, u32 r26, Term r27, Term r28, u32 r29, Term r30, u32 r31);
 INLINE Term spin_pf_sel_se_add(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, Term r5, Term r6);
@@ -1787,7 +1847,12 @@ INLINE Term spin_pf_core_ap_go(Env e, THR Term* o, Term r0, Term r1, u32 r2, u32
 INLINE Term spin_pf_core_ap_fin(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, u32 r4);
 INLINE Term spin_pf_core_ad_step(Env e, THR Term* o, Term r0, Term r1, u32 r2);
 INLINE Term spin_String_reverse(Env e, THR Term* o, Term r0);
-INLINE Term spin_pf_fasta_drop_cr_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2);
+INLINE Term spin_pf_fasta_drop_cr(Env e, THR Term* o, Term r0);
+INLINE Term spin_pf_fasta_push_full(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_shr(Env e, THR Term* o, u32 r0, u32 r1);
+INLINE Term spin_pf_fasta_sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2);
+INLINE Term spin_pf_fasta_seg_keep(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_finish_copy(Env e, THR Term* o, u32 r0, Term r1, u32 r2, Term r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, Term r9, Term r10);
 INLINE Term spin_pf_core_split_step(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, Term r6);
 INLINE Term spin_pf_core_blks_rev(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_seg_run(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14, u32 r15, Term r16, Term r17, Term r18, u32 r19);
@@ -1796,7 +1861,6 @@ INLINE Term spin_pf_sel_ra_go(Env e, THR Term* o, Term r0, u32 r1, Term r2, Term
 INLINE Term spin_pf_sel_ra_rows(Env e, THR Term* o, Term r0, Term r1, Term r2, Term r3, Term r4, u32 r5);
 INLINE Term spin_pf_core_bump_at(Env e, THR Term* o, u32 r0, u32 r1, Term r2, u32 r3);
 INLINE Term spin_pf_core_pf_r(Env e, THR Term* o, u32 r0, u32 r1, Term r2, u32 r3);
-INLINE Term spin_Nat_show_put(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_hx_go(Env e, THR Term* o, Term r0, Term r1, Term r2, u32 r3, u32 r4);
 INLINE Term spin_pf_core_hx_e(Env e, THR Term* o, Term r0, Term r1, u32 r2, u32 r3);
 INLINE Term spin_pf_core_rx_pass(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3);
@@ -1812,14 +1876,25 @@ INLINE Term spin_pf_core_ad_go(Env e, THR Term* o, Term r0, Term r1, Term r2, u3
 INLINE Term spin_pf_core_ad_fin(Env e, THR Term* o, Term r0, Term r1, u32 r2);
 INLINE Term spin_pf_num_zeros(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_num_str_split(Env e, THR Term* o, Term r0, Term r1, Term r2);
-INLINE Term spin_pf_fasta_drop_cr(Env e, THR Term* o, Term r0);
-INLINE Term spin_pf_fasta_push_full(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_set_mode(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_name_end(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_name_push(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_push_base(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_seg_close(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_bump_len(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_finish(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_finish_closed(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_drop(Env e, THR Term* o, Term r0, Term r1);
+INLINE Term spin_pf_fasta_sel_list(Env e, THR Term* o, u32 r0, Term r1, Term r2);
+INLINE Term spin_pf_fasta_piece(Env e, THR Term* o, u32 r0, u32 r1, Term r2);
+INLINE Term spin_pf_fasta_piece_all(Env e, THR Term* o, u32 r0, Term r1);
 INLINE Term spin_pf_core_sl_rev(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_ext_segs(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14, Term r15, Term r16, Term r17, u32 r18);
 INLINE Term spin_pf_core_sw_done(Env e, THR Term* o, Term r0, Term r1, Term r2, Term r3, Term r4, Term r5, u32 r6);
 INLINE Term spin_pf_sel_sc_rows(Env e, THR Term* o, Term r0, u32 r1, Term r2, Term r3);
 INLINE Term spin_pf_sel_sel_scattered(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, Term r4);
 INLINE Term spin_pf_core_pf_step(Env e, THR Term* o, Term r0, u32 r1, u32 r2);
+INLINE Term spin_pf_fasta_copy_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5);
 INLINE Term spin_pf_core_ht_records(Env e, THR Term* o, u32 r0, u32 r1, Term r2);
 INLINE Term spin_pf_core_rx_sort(Env e, THR Term* o, u32 r0, Term r1);
 INLINE Term spin_pf_core_block_sorted(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11);
@@ -1829,16 +1904,11 @@ INLINE Term spin_pf_core_arr_add(Env e, THR Term* o, u32 r0, Term r1, Term r2);
 INLINE Term spin_pf_num_shr(Env e, THR Term* o, u32 r0, u32 r1);
 INLINE Term spin_pf_num_shl(Env e, THR Term* o, u32 r0, u32 r1);
 INLINE Term spin_pf_num_w2sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4);
-INLINE Term spin_pf_fasta_copy_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5);
-INLINE Term spin_pf_fasta_seg_reverse(Env e, THR Term* o, Term r0, Term r1);
-INLINE Term spin_pf_fasta_bytes_reverse(Env e, THR Term* o, Term r0, Term r1);
-INLINE Term spin_pf_fasta_set_mode(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
-INLINE Term spin_pf_fasta_name_end(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_name_push(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
-INLINE Term spin_pf_fasta_push_base(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
-INLINE Term spin_pf_fasta_seg_close(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_bump_len(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_finish(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_class_of(Env e, THR Term* o, u32 r0);
+INLINE Term spin_pf_fasta_step_seq(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, Term r5, Term r6, u32 r7, u32 r8, u32 r9, Term r10, u32 r11, u32 r12, Term r13, Term r14, u32 r15);
+INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, u32 r6, u32 r7, u32 r8, Term r9, u32 r10, u32 r11, Term r12, Term r13, u32 r14);
+INLINE Term spin_pf_fasta_step_if(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13);
+INLINE Term spin_pf_fasta_splits(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4);
 INLINE Term spin_pf_core_cs_r(Env e, THR Term* o, u32 r0, Term r1, u32 r2, Term r3, u32 r4);
 INLINE Term spin_pf_core_sw_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14, Term r15, Term r16, Term r17, Term r18, u32 r19);
 INLINE Term spin_pf_core_leaf_filled(Env e, THR Term* o, u32 r0, u32 r1, Term r2, u32 r3, Term r4, Term r5, Term r6, Term r7, u32 r8);
@@ -1853,13 +1923,10 @@ INLINE Term spin_pf_core_rt_join(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_num_ds_digit_k(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8);
 INLINE Term spin_pf_num_w3shl1(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3);
 INLINE Term spin_pf_num_shr64(Env e, THR Term* o, u32 r0, u32 r1, u32 r2);
-INLINE Term spin_pf_fasta_shr(Env e, THR Term* o, u32 r0, u32 r1);
-INLINE Term spin_pf_fasta_sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2);
-INLINE Term spin_pf_fasta_seg_keep(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_finish_copy(Env e, THR Term* o, u32 r0, Term r1, u32 r2, Term r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, Term r9, Term r10);
-INLINE Term spin_pf_fasta_step_seq(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, Term r5, Term r6, u32 r7, u32 r8, u32 r9, Term r10, u32 r11, u32 r12, Term r13, Term r14, u32 r15);
-INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, u32 r6, u32 r7, u32 r8, Term r9, u32 r10, u32 r11, Term r12, Term r13, u32 r14);
-INLINE Term spin_pf_fasta_step_if(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13);
+INLINE Term spin_pf_fasta_table_go(Env e, THR Term* o, Term r0, u32 r1, Term r2);
+INLINE Term spin_pf_fasta_step_mode(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, u32 r9, u32 r10, Term r11, u32 r12, u32 r13, Term r14, Term r15, u32 r16);
+INLINE Term spin_pf_fasta_final_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_co_join(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_sl_take(Env e, THR Term* o, Term r0, Term r1, Term r2);
 INLINE Term spin_pf_core_leaf_counted(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, Term r4, Term r5, u32 r6);
 INLINE Term spin_pf_core_cfg_p(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12);
@@ -1883,8 +1950,12 @@ INLINE Term spin_pf_num_bitdiv_step(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, 
 INLINE Term spin_pf_num_fth_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9);
 INLINE Term spin_pf_num_fth_round(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8);
 INLINE Term spin_pf_fasta_shl(Env e, THR Term* o, u32 r0, u32 r1);
-INLINE Term spin_pf_fasta_finish_closed(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_step_mode(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, u32 r9, u32 r10, Term r11, u32 r12, u32 r13, Term r14, Term r15, u32 r16);
+INLINE Term spin_pf_fasta_table(Env e, THR Term* o);
+INLINE Term spin_pf_fasta_get_mode(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
+INLINE Term spin_pf_fasta_step_at(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, u32 r13, Term r14, u32 r15);
+INLINE Term spin_pf_fasta_chunk_pair(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12);
+INLINE Term spin_pf_fasta_final_m(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, u32 r12);
+INLINE Term spin_pf_fasta_pc_of(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
 INLINE Term spin_pf_core_leaf_pass(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14, u32 r15, u32 r16, u32 r17, u32 r18, u32 r19, u32 r20);
 INLINE Term spin_pf_core_pr_join(Env e, THR Term* o, Term r0, Term r1, Term r2, Term r3);
 INLINE Term spin_pf_sel_select(Env e, THR Term* o, u32 r0, u32 r1, Term r2);
@@ -1903,9 +1974,11 @@ INLINE Term spin_pf_num_qr_low(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r
 INLINE Term spin_pf_num_frac_threshold(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3);
 INLINE Term spin_lr_ok(Env e, THR Term* o, u32 r0, u32 r1);
 INLINE Term spin_pf_fasta_depth_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3);
-INLINE Term spin_pf_fasta_get_mode(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_step_at(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, u32 r13, Term r14, u32 r15);
-INLINE Term spin_pf_fasta_chunk_pair(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12);
+INLINE Term spin_Nat_show_put(Env e, THR Term* o, Term r0, Term r1);
+INLINE Term spin_pf_fasta_ps_fresh(Env e, THR Term* o, u32 r0, u32 r1);
+INLINE Term spin_pf_fasta_feed(Env e, THR Term* o, Term r0, Term r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13, Term r14);
+INLINE Term spin_pf_fasta_pc_fin(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12);
+INLINE Term spin_pf_fasta_cl_rev(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_tree_fst(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_core_pr_st(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_num_dec_parse(Env e, THR Term* o, Term r0);
@@ -1921,22 +1994,18 @@ INLINE Term spin_pf_num_dec_value(Env e, THR Term* o, u32 r0, Term r1, u32 r2, u
 INLINE Term spin_pf_num_thr_of(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3);
 INLINE Term spin_cfg_mk(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7);
 INLINE Term spin_lr_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3);
-INLINE Term spin_pf_fasta_final_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12);
+INLINE Term spin_pf_fasta_blen(Env e, THR Term* o, Term r0, u32 r1);
+INLINE Term spin_pf_fasta_raws_onto(Env e, THR Term* o, Term r0, Term r1);
+INLINE Term spin_pf_fasta_names_onto(Env e, THR Term* o, Term r0, Term r1);
 INLINE Term spin_pf_fasta_raws_reverse(Env e, THR Term* o, Term r0, Term r1);
-INLINE Term spin_pf_fasta_names_reverse(Env e, THR Term* o, Term r0, Term r1);
-INLINE Term spin_pf_fasta_class_of(Env e, THR Term* o, u32 r0);
-INLINE Term spin_pf_fasta_chunk_go(Env e, THR Term* o, Term r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, Term r13);
 INLINE Term spin_lp_of(Env e, THR Term* o, u32 r0);
 INLINE Term spin_lr_of(Env e, THR Term* o, u32 r0);
 INLINE Term spin_cfg_of(Env e, THR Term* o, u32 r0, Term r1);
 INLINE Term spin_cfg_bits(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, u32 r6, u32 r7, u32 r8, u32 r9, u32 r10, u32 r11, u32 r12, u32 r13, u32 r14);
-INLINE Term spin_pf_fasta_final_m(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, u32 r12);
-INLINE Term spin_pf_fasta_parsed_of(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11);
-INLINE Term spin_pf_fasta_table_go(Env e, THR Term* o, Term r0, u32 r1, Term r2);
+INLINE Term spin_pf_fasta_pl_go(Env e, THR Term* o, Term r0, Term r1, Term r2, u32 r3);
 INLINE Term spin_IO_pass(Env e, THR Term* o, u32 r0, Term r1, Term r2);
 INLINE Term spin_raws_sum(Env e, THR Term* o, Term r0, Term r1, u32 r2);
-INLINE Term spin_pf_fasta_table(Env e, THR Term* o);
-INLINE Term spin_pf_fasta_parsed_fin(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12);
+INLINE Term spin_pf_fasta_fa_parsed(Env e, THR Term* o, u32 r0, Term r1, Term r2);
 INLINE Term spin_Maybe_default(Env e, THR Term* o, u32 r0, Term r1, Term r2);
 INLINE Term spin_Char_is_eq(Env e, THR Term* o, u32 r0, u32 r1);
 INLINE Term spin_pick_s(Env e, THR Term* o, u32 r0, Term r1, Term r2);
@@ -2951,8 +3020,8 @@ INLINE Term spin_pf_core_put_digits(Env e, THR Term* o, Term r0, u32 r1, Term r2
       Term _p_0 = (_fuel_0 - 1);
       Term _a_0 = ((u32)(10ull) == 0 ? _v_0 : U32_BIN(_v_0, -, U32_QUO((u32)(_v_0), (u32)(10ull)) * 10ull));
       u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = U32_BIN(_a_0, +, 48ull);
-      e.mem[_nd_0 + 1] = _xs_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, U32_BIN(_a_0, +, 48ull));
+      e.mem[_nd_0 + 1] = rfc_seal(e, _xs_0);
       r0 = _p_0;
       r1 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)(_v_0), (u32)(10ull)));
       r2 = term_ctr(CID_Con, _nd_0);
@@ -3866,57 +3935,57 @@ INLINE Term spin_pf_core_put_entry(Env e, THR Term* o, u32 r0, u32 r1, Term r2) 
       return 0;
     }
     u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = 44ull;
-    e.mem[_nd_0 + 1] = _xs_0;
+    e.mem[_nd_0 + 0] = rfc_seal(e, 44ull);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _xs_0);
     Term _a_0 = term_ctr(CID_Con, _nd_0);
     u32 _a_1 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)((u32)_o_0[0]), (u32)(10ull)));
     Term _a_2 = ((u32)(10ull) == 0 ? (u32)_o_0[0] : U32_BIN((u32)_o_0[0], -, U32_QUO((u32)((u32)_o_0[0]), (u32)(10ull)) * 10ull));
     u64 _nd_1 = heap_alloc(e, 1);
-    e.mem[_nd_1 + 0] = U32_BIN(_a_2, +, 48ull);
-    e.mem[_nd_1 + 1] = _a_0;
+    e.mem[_nd_1 + 0] = rfc_seal(e, U32_BIN(_a_2, +, 48ull));
+    e.mem[_nd_1 + 1] = rfc_seal(e, _a_0);
     Term _a_3 = term_ctr(CID_Con, _nd_1);
     u32 _a_4 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)(_a_1), (u32)(10ull)));
     Term _a_5 = ((u32)(10ull) == 0 ? _a_1 : U32_BIN(_a_1, -, U32_QUO((u32)(_a_1), (u32)(10ull)) * 10ull));
     u64 _nd_2 = heap_alloc(e, 1);
-    e.mem[_nd_2 + 0] = U32_BIN(_a_5, +, 48ull);
-    e.mem[_nd_2 + 1] = _a_3;
+    e.mem[_nd_2 + 0] = rfc_seal(e, U32_BIN(_a_5, +, 48ull));
+    e.mem[_nd_2 + 1] = rfc_seal(e, _a_3);
     Term _a_6 = term_ctr(CID_Con, _nd_2);
     u32 _a_7 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)(_a_4), (u32)(10ull)));
     Term _a_8 = ((u32)(10ull) == 0 ? _a_4 : U32_BIN(_a_4, -, U32_QUO((u32)(_a_4), (u32)(10ull)) * 10ull));
     u64 _nd_3 = heap_alloc(e, 1);
-    e.mem[_nd_3 + 0] = U32_BIN(_a_8, +, 48ull);
-    e.mem[_nd_3 + 1] = _a_6;
+    e.mem[_nd_3 + 0] = rfc_seal(e, U32_BIN(_a_8, +, 48ull));
+    e.mem[_nd_3 + 1] = rfc_seal(e, _a_6);
     Term _a_9 = term_ctr(CID_Con, _nd_3);
     u32 _a_10 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)(_a_7), (u32)(10ull)));
     Term _a_11 = ((u32)(10ull) == 0 ? _a_7 : U32_BIN(_a_7, -, U32_QUO((u32)(_a_7), (u32)(10ull)) * 10ull));
     u64 _nd_4 = heap_alloc(e, 1);
-    e.mem[_nd_4 + 0] = U32_BIN(_a_11, +, 48ull);
-    e.mem[_nd_4 + 1] = _a_9;
+    e.mem[_nd_4 + 0] = rfc_seal(e, U32_BIN(_a_11, +, 48ull));
+    e.mem[_nd_4 + 1] = rfc_seal(e, _a_9);
     Term _a_12 = term_ctr(CID_Con, _nd_4);
     u32 _a_13 = ((u32)(10ull) == 0 ? 0 : (u64)U32_QUO((u32)(_a_10), (u32)(10ull)));
     Term _a_14 = ((u32)(10ull) == 0 ? _a_10 : U32_BIN(_a_10, -, U32_QUO((u32)(_a_10), (u32)(10ull)) * 10ull));
     u64 _nd_5 = heap_alloc(e, 1);
-    e.mem[_nd_5 + 0] = U32_BIN(_a_14, +, 48ull);
-    e.mem[_nd_5 + 1] = _a_12;
+    e.mem[_nd_5 + 0] = rfc_seal(e, U32_BIN(_a_14, +, 48ull));
+    e.mem[_nd_5 + 1] = rfc_seal(e, _a_12);
     Term _a_15 = term_ctr(CID_Con, _nd_5);
     Term _a_16 = ((u32)(10ull) == 0 ? _a_13 : U32_BIN(_a_13, -, U32_QUO((u32)(_a_13), (u32)(10ull)) * 10ull));
     u64 _nd_6 = heap_alloc(e, 1);
-    e.mem[_nd_6 + 0] = U32_BIN(_a_16, +, 48ull);
-    e.mem[_nd_6 + 1] = _a_15;
+    e.mem[_nd_6 + 0] = rfc_seal(e, U32_BIN(_a_16, +, 48ull));
+    e.mem[_nd_6 + 1] = rfc_seal(e, _a_15);
     Term _a_17 = term_ctr(CID_Con, _nd_6);
     Term _o_1[1];
     if (spin_pf_core_sel(e, _o_1, _one_0, 49ull, 48ull) == 0) {
       return 0;
     }
     u64 _nd_7 = heap_alloc(e, 1);
-    e.mem[_nd_7 + 0] = 46ull;
-    e.mem[_nd_7 + 1] = _a_17;
+    e.mem[_nd_7 + 0] = rfc_seal(e, 46ull);
+    e.mem[_nd_7 + 1] = rfc_seal(e, _a_17);
     u64 _nd_8 = heap_alloc(e, 1);
-    e.mem[_nd_8 + 0] = (u32)_o_1[0];
-    e.mem[_nd_8 + 1] = term_ctr(CID_Con, _nd_7);
+    e.mem[_nd_8 + 0] = rfc_seal(e, (u32)_o_1[0]);
+    e.mem[_nd_8 + 1] = rfc_seal(e, term_ctr(CID_Con, _nd_7));
     u64 _nd_9 = heap_alloc(e, 1);
-    e.mem[_nd_9 + 0] = 58ull;
-    e.mem[_nd_9 + 1] = term_ctr(CID_Con, _nd_8);
+    e.mem[_nd_9 + 0] = rfc_seal(e, 58ull);
+    e.mem[_nd_9 + 1] = rfc_seal(e, term_ctr(CID_Con, _nd_8));
     Term _o_2[1];
     if (spin_pf_core_put_num(e, _o_2, _j_0, term_ctr(CID_Con, _nd_9)) == 0) {
       return 0;
@@ -4459,17 +4528,17 @@ INLINE Term spin_pf_core_fr_keep(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32
         o[0] = _o_0[0];
       } else {
         u64 _nd_0 = heap_alloc(e, 1);
-        e.mem[_nd_0 + 0] = _x_0;
-        e.mem[_nd_0 + 1] = _row_0;
+        e.mem[_nd_0 + 0] = rfc_seal(e, _x_0);
+        e.mem[_nd_0 + 1] = rfc_seal(e, _row_0);
         u64 _nd_1 = heap_alloc(e, 1);
-        e.mem[_nd_1 + 0] = _mn_0;
-        e.mem[_nd_1 + 1] = term_ctr(CID_Con, _nd_0);
+        e.mem[_nd_1 + 0] = rfc_seal(e, _mn_0);
+        e.mem[_nd_1 + 1] = rfc_seal(e, term_ctr(CID_Con, _nd_0));
         u64 _nd_2 = heap_alloc(e, 1);
-        e.mem[_nd_2 + 0] = _c_0;
-        e.mem[_nd_2 + 1] = term_ctr(CID_Con, _nd_1);
+        e.mem[_nd_2 + 0] = rfc_seal(e, _c_0);
+        e.mem[_nd_2 + 1] = rfc_seal(e, term_ctr(CID_Con, _nd_1));
         u64 _nd_3 = heap_alloc(e, 1);
-        e.mem[_nd_3 + 0] = _a_0;
-        e.mem[_nd_3 + 1] = term_ctr(CID_Con, _nd_2);
+        e.mem[_nd_3 + 0] = rfc_seal(e, _a_0);
+        e.mem[_nd_3 + 1] = rfc_seal(e, term_ctr(CID_Con, _nd_2));
         o[0] = term_ctr(CID_Con, _nd_3);
       }
     } else {
@@ -6981,19 +7050,23 @@ INLINE Term spin_pf_core_gt_pass2(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u3
       return 0;
     }
     Term _o_3[1];
-    if (spin_pf_core_arr_new(e, _o_3, _n_0) == 0) {
+    if (spin_U32_min(e, _o_3, _n_0, _m_0) == 0) {
       return 0;
     }
-    Term _o_4[12];
-    if (spin_pf_core_sn_go(e, _o_4, ((u64)(_m_0)), 1ull, _rb_0, _rb_1, _rb_2, _rb_3, _rb_4, _a_0, _uc_0, blk_new(e, 0, _o_1[0], 0, 1, _fv_0), _r_0, _o_2[0], _o_3[0], 0ull, 0ull, 0ull, 0, 0ull, 0ull) == 0) {
+    Term _o_4[1];
+    if (spin_pf_core_arr_new(e, _o_4, (u32)_o_3[0]) == 0) {
       return 0;
     }
-    Term _o_5[2];
-    if (spin_pf_core_gt_split(e, _o_5, _nr_0, _o_4[0], _o_4[1], _o_4[2], _o_4[3], _o_4[4], _o_4[5], (u32)_o_4[6], (u32)_o_4[7], (u32)_o_4[8], (u32)_o_4[9], (u32)_o_4[10], (u32)_o_4[11]) == 0) {
+    Term _o_5[12];
+    if (spin_pf_core_sn_go(e, _o_5, ((u64)(_m_0)), 1ull, _rb_0, _rb_1, _rb_2, _rb_3, _rb_4, _a_0, _uc_0, blk_new(e, 0, _o_1[0], 0, 1, _fv_0), _r_0, _o_2[0], _o_4[0], 0ull, 0ull, 0ull, 0, 0ull, 0ull) == 0) {
       return 0;
     }
-    o[0] = _o_5[0];
-    o[1] = _o_5[1];
+    Term _o_6[2];
+    if (spin_pf_core_gt_split(e, _o_6, _nr_0, _o_5[0], _o_5[1], _o_5[2], _o_5[3], _o_5[4], _o_5[5], (u32)_o_5[6], (u32)_o_5[7], (u32)_o_5[8], (u32)_o_5[9], (u32)_o_5[10], (u32)_o_5[11]) == 0) {
+      return 0;
+    }
+    o[0] = _o_6[0];
+    o[1] = _o_6[1];
   break;
   }
   return 1;
@@ -7107,8 +7180,8 @@ INLINE Term spin_pf_sel_ra_fin(Env e, THR Term* o, Term r0, Term r1, Term r2, u3
   Term _ro_2 = r6;
   for (;;) {
     u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _ro_2;
-    e.mem[_nd_0 + 1] = _rows_0;
+    e.mem[_nd_0 + 0] = rfc_seal(e, _ro_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _rows_0);
     o[0] = _ro_0;
     o[1] = _ro_1;
     o[2] = _st_0;
@@ -7581,8 +7654,8 @@ INLINE Term spin_pf_core_fo_fin(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Ter
   u32 _st_4 = r6;
   for (;;) {
     u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _st_3;
-    e.mem[_nd_0 + 1] = _rows_0;
+    e.mem[_nd_0 + 0] = rfc_seal(e, _st_3);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _rows_0);
     o[0] = _st_1;
     o[1] = _st_2;
     o[2] = term_ctr(CID_Con, _nd_0);
@@ -8393,6 +8466,75 @@ INLINE Term spin_String_reverse_go(Env e, THR Term* o, Term r0, Term r1) {
   return 1;
 }
 
+INLINE Term spin_pf_fasta_drop_cr_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2) {
+  u32 _cr_0 = r0;
+  u32 _h_0 = r1;
+  Term _t_0 = r2;
+  for (;;) {
+    if (_cr_0 == 1) {
+      o[0] = _t_0;
+    } else {
+      u64 _nd_0 = heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = rfc_seal(e, _h_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _t_0);
+      o[0] = term_ctr(CID_Con, _nd_0);
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_seg_reverse(Env e, THR Term* o, Term r0, Term r1) {
+  Term _s_0 = r0;
+  Term _acc_0 = r1;
+  WL_SPIN
+    if (term_aux(_s_0) == CID_pf_fasta_SegNil) {
+      o[0] = _acc_0;
+    } else {
+      u64 _sp_0 = term_loc(_s_0);
+      u32 _f_0 = e.mem[_sp_0 + 0];
+      u32 _f_1 = e.mem[_sp_0 + 1];
+      Term _f_2 = e.mem[_sp_0 + 2];
+      u64 _nd_0 = _sp_0;
+      e.mem[_nd_0 + 0] = _f_0;
+      e.mem[_nd_0 + 1] = _f_1;
+      e.mem[_nd_0 + 2] = _acc_0;
+      r0 = _f_2;
+      r1 = term_ctr(CID_pf_fasta_SegCon, _nd_0);
+      _s_0 = r0;
+      _acc_0 = r1;
+      WL_AGAIN(spin_pf_fasta_seg_reverse);
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_bytes_reverse(Env e, THR Term* o, Term r0, Term r1) {
+  Term _s_0 = r0;
+  Term _acc_0 = r1;
+  WL_SPIN
+    if (term_aux(_s_0) == CID_Nil) {
+      o[0] = _acc_0;
+    } else {
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _s_0, 2, _fb_0);
+      Term _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
+      r0 = _f_1;
+      r1 = term_ctr(CID_Con, _nd_0);
+      _s_0 = r0;
+      _acc_0 = r1;
+      WL_AGAIN(spin_pf_fasta_bytes_reverse);
+    }
+  break;
+  }
+  return 1;
+}
+
 INLINE Term spin_pf_core_split_r(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, Term r6, u32 r7) {
   u32 _q_0 = r0;
   u32 _prev_0 = r1;
@@ -8920,19 +9062,200 @@ INLINE Term spin_String_reverse(Env e, THR Term* o, Term r0) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_drop_cr_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2) {
-  u32 _cr_0 = r0;
-  u32 _h_0 = r1;
-  Term _t_0 = r2;
+INLINE Term spin_pf_fasta_drop_cr(Env e, THR Term* o, Term r0) {
+  Term _name_0 = r0;
   for (;;) {
-    if (_cr_0 == 1) {
-      o[0] = _t_0;
+    if (term_aux(_name_0) == CID_Nil) {
+      o[0] = term_pak(CID_Nil, 0);
     } else {
-      u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _h_0;
-      e.mem[_nd_0 + 1] = _t_0;
-      o[0] = term_ctr(CID_Con, _nd_0);
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _name_0, 2, _fb_0);
+      Term _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      Term _o_0[1];
+      if (spin_pf_fasta_drop_cr_if(e, _o_0, U32_BIN(_f_0, ==, 13ull), _f_0, _f_1) == 0) {
+        return 0;
+      }
+      o[0] = _o_0[0];
+      spare_free(e, 1, _sp_0);
     }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_push_full(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+  u32 _full_0 = r0;
+  u32 _c2_0 = r1;
+  u32 _mode_0 = r2;
+  Term _name_0 = r3;
+  Term _buf_0 = r4;
+  u32 _wpos_0 = r5;
+  u32 _sn_0 = r6;
+  Term _segs_0 = r7;
+  u32 _len_0 = r8;
+  u32 _k_0 = r9;
+  Term _raws_0 = r10;
+  Term _names_0 = r11;
+  u32 _count_0 = r12;
+  for (;;) {
+    if (_full_0 == 1) {
+      Term _a_0 = (4ull >= 32 ? 0 : U32_BIN(_sn_0, >>, 4ull));
+      u32 _at_0 = U32_BIN(_wpos_0, +, _a_0);
+      Term _at_1 = blk_loc(e.mem, _buf_0);
+      Term _at_2 = blk_at(_buf_0, _at_0, 0);
+      u32 _c_0 = blk_read(e.mem, 0, _at_1, _at_2 + 0);
+      blk_write(e.mem, 0, _at_1, _at_2 + 0, _c2_0);
+      o[0] = _mode_0;
+      o[1] = _name_0;
+      o[2] = _buf_0;
+      o[3] = _wpos_0;
+      o[4] = U32_BIN(_sn_0, +, 1ull);
+      o[5] = 0ull;
+      o[6] = _segs_0;
+      o[7] = U32_BIN(_len_0, +, 1ull);
+      o[8] = _k_0;
+      o[9] = _raws_0;
+      o[10] = _names_0;
+      o[11] = _count_0;
+    } else {
+      o[0] = _mode_0;
+      o[1] = _name_0;
+      o[2] = _buf_0;
+      o[3] = _wpos_0;
+      o[4] = U32_BIN(_sn_0, +, 1ull);
+      o[5] = _c2_0;
+      o[6] = _segs_0;
+      o[7] = U32_BIN(_len_0, +, 1ull);
+      o[8] = _k_0;
+      o[9] = _raws_0;
+      o[10] = _names_0;
+      o[11] = _count_0;
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_shr(Env e, THR Term* o, u32 r0, u32 r1) {
+  u32 _x_0 = r0;
+  u32 _s_0 = r1;
+  for (;;) {
+    Term _a_0 = ((u64)(_s_0));
+    o[0] = (_a_0 >= 32 ? 0 : U32_BIN(_x_0, >>, _a_0));
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2) {
+  u32 _c_0 = r0;
+  u32 _a_0 = r1;
+  u32 _b_0 = r2;
+  for (;;) {
+    if (_c_0 == 1) {
+      o[0] = _a_0;
+    } else {
+      o[0] = _b_0;
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_seg_keep(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _keep_0 = r0;
+  u32 _mode_0 = r1;
+  Term _name_0 = r2;
+  Term _b2_0 = r3;
+  u32 _wpos_0 = r4;
+  u32 _sn_0 = r5;
+  Term _segs_0 = r6;
+  u32 _len_0 = r7;
+  u32 _k_0 = r8;
+  Term _raws_0 = r9;
+  Term _names_0 = r10;
+  u32 _count_0 = r11;
+  for (;;) {
+    if (_keep_0 == 1) {
+      Term _a_0 = U32_BIN(_sn_0, +, 15ull);
+      u32 _nw_0 = (4ull >= 32 ? 0 : U32_BIN(_a_0, >>, 4ull));
+      u64 _nd_0 = heap_alloc(e, 2);
+      e.mem[_nd_0 + 0] = _wpos_0;
+      e.mem[_nd_0 + 1] = _sn_0;
+      e.mem[_nd_0 + 2] = _segs_0;
+      o[0] = _mode_0;
+      o[1] = _name_0;
+      o[2] = _b2_0;
+      o[3] = U32_BIN(_wpos_0, +, _nw_0);
+      o[4] = 0ull;
+      o[5] = 0ull;
+      o[6] = term_ctr(CID_pf_fasta_SegCon, _nd_0);
+      o[7] = _len_0;
+      o[8] = _k_0;
+      o[9] = _raws_0;
+      o[10] = _names_0;
+      o[11] = _count_0;
+    } else {
+      o[0] = _mode_0;
+      o[1] = _name_0;
+      o[2] = _b2_0;
+      o[3] = _wpos_0;
+      o[4] = 0ull;
+      o[5] = 0ull;
+      o[6] = _segs_0;
+      o[7] = _len_0;
+      o[8] = _k_0;
+      o[9] = _raws_0;
+      o[10] = _names_0;
+      o[11] = _count_0;
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_finish_copy(Env e, THR Term* o, u32 r0, Term r1, u32 r2, Term r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, Term r9, Term r10) {
+  u32 _mode_0 = r0;
+  Term _name_0 = r1;
+  u32 _wpos_0 = r2;
+  Term _segs_0 = r3;
+  u32 _len_0 = r4;
+  u32 _k_0 = r5;
+  Term _raws_0 = r6;
+  Term _names_0 = r7;
+  u32 _count_0 = r8;
+  Term _r_0 = r9;
+  Term _r_1 = r10;
+  for (;;) {
+    Term _o_0[1];
+    if (spin_pf_fasta_seg_reverse(e, _o_0, _segs_0, term_pak(CID_pf_fasta_SegNil, 0)) == 0) {
+      return 0;
+    }
+    u64 _nd_0 = heap_alloc(e, 2);
+    e.mem[_nd_0 + 0] = _len_0;
+    e.mem[_nd_0 + 1] = _r_1;
+    e.mem[_nd_0 + 2] = _o_0[0];
+    e.mem[_nd_0 + 3] = _raws_0;
+    Term _o_1[1];
+    if (spin_pf_fasta_bytes_reverse(e, _o_1, _name_0, term_pak(CID_Nil, 0)) == 0) {
+      return 0;
+    }
+    u64 _nd_1 = heap_alloc(e, 1);
+    e.mem[_nd_1 + 0] = rfc_seal(e, _o_1[0]);
+    e.mem[_nd_1 + 1] = rfc_seal(e, _names_0);
+    o[0] = _mode_0;
+    o[1] = term_pak(CID_Nil, 0);
+    o[2] = _r_0;
+    o[3] = 0ull;
+    o[4] = 0ull;
+    o[5] = 0ull;
+    o[6] = term_pak(CID_pf_fasta_SegNil, 0);
+    o[7] = 0ull;
+    o[8] = _k_0;
+    o[9] = term_ctr(CID_pf_fasta_RawCon, _nd_0);
+    o[10] = term_ctr(CID_Con, _nd_1);
+    o[11] = U32_BIN(_count_0, +, 1ull);
   break;
   }
   return 1;
@@ -9204,18 +9527,6 @@ INLINE Term spin_pf_core_pf_r(Env e, THR Term* o, u32 r0, u32 r1, Term r2, u32 r
     o[0] = _r_0;
     o[1] = U32_BIN(_i_0, +, 1ull);
     o[2] = _s_0;
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_Nat_show_put(Env e, THR Term* o, Term r0, Term r1) {
-  Term _qr_0 = r0;
-  Term _qr_1 = r1;
-  for (;;) {
-    Term _a_0 = nat_chk(e, 48ull + _qr_1);
-    o[0] = ((u64)(u32)(_a_0));
-    o[1] = _qr_0;
   break;
   }
   return 1;
@@ -9663,76 +9974,406 @@ INLINE Term spin_pf_num_str_split(Env e, THR Term* o, Term r0, Term r1, Term r2)
   return 1;
 }
 
-INLINE Term spin_pf_fasta_drop_cr(Env e, THR Term* o, Term r0) {
-  Term _name_0 = r0;
+INLINE Term spin_pf_fasta_set_mode(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+  u32 _m_0 = r0;
+  u32 _s_0 = r1;
+  Term _s_1 = r2;
+  Term _s_2 = r3;
+  u32 _s_3 = r4;
+  u32 _s_4 = r5;
+  u32 _s_5 = r6;
+  Term _s_6 = r7;
+  u32 _s_7 = r8;
+  u32 _s_8 = r9;
+  Term _s_9 = r10;
+  Term _s_10 = r11;
+  u32 _s_11 = r12;
   for (;;) {
-    if (term_aux(_name_0) == CID_Nil) {
-      o[0] = term_pak(CID_Nil, 0);
-    } else {
-      Term _fb_0[2];
-      u64 _sp_0 = ctr_take(e, _name_0, 2, _fb_0);
-      Term _f_0 = _fb_0[0];
-      Term _f_1 = _fb_0[1];
-      Term _o_0[1];
-      if (spin_pf_fasta_drop_cr_if(e, _o_0, U32_BIN(_f_0, ==, 13ull), _f_0, _f_1) == 0) {
-        return 0;
+    o[0] = _m_0;
+    o[1] = _s_1;
+    o[2] = _s_2;
+    o[3] = _s_3;
+    o[4] = _s_4;
+    o[5] = _s_5;
+    o[6] = _s_6;
+    o[7] = _s_7;
+    o[8] = _s_8;
+    o[9] = _s_9;
+    o[10] = _s_10;
+    o[11] = _s_11;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_name_end(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    Term _o_0[1];
+    if (spin_pf_fasta_drop_cr(e, _o_0, _s_1) == 0) {
+      return 0;
+    }
+    o[0] = 3ull;
+    o[1] = _o_0[0];
+    o[2] = _s_2;
+    o[3] = _s_3;
+    o[4] = _s_4;
+    o[5] = _s_5;
+    o[6] = _s_6;
+    o[7] = _s_7;
+    o[8] = _s_8;
+    o[9] = _s_9;
+    o[10] = _s_10;
+    o[11] = _s_11;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_name_push(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+  u32 _b_0 = r0;
+  u32 _s_0 = r1;
+  Term _s_1 = r2;
+  Term _s_2 = r3;
+  u32 _s_3 = r4;
+  u32 _s_4 = r5;
+  u32 _s_5 = r6;
+  Term _s_6 = r7;
+  u32 _s_7 = r8;
+  u32 _s_8 = r9;
+  Term _s_9 = r10;
+  Term _s_10 = r11;
+  u32 _s_11 = r12;
+  for (;;) {
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = rfc_seal(e, _b_0);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _s_1);
+    o[0] = _s_0;
+    o[1] = term_ctr(CID_Con, _nd_0);
+    o[2] = _s_2;
+    o[3] = _s_3;
+    o[4] = _s_4;
+    o[5] = _s_5;
+    o[6] = _s_6;
+    o[7] = _s_7;
+    o[8] = _s_8;
+    o[9] = _s_9;
+    o[10] = _s_10;
+    o[11] = _s_11;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_push_base(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+  u32 _c_0 = r0;
+  u32 _s_0 = r1;
+  Term _s_1 = r2;
+  Term _s_2 = r3;
+  u32 _s_3 = r4;
+  u32 _s_4 = r5;
+  u32 _s_5 = r6;
+  Term _s_6 = r7;
+  u32 _s_7 = r8;
+  u32 _s_8 = r9;
+  Term _s_9 = r10;
+  Term _s_10 = r11;
+  u32 _s_11 = r12;
+  for (;;) {
+    Term _a_0 = (2ull >= 32 ? 0 : U32_BIN(_s_5, >>, 2ull));
+    Term _a_1 = (30ull >= 32 ? 0 : U32_BIN(_c_0, <<, 30ull));
+    u32 _c2_0 = U32_BIN(_a_0, |, _a_1);
+    Term _a_2 = U32_BIN(_s_4, &, 15ull);
+    Term _o_0[12];
+    if (spin_pf_fasta_push_full(e, _o_0, U32_BIN(_a_2, ==, 15ull), _c2_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_0[0];
+    o[1] = _o_0[1];
+    o[2] = _o_0[2];
+    o[3] = (u32)_o_0[3];
+    o[4] = (u32)_o_0[4];
+    o[5] = (u32)_o_0[5];
+    o[6] = _o_0[6];
+    o[7] = (u32)_o_0[7];
+    o[8] = (u32)_o_0[8];
+    o[9] = _o_0[9];
+    o[10] = _o_0[10];
+    o[11] = (u32)_o_0[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_seg_close(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    u32 _r_0 = U32_BIN(_s_4, &, 15ull);
+    u32 _full_0 = (4ull >= 32 ? 0 : U32_BIN(_s_4, >>, 4ull));
+    Term _a_0 = U32_BIN(16ull, -, _r_0);
+    Term _o_0[1];
+    if (spin_pf_fasta_shr(e, _o_0, _s_5, U32_BIN(_a_0, *, 2ull)) == 0) {
+      return 0;
+    }
+    Term _o_1[1];
+    if (spin_pf_fasta_sel(e, _o_1, U32_BIN(_r_0, ==, 0ull), 0ull, (u32)_o_0[0]) == 0) {
+      return 0;
+    }
+    Term _at_0 = blk_loc(e.mem, _s_2);
+    Term _at_1 = blk_at(_s_2, U32_BIN(_s_3, +, _full_0), 0);
+    u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
+    blk_write(e.mem, 0, _at_0, _at_1 + 0, (u32)_o_1[0]);
+    Term _o_2[12];
+    if (spin_pf_fasta_seg_keep(e, _o_2, U32_BIN(_s_4, >=, _s_8), _s_0, _s_1, _s_2, _s_3, _s_4, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_2[0];
+    o[1] = _o_2[1];
+    o[2] = _o_2[2];
+    o[3] = (u32)_o_2[3];
+    o[4] = (u32)_o_2[4];
+    o[5] = (u32)_o_2[5];
+    o[6] = _o_2[6];
+    o[7] = (u32)_o_2[7];
+    o[8] = (u32)_o_2[8];
+    o[9] = _o_2[9];
+    o[10] = _o_2[10];
+    o[11] = (u32)_o_2[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_bump_len(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    o[0] = _s_0;
+    o[1] = _s_1;
+    o[2] = _s_2;
+    o[3] = _s_3;
+    o[4] = _s_4;
+    o[5] = _s_5;
+    o[6] = _s_6;
+    o[7] = U32_BIN(_s_7, +, 1ull);
+    o[8] = _s_8;
+    o[9] = _s_9;
+    o[10] = _s_10;
+    o[11] = _s_11;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_finish(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    Term _o_0[12];
+    if (spin_pf_fasta_seg_close(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+      return 0;
+    }
+    Term _o_1[12];
+    if (spin_pf_fasta_finish_closed(e, _o_1, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11]) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_1[0];
+    o[1] = _o_1[1];
+    o[2] = _o_1[2];
+    o[3] = (u32)_o_1[3];
+    o[4] = (u32)_o_1[4];
+    o[5] = (u32)_o_1[5];
+    o[6] = _o_1[6];
+    o[7] = (u32)_o_1[7];
+    o[8] = (u32)_o_1[8];
+    o[9] = _o_1[9];
+    o[10] = _o_1[10];
+    o[11] = (u32)_o_1[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_finish_closed(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    Term _o_0[1];
+    if (spin_U32_max(e, _o_0, _s_3, 1ull) == 0) {
+      return 0;
+    }
+    Term _o_1[1];
+    if (spin_pf_fasta_depth(e, _o_1, (u32)_o_0[0]) == 0) {
+      return 0;
+    }
+    Term _fv_0[1];
+    _fv_0[0] = 0ull;
+    Term _o_2[2];
+    if (spin_pf_fasta_copy(e, _o_2, _s_3, 0ull, 0ull, _s_2, blk_new(e, 0, _o_1[0], 0, 1, _fv_0)) == 0) {
+      return 0;
+    }
+    Term _o_3[12];
+    if (spin_pf_fasta_finish_copy(e, _o_3, _s_0, _s_1, _s_3, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11, _o_2[0], _o_2[1]) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_3[0];
+    o[1] = _o_3[1];
+    o[2] = _o_3[2];
+    o[3] = (u32)_o_3[3];
+    o[4] = (u32)_o_3[4];
+    o[5] = (u32)_o_3[5];
+    o[6] = _o_3[6];
+    o[7] = (u32)_o_3[7];
+    o[8] = (u32)_o_3[8];
+    o[9] = _o_3[9];
+    o[10] = _o_3[10];
+    o[11] = (u32)_o_3[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_drop(Env e, THR Term* o, Term r0, Term r1) {
+  Term _n_0 = r0;
+  Term _xs_0 = r1;
+  WL_SPIN
+    if (_n_0 == 0) {
+      if (term_aux(_xs_0) == CID_Nil) {
+        o[0] = term_pak(CID_Nil, 0);
+      } else {
+        o[0] = _xs_0;
       }
-      o[0] = _o_0[0];
-      spare_free(e, 1, _sp_0);
+    } else {
+      Term _p_0 = (_n_0 - 1);
+      if (term_aux(_xs_0) == CID_Nil) {
+        o[0] = term_pak(CID_Nil, 0);
+      } else {
+        Term _fb_0[2];
+        u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+        Term _f_0 = _fb_0[0];
+        Term _f_1 = _fb_0[1];
+        spare_free(e, 1, _sp_0);
+        r0 = _p_0;
+        r1 = _f_1;
+        _n_0 = r0;
+        _xs_0 = r1;
+        WL_AGAIN(spin_pf_fasta_drop);
+      }
     }
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_push_full(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
-  u32 _full_0 = r0;
-  u32 _c2_0 = r1;
-  u32 _mode_0 = r2;
-  Term _name_0 = r3;
-  Term _buf_0 = r4;
-  u32 _wpos_0 = r5;
-  u32 _sn_0 = r6;
-  Term _segs_0 = r7;
-  u32 _len_0 = r8;
-  u32 _k_0 = r9;
-  Term _raws_0 = r10;
-  Term _names_0 = r11;
-  u32 _count_0 = r12;
+INLINE Term spin_pf_fasta_sel_list(Env e, THR Term* o, u32 r0, Term r1, Term r2) {
+  u32 _c_0 = r0;
+  Term _a_0 = r1;
+  Term _b_0 = r2;
   for (;;) {
-    if (_full_0 == 1) {
-      Term _a_0 = (4ull >= 32 ? 0 : U32_BIN(_sn_0, >>, 4ull));
-      u32 _at_0 = U32_BIN(_wpos_0, +, _a_0);
-      Term _at_1 = blk_loc(e.mem, _buf_0);
-      Term _at_2 = blk_at(_buf_0, _at_0, 0);
-      u32 _c_0 = blk_read(e.mem, 0, _at_1, _at_2 + 0);
-      blk_write(e.mem, 0, _at_1, _at_2 + 0, _c2_0);
-      o[0] = _mode_0;
-      o[1] = _name_0;
-      o[2] = _buf_0;
-      o[3] = _wpos_0;
-      o[4] = U32_BIN(_sn_0, +, 1ull);
-      o[5] = 0ull;
-      o[6] = _segs_0;
-      o[7] = U32_BIN(_len_0, +, 1ull);
-      o[8] = _k_0;
-      o[9] = _raws_0;
-      o[10] = _names_0;
-      o[11] = _count_0;
+    if (_c_0 == 1) {
+      term_sink(e, _b_0);
+      o[0] = _a_0;
     } else {
-      o[0] = _mode_0;
-      o[1] = _name_0;
-      o[2] = _buf_0;
-      o[3] = _wpos_0;
-      o[4] = U32_BIN(_sn_0, +, 1ull);
-      o[5] = _c2_0;
-      o[6] = _segs_0;
-      o[7] = U32_BIN(_len_0, +, 1ull);
-      o[8] = _k_0;
-      o[9] = _raws_0;
-      o[10] = _names_0;
-      o[11] = _count_0;
+      term_sink(e, _a_0);
+      o[0] = _b_0;
     }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_piece(Env e, THR Term* o, u32 r0, u32 r1, Term r2) {
+  u32 _k_0 = r0;
+  u32 _n_0 = r1;
+  Term _xs_0 = r2;
+  for (;;) {
+    Term _o_0[13];
+    if (spin_pf_fasta_ps_fresh(e, _o_0, _k_0, _n_0) == 0) {
+      return 0;
+    }
+    Term _o_1[13];
+    if (spin_pf_fasta_feed(e, _o_1, ((u64)(_n_0)), _xs_0, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11], _o_0[12]) == 0) {
+      return 0;
+    }
+    Term _o_2[3];
+    if (spin_pf_fasta_pc_fin(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11], _o_1[12]) == 0) {
+      return 0;
+    }
+    o[0] = _o_2[0];
+    o[1] = _o_2[1];
+    o[2] = (u32)_o_2[2];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_piece_all(Env e, THR Term* o, u32 r0, Term r1) {
+  u32 _k_0 = r0;
+  Term _xs_0 = r1;
+  for (;;) {
+    Term _o_0[1];
+    if (spin_pf_fasta_blen(e, _o_0, _xs_0, 0ull) == 0) {
+      return 0;
+    }
+    Term _o_1[3];
+    if (spin_pf_fasta_piece(e, _o_1, _k_0, (u32)_o_0[0], _xs_0) == 0) {
+      return 0;
+    }
+    o[0] = _o_1[0];
+    o[1] = _o_1[1];
+    o[2] = (u32)_o_1[2];
   break;
   }
   return 1;
@@ -9946,6 +10587,45 @@ INLINE Term spin_pf_core_pf_step(Env e, THR Term* o, Term r0, u32 r1, u32 r2) {
   return 1;
 }
 
+INLINE Term spin_pf_fasta_copy_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5) {
+  Term _n_0 = r0;
+  u32 _i_0 = r1;
+  u32 _j_0 = r2;
+  Term _dst_0 = r3;
+  Term _r_0 = r4;
+  u32 _r_1 = r5;
+  WL_SPIN
+    if (_n_0 == 0) {
+      o[0] = _r_0;
+      o[1] = _dst_0;
+    } else {
+      Term _p_0 = (_n_0 - 1);
+      Term _at_0 = blk_loc(e.mem, _dst_0);
+      Term _at_1 = blk_at(_dst_0, _j_0, 0);
+      u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
+      blk_write(e.mem, 0, _at_0, _at_1 + 0, _r_1);
+      Term _at_2 = blk_loc(e.mem, _r_0);
+      Term _at_3 = blk_at(_r_0, U32_BIN(_i_0, +, 1ull), 0);
+      u32 _c_1 = blk_read(e.mem, 0, _at_2, _at_3 + 0);
+      r0 = _p_0;
+      r1 = U32_BIN(_i_0, +, 1ull);
+      r2 = U32_BIN(_j_0, +, 1ull);
+      r3 = _dst_0;
+      r4 = _r_0;
+      r5 = _c_1;
+      _n_0 = r0;
+      _i_0 = r1;
+      _j_0 = r2;
+      _dst_0 = r3;
+      _r_0 = r4;
+      _r_1 = r5;
+      WL_AGAIN(spin_pf_fasta_copy_go);
+    }
+  break;
+  }
+  return 1;
+}
+
 INLINE Term spin_pf_core_ht_records(Env e, THR Term* o, u32 r0, u32 r1, Term r2) {
   u32 _t_0 = r0;
   u32 _t_1 = r1;
@@ -10144,353 +10824,319 @@ INLINE Term spin_pf_num_w2sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3
   return 1;
 }
 
-INLINE Term spin_pf_fasta_copy_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5) {
-  Term _n_0 = r0;
-  u32 _i_0 = r1;
-  u32 _j_0 = r2;
-  Term _dst_0 = r3;
-  Term _r_0 = r4;
-  u32 _r_1 = r5;
-  WL_SPIN
-    if (_n_0 == 0) {
-      o[0] = _r_0;
-      o[1] = _dst_0;
-    } else {
-      Term _p_0 = (_n_0 - 1);
-      Term _at_0 = blk_loc(e.mem, _dst_0);
-      Term _at_1 = blk_at(_dst_0, _j_0, 0);
-      u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
-      blk_write(e.mem, 0, _at_0, _at_1 + 0, _r_1);
-      Term _at_2 = blk_loc(e.mem, _r_0);
-      Term _at_3 = blk_at(_r_0, U32_BIN(_i_0, +, 1ull), 0);
-      u32 _c_1 = blk_read(e.mem, 0, _at_2, _at_3 + 0);
-      r0 = _p_0;
-      r1 = U32_BIN(_i_0, +, 1ull);
-      r2 = U32_BIN(_j_0, +, 1ull);
-      r3 = _dst_0;
-      r4 = _r_0;
-      r5 = _c_1;
-      _n_0 = r0;
-      _i_0 = r1;
-      _j_0 = r2;
-      _dst_0 = r3;
-      _r_0 = r4;
-      _r_1 = r5;
-      WL_AGAIN(spin_pf_fasta_copy_go);
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_seg_reverse(Env e, THR Term* o, Term r0, Term r1) {
-  Term _s_0 = r0;
-  Term _acc_0 = r1;
-  WL_SPIN
-    if (term_aux(_s_0) == CID_pf_fasta_SegNil) {
-      o[0] = _acc_0;
-    } else {
-      u64 _sp_0 = term_loc(_s_0);
-      u32 _f_0 = e.mem[_sp_0 + 0];
-      u32 _f_1 = e.mem[_sp_0 + 1];
-      Term _f_2 = e.mem[_sp_0 + 2];
-      u64 _nd_0 = _sp_0;
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _f_1;
-      e.mem[_nd_0 + 2] = _acc_0;
-      r0 = _f_2;
-      r1 = term_ctr(CID_pf_fasta_SegCon, _nd_0);
-      _s_0 = r0;
-      _acc_0 = r1;
-      WL_AGAIN(spin_pf_fasta_seg_reverse);
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_bytes_reverse(Env e, THR Term* o, Term r0, Term r1) {
-  Term _s_0 = r0;
-  Term _acc_0 = r1;
-  WL_SPIN
-    if (term_aux(_s_0) == CID_Nil) {
-      o[0] = _acc_0;
-    } else {
-      Term _fb_0[2];
-      u64 _sp_0 = ctr_take(e, _s_0, 2, _fb_0);
-      Term _f_0 = _fb_0[0];
-      Term _f_1 = _fb_0[1];
-      u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
-      r0 = _f_1;
-      r1 = term_ctr(CID_Con, _nd_0);
-      _s_0 = r0;
-      _acc_0 = r1;
-      WL_AGAIN(spin_pf_fasta_bytes_reverse);
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_set_mode(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
-  u32 _m_0 = r0;
-  u32 _s_0 = r1;
-  Term _s_1 = r2;
-  Term _s_2 = r3;
-  u32 _s_3 = r4;
-  u32 _s_4 = r5;
-  u32 _s_5 = r6;
-  Term _s_6 = r7;
-  u32 _s_7 = r8;
-  u32 _s_8 = r9;
-  Term _s_9 = r10;
-  Term _s_10 = r11;
-  u32 _s_11 = r12;
-  for (;;) {
-    o[0] = _m_0;
-    o[1] = _s_1;
-    o[2] = _s_2;
-    o[3] = _s_3;
-    o[4] = _s_4;
-    o[5] = _s_5;
-    o[6] = _s_6;
-    o[7] = _s_7;
-    o[8] = _s_8;
-    o[9] = _s_9;
-    o[10] = _s_10;
-    o[11] = _s_11;
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_name_end(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
-  for (;;) {
-    Term _o_0[1];
-    if (spin_pf_fasta_drop_cr(e, _o_0, _s_1) == 0) {
-      return 0;
-    }
-    o[0] = 3ull;
-    o[1] = _o_0[0];
-    o[2] = _s_2;
-    o[3] = _s_3;
-    o[4] = _s_4;
-    o[5] = _s_5;
-    o[6] = _s_6;
-    o[7] = _s_7;
-    o[8] = _s_8;
-    o[9] = _s_9;
-    o[10] = _s_10;
-    o[11] = _s_11;
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_name_push(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+INLINE Term spin_pf_fasta_class_of(Env e, THR Term* o, u32 r0) {
   u32 _b_0 = r0;
-  u32 _s_0 = r1;
-  Term _s_1 = r2;
-  Term _s_2 = r3;
-  u32 _s_3 = r4;
-  u32 _s_4 = r5;
-  u32 _s_5 = r6;
-  Term _s_6 = r7;
-  u32 _s_7 = r8;
-  u32 _s_8 = r9;
-  Term _s_9 = r10;
-  Term _s_10 = r11;
-  u32 _s_11 = r12;
   for (;;) {
-    u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _b_0;
-    e.mem[_nd_0 + 1] = _s_1;
-    o[0] = _s_0;
-    o[1] = term_ctr(CID_Con, _nd_0);
-    o[2] = _s_2;
-    o[3] = _s_3;
-    o[4] = _s_4;
-    o[5] = _s_5;
-    o[6] = _s_6;
-    o[7] = _s_7;
-    o[8] = _s_8;
-    o[9] = _s_9;
-    o[10] = _s_10;
-    o[11] = _s_11;
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_push_base(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
-  u32 _c_0 = r0;
-  u32 _s_0 = r1;
-  Term _s_1 = r2;
-  Term _s_2 = r3;
-  u32 _s_3 = r4;
-  u32 _s_4 = r5;
-  u32 _s_5 = r6;
-  Term _s_6 = r7;
-  u32 _s_7 = r8;
-  u32 _s_8 = r9;
-  Term _s_9 = r10;
-  Term _s_10 = r11;
-  u32 _s_11 = r12;
-  for (;;) {
-    Term _a_0 = (2ull >= 32 ? 0 : U32_BIN(_s_5, >>, 2ull));
-    Term _a_1 = (30ull >= 32 ? 0 : U32_BIN(_c_0, <<, 30ull));
-    u32 _c2_0 = U32_BIN(_a_0, |, _a_1);
-    Term _a_2 = U32_BIN(_s_4, &, 15ull);
-    Term _o_0[12];
-    if (spin_pf_fasta_push_full(e, _o_0, U32_BIN(_a_2, ==, 15ull), _c2_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-      return 0;
-    }
-    o[0] = (u32)_o_0[0];
-    o[1] = _o_0[1];
-    o[2] = _o_0[2];
-    o[3] = (u32)_o_0[3];
-    o[4] = (u32)_o_0[4];
-    o[5] = (u32)_o_0[5];
-    o[6] = _o_0[6];
-    o[7] = (u32)_o_0[7];
-    o[8] = (u32)_o_0[8];
-    o[9] = _o_0[9];
-    o[10] = _o_0[10];
-    o[11] = (u32)_o_0[11];
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_seg_close(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
-  for (;;) {
-    u32 _r_0 = U32_BIN(_s_4, &, 15ull);
-    u32 _full_0 = (4ull >= 32 ? 0 : U32_BIN(_s_4, >>, 4ull));
-    Term _a_0 = U32_BIN(16ull, -, _r_0);
+    u32 _u_0 = U32_BIN(_b_0, &, 223ull);
+    Term _a_0 = U32_BIN(_b_0, ==, 10ull);
+    Term _a_1 = U32_BIN(_b_0, ==, 13ull);
+    Term _a_2 = U32_BIN(_u_0, ==, 84ull);
+    Term _a_3 = U32_BIN(_u_0, ==, 85ull);
     Term _o_0[1];
-    if (spin_pf_fasta_shr(e, _o_0, _s_5, U32_BIN(_a_0, *, 2ull)) == 0) {
+    if (spin_pf_fasta_sel(e, _o_0, ((_a_2) | (_a_3)), 3ull, 4ull) == 0) {
       return 0;
     }
     Term _o_1[1];
-    if (spin_pf_fasta_sel(e, _o_1, U32_BIN(_r_0, ==, 0ull), 0ull, (u32)_o_0[0]) == 0) {
+    if (spin_pf_fasta_sel(e, _o_1, U32_BIN(_u_0, ==, 71ull), 2ull, (u32)_o_0[0]) == 0) {
       return 0;
     }
-    Term _at_0 = blk_loc(e.mem, _s_2);
-    Term _at_1 = blk_at(_s_2, U32_BIN(_s_3, +, _full_0), 0);
-    u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
-    blk_write(e.mem, 0, _at_0, _at_1 + 0, (u32)_o_1[0]);
-    Term _o_2[12];
-    if (spin_pf_fasta_seg_keep(e, _o_2, U32_BIN(_s_4, >=, _s_8), _s_0, _s_1, _s_2, _s_3, _s_4, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+    Term _o_2[1];
+    if (spin_pf_fasta_sel(e, _o_2, U32_BIN(_u_0, ==, 67ull), 1ull, (u32)_o_1[0]) == 0) {
       return 0;
     }
-    o[0] = (u32)_o_2[0];
-    o[1] = _o_2[1];
-    o[2] = _o_2[2];
-    o[3] = (u32)_o_2[3];
-    o[4] = (u32)_o_2[4];
-    o[5] = (u32)_o_2[5];
-    o[6] = _o_2[6];
-    o[7] = (u32)_o_2[7];
-    o[8] = (u32)_o_2[8];
-    o[9] = _o_2[9];
-    o[10] = _o_2[10];
-    o[11] = (u32)_o_2[11];
+    Term _o_3[1];
+    if (spin_pf_fasta_sel(e, _o_3, U32_BIN(_u_0, ==, 65ull), 0ull, (u32)_o_2[0]) == 0) {
+      return 0;
+    }
+    Term _o_4[1];
+    if (spin_pf_fasta_sel(e, _o_4, ((_a_0) | (_a_1)), 5ull, (u32)_o_3[0]) == 0) {
+      return 0;
+    }
+    Term _o_5[1];
+    if (spin_pf_fasta_sel(e, _o_5, U32_BIN(_b_0, ==, 62ull), 6ull, (u32)_o_4[0]) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_5[0];
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_bump_len(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
+INLINE Term spin_pf_fasta_step_seq(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, Term r5, Term r6, u32 r7, u32 r8, u32 r9, Term r10, u32 r11, u32 r12, Term r13, Term r14, u32 r15) {
+  u32 _lt4_0 = r0;
+  u32 _is4_0 = r1;
+  u32 _is6_0 = r2;
+  u32 _c_0 = r3;
+  u32 _s_0 = r4;
+  Term _s_1 = r5;
+  Term _s_2 = r6;
+  u32 _s_3 = r7;
+  u32 _s_4 = r8;
+  u32 _s_5 = r9;
+  Term _s_6 = r10;
+  u32 _s_7 = r11;
+  u32 _s_8 = r12;
+  Term _s_9 = r13;
+  Term _s_10 = r14;
+  u32 _s_11 = r15;
   for (;;) {
-    o[0] = _s_0;
-    o[1] = _s_1;
-    o[2] = _s_2;
-    o[3] = _s_3;
-    o[4] = _s_4;
-    o[5] = _s_5;
-    o[6] = _s_6;
-    o[7] = U32_BIN(_s_7, +, 1ull);
-    o[8] = _s_8;
-    o[9] = _s_9;
-    o[10] = _s_10;
-    o[11] = _s_11;
+    if (_lt4_0 == 1) {
+      Term _o_0[12];
+      if (spin_pf_fasta_push_base(e, _o_0, _c_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+        return 0;
+      }
+      o[0] = (u32)_o_0[0];
+      o[1] = _o_0[1];
+      o[2] = _o_0[2];
+      o[3] = (u32)_o_0[3];
+      o[4] = (u32)_o_0[4];
+      o[5] = (u32)_o_0[5];
+      o[6] = _o_0[6];
+      o[7] = (u32)_o_0[7];
+      o[8] = (u32)_o_0[8];
+      o[9] = _o_0[9];
+      o[10] = _o_0[10];
+      o[11] = (u32)_o_0[11];
+    } else {
+      if (_is4_0 == 1) {
+        Term _o_1[12];
+        if (spin_pf_fasta_seg_close(e, _o_1, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+          return 0;
+        }
+        Term _o_2[12];
+        if (spin_pf_fasta_bump_len(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11]) == 0) {
+          return 0;
+        }
+        o[0] = (u32)_o_2[0];
+        o[1] = _o_2[1];
+        o[2] = _o_2[2];
+        o[3] = (u32)_o_2[3];
+        o[4] = (u32)_o_2[4];
+        o[5] = (u32)_o_2[5];
+        o[6] = _o_2[6];
+        o[7] = (u32)_o_2[7];
+        o[8] = (u32)_o_2[8];
+        o[9] = _o_2[9];
+        o[10] = _o_2[10];
+        o[11] = (u32)_o_2[11];
+      } else {
+        if (_is6_0 == 1) {
+          Term _o_3[12];
+          if (spin_pf_fasta_finish(e, _o_3, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+            return 0;
+          }
+          Term _o_4[12];
+          if (spin_pf_fasta_set_mode(e, _o_4, 1ull, (u32)_o_3[0], _o_3[1], _o_3[2], (u32)_o_3[3], (u32)_o_3[4], (u32)_o_3[5], _o_3[6], (u32)_o_3[7], (u32)_o_3[8], _o_3[9], _o_3[10], (u32)_o_3[11]) == 0) {
+            return 0;
+          }
+          o[0] = (u32)_o_4[0];
+          o[1] = _o_4[1];
+          o[2] = _o_4[2];
+          o[3] = (u32)_o_4[3];
+          o[4] = (u32)_o_4[4];
+          o[5] = (u32)_o_4[5];
+          o[6] = _o_4[6];
+          o[7] = (u32)_o_4[7];
+          o[8] = (u32)_o_4[8];
+          o[9] = _o_4[9];
+          o[10] = _o_4[10];
+          o[11] = (u32)_o_4[11];
+        } else {
+          o[0] = _s_0;
+          o[1] = _s_1;
+          o[2] = _s_2;
+          o[3] = _s_3;
+          o[4] = _s_4;
+          o[5] = _s_5;
+          o[6] = _s_6;
+          o[7] = _s_7;
+          o[8] = _s_8;
+          o[9] = _s_9;
+          o[10] = _s_10;
+          o[11] = _s_11;
+        }
+      }
+    }
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_finish(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
+INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, u32 r6, u32 r7, u32 r8, Term r9, u32 r10, u32 r11, Term r12, Term r13, u32 r14) {
+  u32 _nl_0 = r0;
+  u32 _sp_0 = r1;
+  u32 _b_0 = r2;
+  u32 _s_0 = r3;
+  Term _s_1 = r4;
+  Term _s_2 = r5;
+  u32 _s_3 = r6;
+  u32 _s_4 = r7;
+  u32 _s_5 = r8;
+  Term _s_6 = r9;
+  u32 _s_7 = r10;
+  u32 _s_8 = r11;
+  Term _s_9 = r12;
+  Term _s_10 = r13;
+  u32 _s_11 = r14;
   for (;;) {
-    Term _o_0[12];
-    if (spin_pf_fasta_seg_close(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-      return 0;
+    if (_nl_0 == 1) {
+      Term _o_0[12];
+      if (spin_pf_fasta_name_end(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+        return 0;
+      }
+      o[0] = (u32)_o_0[0];
+      o[1] = _o_0[1];
+      o[2] = _o_0[2];
+      o[3] = (u32)_o_0[3];
+      o[4] = (u32)_o_0[4];
+      o[5] = (u32)_o_0[5];
+      o[6] = _o_0[6];
+      o[7] = (u32)_o_0[7];
+      o[8] = (u32)_o_0[8];
+      o[9] = _o_0[9];
+      o[10] = _o_0[10];
+      o[11] = (u32)_o_0[11];
+    } else {
+      if (_sp_0 == 1) {
+        Term _o_1[12];
+        if (spin_pf_fasta_set_mode(e, _o_1, 2ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+          return 0;
+        }
+        o[0] = (u32)_o_1[0];
+        o[1] = _o_1[1];
+        o[2] = _o_1[2];
+        o[3] = (u32)_o_1[3];
+        o[4] = (u32)_o_1[4];
+        o[5] = (u32)_o_1[5];
+        o[6] = _o_1[6];
+        o[7] = (u32)_o_1[7];
+        o[8] = (u32)_o_1[8];
+        o[9] = _o_1[9];
+        o[10] = _o_1[10];
+        o[11] = (u32)_o_1[11];
+      } else {
+        Term _o_2[12];
+        if (spin_pf_fasta_name_push(e, _o_2, _b_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+          return 0;
+        }
+        o[0] = (u32)_o_2[0];
+        o[1] = _o_2[1];
+        o[2] = _o_2[2];
+        o[3] = (u32)_o_2[3];
+        o[4] = (u32)_o_2[4];
+        o[5] = (u32)_o_2[5];
+        o[6] = _o_2[6];
+        o[7] = (u32)_o_2[7];
+        o[8] = (u32)_o_2[8];
+        o[9] = _o_2[9];
+        o[10] = _o_2[10];
+        o[11] = (u32)_o_2[11];
+      }
     }
-    Term _o_1[12];
-    if (spin_pf_fasta_finish_closed(e, _o_1, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11]) == 0) {
-      return 0;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_step_if(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13) {
+  u32 _c_0 = r0;
+  u32 _m_0 = r1;
+  u32 _s_0 = r2;
+  Term _s_1 = r3;
+  Term _s_2 = r4;
+  u32 _s_3 = r5;
+  u32 _s_4 = r6;
+  u32 _s_5 = r7;
+  Term _s_6 = r8;
+  u32 _s_7 = r9;
+  u32 _s_8 = r10;
+  Term _s_9 = r11;
+  Term _s_10 = r12;
+  u32 _s_11 = r13;
+  for (;;) {
+    if (_c_0 == 1) {
+      Term _o_0[12];
+      if (spin_pf_fasta_set_mode(e, _o_0, _m_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+        return 0;
+      }
+      o[0] = (u32)_o_0[0];
+      o[1] = _o_0[1];
+      o[2] = _o_0[2];
+      o[3] = (u32)_o_0[3];
+      o[4] = (u32)_o_0[4];
+      o[5] = (u32)_o_0[5];
+      o[6] = _o_0[6];
+      o[7] = (u32)_o_0[7];
+      o[8] = (u32)_o_0[8];
+      o[9] = _o_0[9];
+      o[10] = _o_0[10];
+      o[11] = (u32)_o_0[11];
+    } else {
+      o[0] = _s_0;
+      o[1] = _s_1;
+      o[2] = _s_2;
+      o[3] = _s_3;
+      o[4] = _s_4;
+      o[5] = _s_5;
+      o[6] = _s_6;
+      o[7] = _s_7;
+      o[8] = _s_8;
+      o[9] = _s_9;
+      o[10] = _s_10;
+      o[11] = _s_11;
     }
-    o[0] = (u32)_o_1[0];
-    o[1] = _o_1[1];
-    o[2] = _o_1[2];
-    o[3] = (u32)_o_1[3];
-    o[4] = (u32)_o_1[4];
-    o[5] = (u32)_o_1[5];
-    o[6] = _o_1[6];
-    o[7] = (u32)_o_1[7];
-    o[8] = (u32)_o_1[8];
-    o[9] = _o_1[9];
-    o[10] = _o_1[10];
-    o[11] = (u32)_o_1[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_splits(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3, u32 r4) {
+  Term _xs_0 = r0;
+  u32 _prev_0 = r1;
+  u32 _i_0 = r2;
+  u32 _f_0 = r3;
+  u32 _l_0 = r4;
+  WL_SPIN
+    if (term_aux(_xs_0) == CID_Nil) {
+      o[0] = _f_0;
+      o[1] = _l_0;
+      o[2] = _i_0;
+    } else {
+      u64 _sp_0 = term_peek(e.mem, _xs_0);
+      Term _f_1 = e.mem[_sp_0 + 0];
+      Term _f_2 = e.mem[_sp_0 + 1];
+      Term _o_0[1];
+      if (spin_Bool_and(e, _o_0, U32_BIN(_f_1, ==, 62ull), U32_BIN(_prev_0, ==, 10ull)) == 0) {
+        return 0;
+      }
+      Term _o_1[1];
+      if (spin_Bool_and(e, _o_1, (u32)_o_0[0], U32_BIN(_i_0, >, 0ull)) == 0) {
+        return 0;
+      }
+      Term _o_2[1];
+      if (spin_Bool_and(e, _o_2, (u32)_o_1[0], U32_BIN(_f_0, ==, 0ull)) == 0) {
+        return 0;
+      }
+      Term _o_3[1];
+      if (spin_pf_fasta_sel(e, _o_3, (u32)_o_2[0], _i_0, _f_0) == 0) {
+        return 0;
+      }
+      Term _o_4[1];
+      if (spin_pf_fasta_sel(e, _o_4, (u32)_o_1[0], _i_0, _l_0) == 0) {
+        return 0;
+      }
+      r0 = _f_2;
+      r1 = _f_1;
+      r2 = U32_BIN(_i_0, +, 1ull);
+      r3 = (u32)_o_3[0];
+      r4 = (u32)_o_4[0];
+      _xs_0 = r0;
+      _prev_0 = r1;
+      _i_0 = r2;
+      _f_0 = r3;
+      _l_0 = r4;
+      WL_AGAIN(spin_pf_fasta_splits);
+    }
   break;
   }
   return 1;
@@ -10889,8 +11535,8 @@ INLINE Term spin_pf_num_ds_digit_k(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, T
       o[6] = _seen_0;
     } else {
       u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _d_0;
-      e.mem[_nd_0 + 1] = _digits_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, _d_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _digits_0);
       Term _o_0[1];
       if (spin_pf_num_b2u(e, _o_0, U32_BIN(_st_0, ==, 1ull)) == 0) {
         return 0;
@@ -10963,151 +11609,58 @@ INLINE Term spin_pf_num_shr64(Env e, THR Term* o, u32 r0, u32 r1, u32 r2) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_shr(Env e, THR Term* o, u32 r0, u32 r1) {
-  u32 _x_0 = r0;
-  u32 _s_0 = r1;
-  for (;;) {
-    Term _a_0 = ((u64)(_s_0));
-    o[0] = (_a_0 >= 32 ? 0 : U32_BIN(_x_0, >>, _a_0));
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_sel(Env e, THR Term* o, u32 r0, u32 r1, u32 r2) {
-  u32 _c_0 = r0;
-  u32 _a_0 = r1;
-  u32 _b_0 = r2;
-  for (;;) {
-    if (_c_0 == 1) {
-      o[0] = _a_0;
+INLINE Term spin_pf_fasta_table_go(Env e, THR Term* o, Term r0, u32 r1, Term r2) {
+  Term _n_0 = r0;
+  u32 _i_0 = r1;
+  Term _t_0 = r2;
+  WL_SPIN
+    if (_n_0 == 0) {
+      o[0] = _t_0;
     } else {
-      o[0] = _b_0;
+      Term _p_0 = (_n_0 - 1);
+      Term _o_0[1];
+      if (spin_pf_fasta_class_of(e, _o_0, _i_0) == 0) {
+        return 0;
+      }
+      Term _at_0 = blk_loc(e.mem, _t_0);
+      Term _at_1 = blk_at(_t_0, _i_0, 0);
+      u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
+      blk_write(e.mem, 0, _at_0, _at_1 + 0, (u32)_o_0[0]);
+      r0 = _p_0;
+      r1 = U32_BIN(_i_0, +, 1ull);
+      r2 = _t_0;
+      _n_0 = r0;
+      _i_0 = r1;
+      _t_0 = r2;
+      WL_AGAIN(spin_pf_fasta_table_go);
     }
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_seg_keep(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _keep_0 = r0;
-  u32 _mode_0 = r1;
-  Term _name_0 = r2;
-  Term _b2_0 = r3;
-  u32 _wpos_0 = r4;
-  u32 _sn_0 = r5;
-  Term _segs_0 = r6;
-  u32 _len_0 = r7;
-  u32 _k_0 = r8;
-  Term _raws_0 = r9;
-  Term _names_0 = r10;
-  u32 _count_0 = r11;
+INLINE Term spin_pf_fasta_step_mode(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, u32 r9, u32 r10, Term r11, u32 r12, u32 r13, Term r14, Term r15, u32 r16) {
+  u32 _m3_0 = r0;
+  u32 _m1_0 = r1;
+  u32 _m2_0 = r2;
+  u32 _b_0 = r3;
+  u32 _c_0 = r4;
+  u32 _s_0 = r5;
+  Term _s_1 = r6;
+  Term _s_2 = r7;
+  u32 _s_3 = r8;
+  u32 _s_4 = r9;
+  u32 _s_5 = r10;
+  Term _s_6 = r11;
+  u32 _s_7 = r12;
+  u32 _s_8 = r13;
+  Term _s_9 = r14;
+  Term _s_10 = r15;
+  u32 _s_11 = r16;
   for (;;) {
-    if (_keep_0 == 1) {
-      Term _a_0 = U32_BIN(_sn_0, +, 15ull);
-      u32 _nw_0 = (4ull >= 32 ? 0 : U32_BIN(_a_0, >>, 4ull));
-      u64 _nd_0 = heap_alloc(e, 2);
-      e.mem[_nd_0 + 0] = _wpos_0;
-      e.mem[_nd_0 + 1] = _sn_0;
-      e.mem[_nd_0 + 2] = _segs_0;
-      o[0] = _mode_0;
-      o[1] = _name_0;
-      o[2] = _b2_0;
-      o[3] = U32_BIN(_wpos_0, +, _nw_0);
-      o[4] = 0ull;
-      o[5] = 0ull;
-      o[6] = term_ctr(CID_pf_fasta_SegCon, _nd_0);
-      o[7] = _len_0;
-      o[8] = _k_0;
-      o[9] = _raws_0;
-      o[10] = _names_0;
-      o[11] = _count_0;
-    } else {
-      o[0] = _mode_0;
-      o[1] = _name_0;
-      o[2] = _b2_0;
-      o[3] = _wpos_0;
-      o[4] = 0ull;
-      o[5] = 0ull;
-      o[6] = _segs_0;
-      o[7] = _len_0;
-      o[8] = _k_0;
-      o[9] = _raws_0;
-      o[10] = _names_0;
-      o[11] = _count_0;
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_finish_copy(Env e, THR Term* o, u32 r0, Term r1, u32 r2, Term r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, Term r9, Term r10) {
-  u32 _mode_0 = r0;
-  Term _name_0 = r1;
-  u32 _wpos_0 = r2;
-  Term _segs_0 = r3;
-  u32 _len_0 = r4;
-  u32 _k_0 = r5;
-  Term _raws_0 = r6;
-  Term _names_0 = r7;
-  u32 _count_0 = r8;
-  Term _r_0 = r9;
-  Term _r_1 = r10;
-  for (;;) {
-    Term _o_0[1];
-    if (spin_pf_fasta_seg_reverse(e, _o_0, _segs_0, term_pak(CID_pf_fasta_SegNil, 0)) == 0) {
-      return 0;
-    }
-    u64 _nd_0 = heap_alloc(e, 2);
-    e.mem[_nd_0 + 0] = _len_0;
-    e.mem[_nd_0 + 1] = _r_1;
-    e.mem[_nd_0 + 2] = _o_0[0];
-    e.mem[_nd_0 + 3] = _raws_0;
-    Term _o_1[1];
-    if (spin_pf_fasta_bytes_reverse(e, _o_1, _name_0, term_pak(CID_Nil, 0)) == 0) {
-      return 0;
-    }
-    u64 _nd_1 = heap_alloc(e, 1);
-    e.mem[_nd_1 + 0] = _o_1[0];
-    e.mem[_nd_1 + 1] = _names_0;
-    o[0] = _mode_0;
-    o[1] = term_pak(CID_Nil, 0);
-    o[2] = _r_0;
-    o[3] = 0ull;
-    o[4] = 0ull;
-    o[5] = 0ull;
-    o[6] = term_pak(CID_pf_fasta_SegNil, 0);
-    o[7] = 0ull;
-    o[8] = _k_0;
-    o[9] = term_ctr(CID_pf_fasta_RawCon, _nd_0);
-    o[10] = term_ctr(CID_Con, _nd_1);
-    o[11] = U32_BIN(_count_0, +, 1ull);
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_step_seq(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, Term r5, Term r6, u32 r7, u32 r8, u32 r9, Term r10, u32 r11, u32 r12, Term r13, Term r14, u32 r15) {
-  u32 _lt4_0 = r0;
-  u32 _is4_0 = r1;
-  u32 _is6_0 = r2;
-  u32 _c_0 = r3;
-  u32 _s_0 = r4;
-  Term _s_1 = r5;
-  Term _s_2 = r6;
-  u32 _s_3 = r7;
-  u32 _s_4 = r8;
-  u32 _s_5 = r9;
-  Term _s_6 = r10;
-  u32 _s_7 = r11;
-  u32 _s_8 = r12;
-  Term _s_9 = r13;
-  Term _s_10 = r14;
-  u32 _s_11 = r15;
-  for (;;) {
-    if (_lt4_0 == 1) {
+    if (_m3_0 == 1) {
       Term _o_0[12];
-      if (spin_pf_fasta_push_base(e, _o_0, _c_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+      if (spin_pf_fasta_step_seq(e, _o_0, U32_BIN(_c_0, <, 4ull), U32_BIN(_c_0, ==, 4ull), U32_BIN(_c_0, ==, 6ull), _c_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
         return 0;
       }
       o[0] = (u32)_o_0[0];
@@ -11123,108 +11676,9 @@ INLINE Term spin_pf_fasta_step_seq(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u
       o[10] = _o_0[10];
       o[11] = (u32)_o_0[11];
     } else {
-      if (_is4_0 == 1) {
+      if (_m1_0 == 1) {
         Term _o_1[12];
-        if (spin_pf_fasta_seg_close(e, _o_1, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-          return 0;
-        }
-        Term _o_2[12];
-        if (spin_pf_fasta_bump_len(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11]) == 0) {
-          return 0;
-        }
-        o[0] = (u32)_o_2[0];
-        o[1] = _o_2[1];
-        o[2] = _o_2[2];
-        o[3] = (u32)_o_2[3];
-        o[4] = (u32)_o_2[4];
-        o[5] = (u32)_o_2[5];
-        o[6] = _o_2[6];
-        o[7] = (u32)_o_2[7];
-        o[8] = (u32)_o_2[8];
-        o[9] = _o_2[9];
-        o[10] = _o_2[10];
-        o[11] = (u32)_o_2[11];
-      } else {
-        if (_is6_0 == 1) {
-          Term _o_3[12];
-          if (spin_pf_fasta_finish(e, _o_3, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-            return 0;
-          }
-          Term _o_4[12];
-          if (spin_pf_fasta_set_mode(e, _o_4, 1ull, (u32)_o_3[0], _o_3[1], _o_3[2], (u32)_o_3[3], (u32)_o_3[4], (u32)_o_3[5], _o_3[6], (u32)_o_3[7], (u32)_o_3[8], _o_3[9], _o_3[10], (u32)_o_3[11]) == 0) {
-            return 0;
-          }
-          o[0] = (u32)_o_4[0];
-          o[1] = _o_4[1];
-          o[2] = _o_4[2];
-          o[3] = (u32)_o_4[3];
-          o[4] = (u32)_o_4[4];
-          o[5] = (u32)_o_4[5];
-          o[6] = _o_4[6];
-          o[7] = (u32)_o_4[7];
-          o[8] = (u32)_o_4[8];
-          o[9] = _o_4[9];
-          o[10] = _o_4[10];
-          o[11] = (u32)_o_4[11];
-        } else {
-          o[0] = _s_0;
-          o[1] = _s_1;
-          o[2] = _s_2;
-          o[3] = _s_3;
-          o[4] = _s_4;
-          o[5] = _s_5;
-          o[6] = _s_6;
-          o[7] = _s_7;
-          o[8] = _s_8;
-          o[9] = _s_9;
-          o[10] = _s_10;
-          o[11] = _s_11;
-        }
-      }
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, Term r4, Term r5, u32 r6, u32 r7, u32 r8, Term r9, u32 r10, u32 r11, Term r12, Term r13, u32 r14) {
-  u32 _nl_0 = r0;
-  u32 _sp_0 = r1;
-  u32 _b_0 = r2;
-  u32 _s_0 = r3;
-  Term _s_1 = r4;
-  Term _s_2 = r5;
-  u32 _s_3 = r6;
-  u32 _s_4 = r7;
-  u32 _s_5 = r8;
-  Term _s_6 = r9;
-  u32 _s_7 = r10;
-  u32 _s_8 = r11;
-  Term _s_9 = r12;
-  Term _s_10 = r13;
-  u32 _s_11 = r14;
-  for (;;) {
-    if (_nl_0 == 1) {
-      Term _o_0[12];
-      if (spin_pf_fasta_name_end(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-        return 0;
-      }
-      o[0] = (u32)_o_0[0];
-      o[1] = _o_0[1];
-      o[2] = _o_0[2];
-      o[3] = (u32)_o_0[3];
-      o[4] = (u32)_o_0[4];
-      o[5] = (u32)_o_0[5];
-      o[6] = _o_0[6];
-      o[7] = (u32)_o_0[7];
-      o[8] = (u32)_o_0[8];
-      o[9] = _o_0[9];
-      o[10] = _o_0[10];
-      o[11] = (u32)_o_0[11];
-    } else {
-      if (_sp_0 == 1) {
-        Term _o_1[12];
-        if (spin_pf_fasta_set_mode(e, _o_1, 2ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+        if (spin_pf_fasta_step_name(e, _o_1, U32_BIN(_b_0, ==, 10ull), U32_BIN(_b_0, ==, 32ull), _b_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
           return 0;
         }
         o[0] = (u32)_o_1[0];
@@ -11240,22 +11694,41 @@ INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, 
         o[10] = _o_1[10];
         o[11] = (u32)_o_1[11];
       } else {
-        Term _o_2[12];
-        if (spin_pf_fasta_name_push(e, _o_2, _b_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-          return 0;
+        if (_m2_0 == 1) {
+          Term _o_2[12];
+          if (spin_pf_fasta_step_if(e, _o_2, U32_BIN(_b_0, ==, 10ull), 3ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+            return 0;
+          }
+          o[0] = (u32)_o_2[0];
+          o[1] = _o_2[1];
+          o[2] = _o_2[2];
+          o[3] = (u32)_o_2[3];
+          o[4] = (u32)_o_2[4];
+          o[5] = (u32)_o_2[5];
+          o[6] = _o_2[6];
+          o[7] = (u32)_o_2[7];
+          o[8] = (u32)_o_2[8];
+          o[9] = _o_2[9];
+          o[10] = _o_2[10];
+          o[11] = (u32)_o_2[11];
+        } else {
+          Term _o_3[12];
+          if (spin_pf_fasta_step_if(e, _o_3, U32_BIN(_c_0, ==, 6ull), 1ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+            return 0;
+          }
+          o[0] = (u32)_o_3[0];
+          o[1] = _o_3[1];
+          o[2] = _o_3[2];
+          o[3] = (u32)_o_3[3];
+          o[4] = (u32)_o_3[4];
+          o[5] = (u32)_o_3[5];
+          o[6] = _o_3[6];
+          o[7] = (u32)_o_3[7];
+          o[8] = (u32)_o_3[8];
+          o[9] = _o_3[9];
+          o[10] = _o_3[10];
+          o[11] = (u32)_o_3[11];
         }
-        o[0] = (u32)_o_2[0];
-        o[1] = _o_2[1];
-        o[2] = _o_2[2];
-        o[3] = (u32)_o_2[3];
-        o[4] = (u32)_o_2[4];
-        o[5] = (u32)_o_2[5];
-        o[6] = _o_2[6];
-        o[7] = (u32)_o_2[7];
-        o[8] = (u32)_o_2[8];
-        o[9] = _o_2[9];
-        o[10] = _o_2[10];
-        o[11] = (u32)_o_2[11];
       }
     }
   break;
@@ -11263,25 +11736,24 @@ INLINE Term spin_pf_fasta_step_name(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, 
   return 1;
 }
 
-INLINE Term spin_pf_fasta_step_if(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13) {
-  u32 _c_0 = r0;
-  u32 _m_0 = r1;
-  u32 _s_0 = r2;
-  Term _s_1 = r3;
-  Term _s_2 = r4;
-  u32 _s_3 = r5;
-  u32 _s_4 = r6;
-  u32 _s_5 = r7;
-  Term _s_6 = r8;
-  u32 _s_7 = r9;
-  u32 _s_8 = r10;
-  Term _s_9 = r11;
-  Term _s_10 = r12;
-  u32 _s_11 = r13;
+INLINE Term spin_pf_fasta_final_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
+  u32 _open_0 = r0;
+  u32 _s_0 = r1;
+  Term _s_1 = r2;
+  Term _s_2 = r3;
+  u32 _s_3 = r4;
+  u32 _s_4 = r5;
+  u32 _s_5 = r6;
+  Term _s_6 = r7;
+  u32 _s_7 = r8;
+  u32 _s_8 = r9;
+  Term _s_9 = r10;
+  Term _s_10 = r11;
+  u32 _s_11 = r12;
   for (;;) {
-    if (_c_0 == 1) {
+    if (_open_0 == 1) {
       Term _o_0[12];
-      if (spin_pf_fasta_set_mode(e, _o_0, _m_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
+      if (spin_pf_fasta_finish(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
         return 0;
       }
       o[0] = (u32)_o_0[0];
@@ -11310,6 +11782,19 @@ INLINE Term spin_pf_fasta_step_if(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, Te
       o[10] = _s_10;
       o[11] = _s_11;
     }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_co_join(Env e, THR Term* o, Term r0, Term r1) {
+  Term _a_0 = r0;
+  Term _b_0 = r1;
+  for (;;) {
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = _a_0;
+    e.mem[_nd_0 + 1] = _b_0;
+    o[0] = term_ctr(CID_pf_fasta_CONode, _nd_0);
   break;
   }
   return 1;
@@ -11554,8 +12039,8 @@ INLINE Term spin_rows_rev(Env e, THR Term* o, Term r0, Term r1) {
       Term _f_0 = _fb_0[0];
       Term _f_1 = _fb_0[1];
       u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
       r0 = _f_1;
       r1 = term_ctr(CID_Con, _nd_0);
       _xs_0 = r0;
@@ -11667,8 +12152,8 @@ INLINE Term spin_rev_onto(Env e, THR Term* o, Term r0, Term r1) {
       Term _f_0 = e.mem[_sp_0 + 0];
       Term _f_1 = e.mem[_sp_0 + 1];
       u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
       r0 = _f_1;
       r1 = term_ctr(CID_Con, _nd_0);
       _xs_0 = r0;
@@ -12103,7 +12588,21 @@ INLINE Term spin_pf_fasta_shl(Env e, THR Term* o, u32 r0, u32 r1) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_finish_closed(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+INLINE Term spin_pf_fasta_table(Env e, THR Term* o) {
+  for (;;) {
+    Term _fv_0[1];
+    _fv_0[0] = 0ull;
+    Term _o_0[1];
+    if (spin_pf_fasta_table_go(e, _o_0, 256ull, 0ull, blk_new(e, 0, 8ull, 0, 1, _fv_0)) == 0) {
+      return 0;
+    }
+    o[0] = _o_0[0];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_get_mode(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
   u32 _s_0 = r0;
   Term _s_1 = r1;
   Term _s_2 = r2;
@@ -12117,133 +12616,153 @@ INLINE Term spin_pf_fasta_finish_closed(Env e, THR Term* o, u32 r0, Term r1, Ter
   Term _s_10 = r10;
   u32 _s_11 = r11;
   for (;;) {
-    Term _o_0[1];
-    if (spin_U32_max(e, _o_0, _s_3, 1ull) == 0) {
-      return 0;
-    }
-    Term _o_1[1];
-    if (spin_pf_fasta_depth(e, _o_1, (u32)_o_0[0]) == 0) {
-      return 0;
-    }
-    Term _fv_0[1];
-    _fv_0[0] = 0ull;
-    Term _o_2[2];
-    if (spin_pf_fasta_copy(e, _o_2, _s_3, 0ull, 0ull, _s_2, blk_new(e, 0, _o_1[0], 0, 1, _fv_0)) == 0) {
-      return 0;
-    }
-    Term _o_3[12];
-    if (spin_pf_fasta_finish_copy(e, _o_3, _s_0, _s_1, _s_3, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11, _o_2[0], _o_2[1]) == 0) {
-      return 0;
-    }
-    o[0] = (u32)_o_3[0];
-    o[1] = _o_3[1];
-    o[2] = _o_3[2];
-    o[3] = (u32)_o_3[3];
-    o[4] = (u32)_o_3[4];
-    o[5] = (u32)_o_3[5];
-    o[6] = _o_3[6];
-    o[7] = (u32)_o_3[7];
-    o[8] = (u32)_o_3[8];
-    o[9] = _o_3[9];
-    o[10] = _o_3[10];
-    o[11] = (u32)_o_3[11];
+    o[0] = _s_0;
+    o[1] = _s_1;
+    o[2] = _s_2;
+    o[3] = _s_3;
+    o[4] = _s_4;
+    o[5] = _s_5;
+    o[6] = _s_6;
+    o[7] = _s_7;
+    o[8] = _s_8;
+    o[9] = _s_9;
+    o[10] = _s_10;
+    o[11] = _s_11;
+    o[12] = _s_0;
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_step_mode(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u32 r4, u32 r5, Term r6, Term r7, u32 r8, u32 r9, u32 r10, Term r11, u32 r12, u32 r13, Term r14, Term r15, u32 r16) {
-  u32 _m3_0 = r0;
-  u32 _m1_0 = r1;
-  u32 _m2_0 = r2;
-  u32 _b_0 = r3;
-  u32 _c_0 = r4;
-  u32 _s_0 = r5;
-  Term _s_1 = r6;
-  Term _s_2 = r7;
-  u32 _s_3 = r8;
-  u32 _s_4 = r9;
-  u32 _s_5 = r10;
-  Term _s_6 = r11;
-  u32 _s_7 = r12;
-  u32 _s_8 = r13;
-  Term _s_9 = r14;
-  Term _s_10 = r15;
-  u32 _s_11 = r16;
+INLINE Term spin_pf_fasta_step_at(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, u32 r13, Term r14, u32 r15) {
+  u32 _b_0 = r0;
+  u32 _r_0 = r1;
+  Term _r_1 = r2;
+  Term _r_2 = r3;
+  u32 _r_3 = r4;
+  u32 _r_4 = r5;
+  u32 _r_5 = r6;
+  Term _r_6 = r7;
+  u32 _r_7 = r8;
+  u32 _r_8 = r9;
+  Term _r_9 = r10;
+  Term _r_10 = r11;
+  u32 _r_11 = r12;
+  u32 _r_12 = r13;
+  Term _t_0 = r14;
+  u32 _t_1 = r15;
   for (;;) {
-    if (_m3_0 == 1) {
-      Term _o_0[12];
-      if (spin_pf_fasta_step_seq(e, _o_0, U32_BIN(_c_0, <, 4ull), U32_BIN(_c_0, ==, 4ull), U32_BIN(_c_0, ==, 6ull), _c_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-        return 0;
-      }
-      o[0] = (u32)_o_0[0];
-      o[1] = _o_0[1];
-      o[2] = _o_0[2];
-      o[3] = (u32)_o_0[3];
-      o[4] = (u32)_o_0[4];
-      o[5] = (u32)_o_0[5];
-      o[6] = _o_0[6];
-      o[7] = (u32)_o_0[7];
-      o[8] = (u32)_o_0[8];
-      o[9] = _o_0[9];
-      o[10] = _o_0[10];
-      o[11] = (u32)_o_0[11];
-    } else {
-      if (_m1_0 == 1) {
-        Term _o_1[12];
-        if (spin_pf_fasta_step_name(e, _o_1, U32_BIN(_b_0, ==, 10ull), U32_BIN(_b_0, ==, 32ull), _b_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-          return 0;
-        }
-        o[0] = (u32)_o_1[0];
-        o[1] = _o_1[1];
-        o[2] = _o_1[2];
-        o[3] = (u32)_o_1[3];
-        o[4] = (u32)_o_1[4];
-        o[5] = (u32)_o_1[5];
-        o[6] = _o_1[6];
-        o[7] = (u32)_o_1[7];
-        o[8] = (u32)_o_1[8];
-        o[9] = _o_1[9];
-        o[10] = _o_1[10];
-        o[11] = (u32)_o_1[11];
-      } else {
-        if (_m2_0 == 1) {
-          Term _o_2[12];
-          if (spin_pf_fasta_step_if(e, _o_2, U32_BIN(_b_0, ==, 10ull), 3ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-            return 0;
-          }
-          o[0] = (u32)_o_2[0];
-          o[1] = _o_2[1];
-          o[2] = _o_2[2];
-          o[3] = (u32)_o_2[3];
-          o[4] = (u32)_o_2[4];
-          o[5] = (u32)_o_2[5];
-          o[6] = _o_2[6];
-          o[7] = (u32)_o_2[7];
-          o[8] = (u32)_o_2[8];
-          o[9] = _o_2[9];
-          o[10] = _o_2[10];
-          o[11] = (u32)_o_2[11];
-        } else {
-          Term _o_3[12];
-          if (spin_pf_fasta_step_if(e, _o_3, U32_BIN(_c_0, ==, 6ull), 1ull, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-            return 0;
-          }
-          o[0] = (u32)_o_3[0];
-          o[1] = _o_3[1];
-          o[2] = _o_3[2];
-          o[3] = (u32)_o_3[3];
-          o[4] = (u32)_o_3[4];
-          o[5] = (u32)_o_3[5];
-          o[6] = _o_3[6];
-          o[7] = (u32)_o_3[7];
-          o[8] = (u32)_o_3[8];
-          o[9] = _o_3[9];
-          o[10] = _o_3[10];
-          o[11] = (u32)_o_3[11];
-        }
-      }
+    Term _o_0[12];
+    if (spin_pf_fasta_step_mode(e, _o_0, U32_BIN(_r_12, ==, 3ull), U32_BIN(_r_12, ==, 1ull), U32_BIN(_r_12, ==, 2ull), _b_0, _t_1, _r_0, _r_1, _r_2, _r_3, _r_4, _r_5, _r_6, _r_7, _r_8, _r_9, _r_10, _r_11) == 0) {
+      return 0;
     }
+    o[0] = (u32)_o_0[0];
+    o[1] = _o_0[1];
+    o[2] = _o_0[2];
+    o[3] = (u32)_o_0[3];
+    o[4] = (u32)_o_0[4];
+    o[5] = (u32)_o_0[5];
+    o[6] = _o_0[6];
+    o[7] = (u32)_o_0[7];
+    o[8] = (u32)_o_0[8];
+    o[9] = _o_0[9];
+    o[10] = _o_0[10];
+    o[11] = (u32)_o_0[11];
+    o[12] = _t_0;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_chunk_pair(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12) {
+  u32 _r_0 = r0;
+  Term _r_1 = r1;
+  Term _r_2 = r2;
+  u32 _r_3 = r3;
+  u32 _r_4 = r4;
+  u32 _r_5 = r5;
+  Term _r_6 = r6;
+  u32 _r_7 = r7;
+  u32 _r_8 = r8;
+  Term _r_9 = r9;
+  Term _r_10 = r10;
+  u32 _r_11 = r11;
+  Term _r_12 = r12;
+  for (;;) {
+    o[0] = _r_0;
+    o[1] = _r_1;
+    o[2] = _r_2;
+    o[3] = _r_3;
+    o[4] = _r_4;
+    o[5] = _r_5;
+    o[6] = _r_6;
+    o[7] = _r_7;
+    o[8] = _r_8;
+    o[9] = _r_9;
+    o[10] = _r_10;
+    o[11] = _r_11;
+    o[12] = _r_12;
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_final_m(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, u32 r12) {
+  u32 _r_0 = r0;
+  Term _r_1 = r1;
+  Term _r_2 = r2;
+  u32 _r_3 = r3;
+  u32 _r_4 = r4;
+  u32 _r_5 = r5;
+  Term _r_6 = r6;
+  u32 _r_7 = r7;
+  u32 _r_8 = r8;
+  Term _r_9 = r9;
+  Term _r_10 = r10;
+  u32 _r_11 = r11;
+  u32 _r_12 = r12;
+  for (;;) {
+    Term _o_0[12];
+    if (spin_pf_fasta_final_if(e, _o_0, U32_BIN(_r_12, !=, 0ull), _r_0, _r_1, _r_2, _r_3, _r_4, _r_5, _r_6, _r_7, _r_8, _r_9, _r_10, _r_11) == 0) {
+      return 0;
+    }
+    o[0] = (u32)_o_0[0];
+    o[1] = _o_0[1];
+    o[2] = _o_0[2];
+    o[3] = (u32)_o_0[3];
+    o[4] = (u32)_o_0[4];
+    o[5] = (u32)_o_0[5];
+    o[6] = _o_0[6];
+    o[7] = (u32)_o_0[7];
+    o[8] = (u32)_o_0[8];
+    o[9] = _o_0[9];
+    o[10] = _o_0[10];
+    o[11] = (u32)_o_0[11];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_pc_of(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
+  u32 _s_0 = r0;
+  Term _s_1 = r1;
+  Term _s_2 = r2;
+  u32 _s_3 = r3;
+  u32 _s_4 = r4;
+  u32 _s_5 = r5;
+  Term _s_6 = r6;
+  u32 _s_7 = r7;
+  u32 _s_8 = r8;
+  Term _s_9 = r9;
+  Term _s_10 = r10;
+  u32 _s_11 = r11;
+  for (;;) {
+    term_sink(e, _s_1);
+    term_sink(e, _s_2);
+    term_sink(e, _s_6);
+    o[0] = _s_9;
+    o[1] = _s_10;
+    o[2] = _s_11;
   break;
   }
   return 1;
@@ -12475,8 +12994,8 @@ INLINE Term spin_names_rev(Env e, THR Term* o, Term r0, Term r1) {
         return 0;
       }
       u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = 44ull;
-      e.mem[_nd_0 + 1] = _o_0[0];
+      e.mem[_nd_0 + 0] = rfc_seal(e, 44ull);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _o_0[0]);
       r0 = _f_1;
       r1 = term_ctr(CID_Con, _nd_0);
       _xs_0 = r0;
@@ -12505,8 +13024,8 @@ INLINE Term spin_pf_num_strip_zeros(Env e, THR Term* o, Term r0) {
         WL_AGAIN(spin_pf_num_strip_zeros);
       } else {
         u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-        e.mem[_nd_0 + 0] = _f_0;
-        e.mem[_nd_0 + 1] = _f_1;
+        e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+        e.mem[_nd_0 + 1] = rfc_seal(e, _f_1);
         o[0] = term_ctr(CID_Con, _nd_0);
       }
     }
@@ -12657,8 +13176,8 @@ INLINE Term spin_pf_num_u32_rev(Env e, THR Term* o, Term r0, Term r1) {
       Term _f_0 = _fb_0[0];
       Term _f_1 = _fb_0[1];
       u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
       r0 = _f_1;
       r1 = term_ctr(CID_Con, _nd_0);
       _xs_0 = r0;
@@ -12868,106 +13387,230 @@ INLINE Term spin_pf_fasta_depth_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, 
   return 1;
 }
 
-INLINE Term spin_pf_fasta_get_mode(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
+INLINE Term spin_Nat_show_put(Env e, THR Term* o, Term r0, Term r1) {
+  Term _qr_0 = r0;
+  Term _qr_1 = r1;
   for (;;) {
-    o[0] = _s_0;
-    o[1] = _s_1;
-    o[2] = _s_2;
-    o[3] = _s_3;
-    o[4] = _s_4;
-    o[5] = _s_5;
-    o[6] = _s_6;
-    o[7] = _s_7;
-    o[8] = _s_8;
-    o[9] = _s_9;
-    o[10] = _s_10;
-    o[11] = _s_11;
-    o[12] = _s_0;
+    Term _a_0 = nat_chk(e, 48ull + _qr_1);
+    o[0] = ((u64)(u32)(_a_0));
+    o[1] = _qr_0;
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_step_at(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, u32 r13, Term r14, u32 r15) {
-  u32 _b_0 = r0;
-  u32 _r_0 = r1;
-  Term _r_1 = r2;
-  Term _r_2 = r3;
-  u32 _r_3 = r4;
-  u32 _r_4 = r5;
-  u32 _r_5 = r6;
-  Term _r_6 = r7;
-  u32 _r_7 = r8;
-  u32 _r_8 = r9;
-  Term _r_9 = r10;
-  Term _r_10 = r11;
-  u32 _r_11 = r12;
-  u32 _r_12 = r13;
-  Term _t_0 = r14;
-  u32 _t_1 = r15;
+INLINE Term spin_pf_fasta_ps_fresh(Env e, THR Term* o, u32 r0, u32 r1) {
+  u32 _k_0 = r0;
+  u32 _nbytes_0 = r1;
   for (;;) {
-    Term _o_0[12];
-    if (spin_pf_fasta_step_mode(e, _o_0, U32_BIN(_r_12, ==, 3ull), U32_BIN(_r_12, ==, 1ull), U32_BIN(_r_12, ==, 2ull), _b_0, _t_1, _r_0, _r_1, _r_2, _r_3, _r_4, _r_5, _r_6, _r_7, _r_8, _r_9, _r_10, _r_11) == 0) {
+    Term _a_0 = (1ull >= 32 ? 0 : U32_BIN(_nbytes_0, >>, 1ull));
+    Term _o_0[1];
+    if (spin_pf_fasta_depth(e, _o_0, U32_BIN(_a_0, +, 64ull)) == 0) {
       return 0;
     }
-    o[0] = (u32)_o_0[0];
-    o[1] = _o_0[1];
-    o[2] = _o_0[2];
-    o[3] = (u32)_o_0[3];
-    o[4] = (u32)_o_0[4];
-    o[5] = (u32)_o_0[5];
-    o[6] = _o_0[6];
-    o[7] = (u32)_o_0[7];
-    o[8] = (u32)_o_0[8];
-    o[9] = _o_0[9];
-    o[10] = _o_0[10];
-    o[11] = (u32)_o_0[11];
-    o[12] = _t_0;
+    Term _fv_0[1];
+    _fv_0[0] = 0ull;
+    Term _o_1[1];
+    if (spin_pf_fasta_table(e, _o_1) == 0) {
+      return 0;
+    }
+    o[0] = 0ull;
+    o[1] = term_pak(CID_Nil, 0);
+    o[2] = blk_new(e, 0, _o_0[0], 0, 1, _fv_0);
+    o[3] = 0ull;
+    o[4] = 0ull;
+    o[5] = 0ull;
+    o[6] = term_pak(CID_pf_fasta_SegNil, 0);
+    o[7] = 0ull;
+    o[8] = _k_0;
+    o[9] = term_pak(CID_pf_fasta_RawNil, 0);
+    o[10] = term_pak(CID_Nil, 0);
+    o[11] = 0ull;
+    o[12] = _o_1[0];
   break;
   }
   return 1;
 }
 
-INLINE Term spin_pf_fasta_chunk_pair(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12) {
-  u32 _r_0 = r0;
-  Term _r_1 = r1;
-  Term _r_2 = r2;
-  u32 _r_3 = r3;
-  u32 _r_4 = r4;
-  u32 _r_5 = r5;
-  Term _r_6 = r6;
-  u32 _r_7 = r7;
-  u32 _r_8 = r8;
-  Term _r_9 = r9;
-  Term _r_10 = r10;
-  u32 _r_11 = r11;
-  Term _r_12 = r12;
+INLINE Term spin_pf_fasta_feed(Env e, THR Term* o, Term r0, Term r1, u32 r2, Term r3, Term r4, u32 r5, u32 r6, u32 r7, Term r8, u32 r9, u32 r10, Term r11, Term r12, u32 r13, Term r14) {
+  Term _n_0 = r0;
+  Term _xs_0 = r1;
+  u32 _st_0 = r2;
+  Term _st_1 = r3;
+  Term _st_2 = r4;
+  u32 _st_3 = r5;
+  u32 _st_4 = r6;
+  u32 _st_5 = r7;
+  Term _st_6 = r8;
+  u32 _st_7 = r9;
+  u32 _st_8 = r10;
+  Term _st_9 = r11;
+  Term _st_10 = r12;
+  u32 _st_11 = r13;
+  Term _st_12 = r14;
+  WL_SPIN
+    if (_n_0 == 0) {
+      if (term_aux(_xs_0) == CID_Nil) {
+        o[0] = _st_0;
+        o[1] = _st_1;
+        o[2] = _st_2;
+        o[3] = _st_3;
+        o[4] = _st_4;
+        o[5] = _st_5;
+        o[6] = _st_6;
+        o[7] = _st_7;
+        o[8] = _st_8;
+        o[9] = _st_9;
+        o[10] = _st_10;
+        o[11] = _st_11;
+        o[12] = _st_12;
+      } else {
+        term_sink(e, _xs_0);
+        o[0] = _st_0;
+        o[1] = _st_1;
+        o[2] = _st_2;
+        o[3] = _st_3;
+        o[4] = _st_4;
+        o[5] = _st_5;
+        o[6] = _st_6;
+        o[7] = _st_7;
+        o[8] = _st_8;
+        o[9] = _st_9;
+        o[10] = _st_10;
+        o[11] = _st_11;
+        o[12] = _st_12;
+      }
+    } else {
+      Term _p_0 = (_n_0 - 1);
+      if (term_aux(_xs_0) == CID_Nil) {
+        o[0] = _st_0;
+        o[1] = _st_1;
+        o[2] = _st_2;
+        o[3] = _st_3;
+        o[4] = _st_4;
+        o[5] = _st_5;
+        o[6] = _st_6;
+        o[7] = _st_7;
+        o[8] = _st_8;
+        o[9] = _st_9;
+        o[10] = _st_10;
+        o[11] = _st_11;
+        o[12] = _st_12;
+      } else {
+        Term _fb_0[2];
+        u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+        Term _f_0 = _fb_0[0];
+        Term _f_1 = _fb_0[1];
+        Term _o_0[13];
+        if (spin_pf_fasta_get_mode(e, _o_0, _st_0, _st_1, _st_2, _st_3, _st_4, _st_5, _st_6, _st_7, _st_8, _st_9, _st_10, _st_11) == 0) {
+          return 0;
+        }
+        Term _at_0 = blk_loc(e.mem, _st_12);
+        Term _at_1 = blk_at(_st_12, _f_0, 0);
+        u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
+        Term _o_1[13];
+        if (spin_pf_fasta_step_at(e, _o_1, _f_0, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11], (u32)_o_0[12], _st_12, _c_0) == 0) {
+          return 0;
+        }
+        Term _o_2[13];
+        if (spin_pf_fasta_chunk_pair(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11], _o_1[12]) == 0) {
+          return 0;
+        }
+        spare_free(e, 1, _sp_0);
+        r0 = _p_0;
+        r1 = _f_1;
+        r2 = (u32)_o_2[0];
+        r3 = _o_2[1];
+        r4 = _o_2[2];
+        r5 = (u32)_o_2[3];
+        r6 = (u32)_o_2[4];
+        r7 = (u32)_o_2[5];
+        r8 = _o_2[6];
+        r9 = (u32)_o_2[7];
+        r10 = (u32)_o_2[8];
+        r11 = _o_2[9];
+        r12 = _o_2[10];
+        r13 = (u32)_o_2[11];
+        r14 = _o_2[12];
+        _n_0 = r0;
+        _xs_0 = r1;
+        _st_0 = r2;
+        _st_1 = r3;
+        _st_2 = r4;
+        _st_3 = r5;
+        _st_4 = r6;
+        _st_5 = r7;
+        _st_6 = r8;
+        _st_7 = r9;
+        _st_8 = r10;
+        _st_9 = r11;
+        _st_10 = r12;
+        _st_11 = r13;
+        _st_12 = r14;
+        WL_AGAIN(spin_pf_fasta_feed);
+      }
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_pc_fin(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12) {
+  u32 _st_0 = r0;
+  Term _st_1 = r1;
+  Term _st_2 = r2;
+  u32 _st_3 = r3;
+  u32 _st_4 = r4;
+  u32 _st_5 = r5;
+  Term _st_6 = r6;
+  u32 _st_7 = r7;
+  u32 _st_8 = r8;
+  Term _st_9 = r9;
+  Term _st_10 = r10;
+  u32 _st_11 = r11;
+  Term _st_12 = r12;
   for (;;) {
-    o[0] = _r_0;
-    o[1] = _r_1;
-    o[2] = _r_2;
-    o[3] = _r_3;
-    o[4] = _r_4;
-    o[5] = _r_5;
-    o[6] = _r_6;
-    o[7] = _r_7;
-    o[8] = _r_8;
-    o[9] = _r_9;
-    o[10] = _r_10;
-    o[11] = _r_11;
-    o[12] = _r_12;
+    term_sink(e, _st_12);
+    Term _o_0[13];
+    if (spin_pf_fasta_get_mode(e, _o_0, _st_0, _st_1, _st_2, _st_3, _st_4, _st_5, _st_6, _st_7, _st_8, _st_9, _st_10, _st_11) == 0) {
+      return 0;
+    }
+    Term _o_1[12];
+    if (spin_pf_fasta_final_m(e, _o_1, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11], (u32)_o_0[12]) == 0) {
+      return 0;
+    }
+    Term _o_2[3];
+    if (spin_pf_fasta_pc_of(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11]) == 0) {
+      return 0;
+    }
+    o[0] = _o_2[0];
+    o[1] = _o_2[1];
+    o[2] = (u32)_o_2[2];
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_cl_rev(Env e, THR Term* o, Term r0, Term r1) {
+  Term _xs_0 = r0;
+  Term _acc_0 = r1;
+  WL_SPIN
+    if (term_aux(_xs_0) == CID_Nil) {
+      o[0] = _acc_0;
+    } else {
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+      Term _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
+      r0 = _f_1;
+      r1 = term_ctr(CID_Con, _nd_0);
+      _xs_0 = r0;
+      _acc_0 = r1;
+      WL_AGAIN(spin_pf_fasta_cl_rev);
+    }
   break;
   }
   return 1;
@@ -13032,8 +13675,8 @@ INLINE Term spin_str_bytes(Env e, THR Term* o, Term r0, Term r1) {
       u32 _f_0 = _fb_0[0];
       Term _f_1 = _fb_0[1];
       u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
       r0 = _f_1;
       r1 = term_ctr(CID_Con, _nd_0);
       _s_0 = r0;
@@ -13484,51 +14127,74 @@ INLINE Term spin_lr_go(Env e, THR Term* o, Term r0, u32 r1, u32 r2, u32 r3) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_final_if(Env e, THR Term* o, u32 r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12) {
-  u32 _open_0 = r0;
-  u32 _s_0 = r1;
-  Term _s_1 = r2;
-  Term _s_2 = r3;
-  u32 _s_3 = r4;
-  u32 _s_4 = r5;
-  u32 _s_5 = r6;
-  Term _s_6 = r7;
-  u32 _s_7 = r8;
-  u32 _s_8 = r9;
-  Term _s_9 = r10;
-  Term _s_10 = r11;
-  u32 _s_11 = r12;
-  for (;;) {
-    if (_open_0 == 1) {
-      Term _o_0[12];
-      if (spin_pf_fasta_finish(e, _o_0, _s_0, _s_1, _s_2, _s_3, _s_4, _s_5, _s_6, _s_7, _s_8, _s_9, _s_10, _s_11) == 0) {
-        return 0;
-      }
-      o[0] = (u32)_o_0[0];
-      o[1] = _o_0[1];
-      o[2] = _o_0[2];
-      o[3] = (u32)_o_0[3];
-      o[4] = (u32)_o_0[4];
-      o[5] = (u32)_o_0[5];
-      o[6] = _o_0[6];
-      o[7] = (u32)_o_0[7];
-      o[8] = (u32)_o_0[8];
-      o[9] = _o_0[9];
-      o[10] = _o_0[10];
-      o[11] = (u32)_o_0[11];
+INLINE Term spin_pf_fasta_blen(Env e, THR Term* o, Term r0, u32 r1) {
+  Term _xs_0 = r0;
+  u32 _n_0 = r1;
+  WL_SPIN
+    if (term_aux(_xs_0) == CID_Nil) {
+      o[0] = _n_0;
     } else {
-      o[0] = _s_0;
-      o[1] = _s_1;
-      o[2] = _s_2;
-      o[3] = _s_3;
-      o[4] = _s_4;
-      o[5] = _s_5;
-      o[6] = _s_6;
-      o[7] = _s_7;
-      o[8] = _s_8;
-      o[9] = _s_9;
-      o[10] = _s_10;
-      o[11] = _s_11;
+      u64 _sp_0 = term_peek(e.mem, _xs_0);
+      Term _f_0 = e.mem[_sp_0 + 0];
+      Term _f_1 = e.mem[_sp_0 + 1];
+      r0 = _f_1;
+      r1 = U32_BIN(_n_0, +, 1ull);
+      _xs_0 = r0;
+      _n_0 = r1;
+      WL_AGAIN(spin_pf_fasta_blen);
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_raws_onto(Env e, THR Term* o, Term r0, Term r1) {
+  Term _xs_0 = r0;
+  Term _acc_0 = r1;
+  WL_SPIN
+    if (term_aux(_xs_0) == CID_pf_fasta_RawNil) {
+      o[0] = _acc_0;
+    } else {
+      u64 _sp_0 = term_loc(_xs_0);
+      u32 _f_0 = e.mem[_sp_0 + 0];
+      Term _f_1 = e.mem[_sp_0 + 1];
+      Term _f_2 = e.mem[_sp_0 + 2];
+      Term _f_3 = e.mem[_sp_0 + 3];
+      u64 _nd_0 = _sp_0;
+      e.mem[_nd_0 + 0] = _f_0;
+      e.mem[_nd_0 + 1] = _f_1;
+      e.mem[_nd_0 + 2] = _f_2;
+      e.mem[_nd_0 + 3] = _acc_0;
+      r0 = _f_3;
+      r1 = term_ctr(CID_pf_fasta_RawCon, _nd_0);
+      _xs_0 = r0;
+      _acc_0 = r1;
+      WL_AGAIN(spin_pf_fasta_raws_onto);
+    }
+  break;
+  }
+  return 1;
+}
+
+INLINE Term spin_pf_fasta_names_onto(Env e, THR Term* o, Term r0, Term r1) {
+  Term _xs_0 = r0;
+  Term _acc_0 = r1;
+  WL_SPIN
+    if (term_aux(_xs_0) == CID_Nil) {
+      o[0] = _acc_0;
+    } else {
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+      Term _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = rfc_seal(e, _f_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
+      r0 = _f_1;
+      r1 = term_ctr(CID_Con, _nd_0);
+      _xs_0 = r0;
+      _acc_0 = r1;
+      WL_AGAIN(spin_pf_fasta_names_onto);
     }
   break;
   }
@@ -13563,161 +14229,12 @@ INLINE Term spin_pf_fasta_raws_reverse(Env e, THR Term* o, Term r0, Term r1) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_names_reverse(Env e, THR Term* o, Term r0, Term r1) {
-  Term _xs_0 = r0;
-  Term _acc_0 = r1;
-  WL_SPIN
-    if (term_aux(_xs_0) == CID_Nil) {
-      o[0] = _acc_0;
-    } else {
-      Term _fb_0[2];
-      u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
-      Term _f_0 = _fb_0[0];
-      Term _f_1 = _fb_0[1];
-      u64 _nd_0 = _sp_0 >= HEAP_OFF ? _sp_0 : heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _acc_0;
-      r0 = _f_1;
-      r1 = term_ctr(CID_Con, _nd_0);
-      _xs_0 = r0;
-      _acc_0 = r1;
-      WL_AGAIN(spin_pf_fasta_names_reverse);
-    }
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_class_of(Env e, THR Term* o, u32 r0) {
-  u32 _b_0 = r0;
-  for (;;) {
-    u32 _u_0 = U32_BIN(_b_0, &, 223ull);
-    Term _a_0 = U32_BIN(_b_0, ==, 10ull);
-    Term _a_1 = U32_BIN(_b_0, ==, 13ull);
-    Term _a_2 = U32_BIN(_u_0, ==, 84ull);
-    Term _a_3 = U32_BIN(_u_0, ==, 85ull);
-    Term _o_0[1];
-    if (spin_pf_fasta_sel(e, _o_0, ((_a_2) | (_a_3)), 3ull, 4ull) == 0) {
-      return 0;
-    }
-    Term _o_1[1];
-    if (spin_pf_fasta_sel(e, _o_1, U32_BIN(_u_0, ==, 71ull), 2ull, (u32)_o_0[0]) == 0) {
-      return 0;
-    }
-    Term _o_2[1];
-    if (spin_pf_fasta_sel(e, _o_2, U32_BIN(_u_0, ==, 67ull), 1ull, (u32)_o_1[0]) == 0) {
-      return 0;
-    }
-    Term _o_3[1];
-    if (spin_pf_fasta_sel(e, _o_3, U32_BIN(_u_0, ==, 65ull), 0ull, (u32)_o_2[0]) == 0) {
-      return 0;
-    }
-    Term _o_4[1];
-    if (spin_pf_fasta_sel(e, _o_4, ((_a_0) | (_a_1)), 5ull, (u32)_o_3[0]) == 0) {
-      return 0;
-    }
-    Term _o_5[1];
-    if (spin_pf_fasta_sel(e, _o_5, U32_BIN(_b_0, ==, 62ull), 6ull, (u32)_o_4[0]) == 0) {
-      return 0;
-    }
-    o[0] = (u32)_o_5[0];
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_chunk_go(Env e, THR Term* o, Term r0, u32 r1, Term r2, Term r3, u32 r4, u32 r5, u32 r6, Term r7, u32 r8, u32 r9, Term r10, Term r11, u32 r12, Term r13) {
-  Term _xs_0 = r0;
-  u32 _st_0 = r1;
-  Term _st_1 = r2;
-  Term _st_2 = r3;
-  u32 _st_3 = r4;
-  u32 _st_4 = r5;
-  u32 _st_5 = r6;
-  Term _st_6 = r7;
-  u32 _st_7 = r8;
-  u32 _st_8 = r9;
-  Term _st_9 = r10;
-  Term _st_10 = r11;
-  u32 _st_11 = r12;
-  Term _st_12 = r13;
-  WL_SPIN
-    if (term_aux(_xs_0) == CID_Nil) {
-      o[0] = _st_0;
-      o[1] = _st_1;
-      o[2] = _st_2;
-      o[3] = _st_3;
-      o[4] = _st_4;
-      o[5] = _st_5;
-      o[6] = _st_6;
-      o[7] = _st_7;
-      o[8] = _st_8;
-      o[9] = _st_9;
-      o[10] = _st_10;
-      o[11] = _st_11;
-      o[12] = _st_12;
-    } else {
-      Term _fb_0[2];
-      u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
-      Term _f_0 = _fb_0[0];
-      Term _f_1 = _fb_0[1];
-      Term _o_0[13];
-      if (spin_pf_fasta_get_mode(e, _o_0, _st_0, _st_1, _st_2, _st_3, _st_4, _st_5, _st_6, _st_7, _st_8, _st_9, _st_10, _st_11) == 0) {
-        return 0;
-      }
-      Term _at_0 = blk_loc(e.mem, _st_12);
-      Term _at_1 = blk_at(_st_12, _f_0, 0);
-      u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
-      Term _o_1[13];
-      if (spin_pf_fasta_step_at(e, _o_1, _f_0, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11], (u32)_o_0[12], _st_12, _c_0) == 0) {
-        return 0;
-      }
-      Term _o_2[13];
-      if (spin_pf_fasta_chunk_pair(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11], _o_1[12]) == 0) {
-        return 0;
-      }
-      spare_free(e, 1, _sp_0);
-      r0 = _f_1;
-      r1 = (u32)_o_2[0];
-      r2 = _o_2[1];
-      r3 = _o_2[2];
-      r4 = (u32)_o_2[3];
-      r5 = (u32)_o_2[4];
-      r6 = (u32)_o_2[5];
-      r7 = _o_2[6];
-      r8 = (u32)_o_2[7];
-      r9 = (u32)_o_2[8];
-      r10 = _o_2[9];
-      r11 = _o_2[10];
-      r12 = (u32)_o_2[11];
-      r13 = _o_2[12];
-      _xs_0 = r0;
-      _st_0 = r1;
-      _st_1 = r2;
-      _st_2 = r3;
-      _st_3 = r4;
-      _st_4 = r5;
-      _st_5 = r6;
-      _st_6 = r7;
-      _st_7 = r8;
-      _st_8 = r9;
-      _st_9 = r10;
-      _st_10 = r11;
-      _st_11 = r12;
-      _st_12 = r13;
-      WL_AGAIN(spin_pf_fasta_chunk_go);
-    }
-  break;
-  }
-  return 1;
-}
-
 INLINE Term spin_lp_of(Env e, THR Term* o, u32 r0) {
   u32 _total_0 = r0;
   for (;;) {
-    Term _a_0 = U32_BIN(_total_0, +, 16777215ull);
+    Term _a_0 = U32_BIN(_total_0, +, 33554431ull);
     Term _o_0[1];
-    if (spin_U32_max(e, _o_0, 1ull, (24ull >= 32 ? 0 : U32_BIN(_a_0, >>, 24ull))) == 0) {
+    if (spin_U32_max(e, _o_0, 1ull, (25ull >= 32 ? 0 : U32_BIN(_a_0, >>, 25ull))) == 0) {
       return 0;
     }
     Term _o_1[1];
@@ -13820,99 +14337,40 @@ INLINE Term spin_cfg_bits(Env e, THR Term* o, u32 r0, u32 r1, u32 r2, u32 r3, u3
   return 1;
 }
 
-INLINE Term spin_pf_fasta_final_m(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, u32 r12) {
-  u32 _r_0 = r0;
-  Term _r_1 = r1;
-  Term _r_2 = r2;
-  u32 _r_3 = r3;
-  u32 _r_4 = r4;
-  u32 _r_5 = r5;
-  Term _r_6 = r6;
-  u32 _r_7 = r7;
-  u32 _r_8 = r8;
-  Term _r_9 = r9;
-  Term _r_10 = r10;
-  u32 _r_11 = r11;
-  u32 _r_12 = r12;
-  for (;;) {
-    Term _o_0[12];
-    if (spin_pf_fasta_final_if(e, _o_0, U32_BIN(_r_12, !=, 0ull), _r_0, _r_1, _r_2, _r_3, _r_4, _r_5, _r_6, _r_7, _r_8, _r_9, _r_10, _r_11) == 0) {
-      return 0;
-    }
-    o[0] = (u32)_o_0[0];
-    o[1] = _o_0[1];
-    o[2] = _o_0[2];
-    o[3] = (u32)_o_0[3];
-    o[4] = (u32)_o_0[4];
-    o[5] = (u32)_o_0[5];
-    o[6] = _o_0[6];
-    o[7] = (u32)_o_0[7];
-    o[8] = (u32)_o_0[8];
-    o[9] = _o_0[9];
-    o[10] = _o_0[10];
-    o[11] = (u32)_o_0[11];
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_parsed_of(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11) {
-  u32 _s_0 = r0;
-  Term _s_1 = r1;
-  Term _s_2 = r2;
-  u32 _s_3 = r3;
-  u32 _s_4 = r4;
-  u32 _s_5 = r5;
-  Term _s_6 = r6;
-  u32 _s_7 = r7;
-  u32 _s_8 = r8;
-  Term _s_9 = r9;
-  Term _s_10 = r10;
-  u32 _s_11 = r11;
-  for (;;) {
-    term_sink(e, _s_1);
-    term_sink(e, _s_2);
-    term_sink(e, _s_6);
-    Term _o_0[1];
-    if (spin_pf_fasta_raws_reverse(e, _o_0, _s_9, term_pak(CID_pf_fasta_RawNil, 0)) == 0) {
-      return 0;
-    }
-    Term _o_1[1];
-    if (spin_pf_fasta_names_reverse(e, _o_1, _s_10, term_pak(CID_Nil, 0)) == 0) {
-      return 0;
-    }
-    o[0] = _o_0[0];
-    o[1] = _o_1[0];
-    o[2] = _s_11;
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_table_go(Env e, THR Term* o, Term r0, u32 r1, Term r2) {
-  Term _n_0 = r0;
-  u32 _i_0 = r1;
-  Term _t_0 = r2;
+INLINE Term spin_pf_fasta_pl_go(Env e, THR Term* o, Term r0, Term r1, Term r2, u32 r3) {
+  Term _xs_0 = r0;
+  Term _rs_0 = r1;
+  Term _ns_0 = r2;
+  u32 _n_0 = r3;
   WL_SPIN
-    if (_n_0 == 0) {
-      o[0] = _t_0;
+    if (term_aux(_xs_0) == CID_pf_fasta_PLNil) {
+      o[0] = _rs_0;
+      o[1] = _ns_0;
+      o[2] = _n_0;
     } else {
-      Term _p_0 = (_n_0 - 1);
+      u64 _sp_0 = term_loc(_xs_0);
+      Term _f_0 = e.mem[_sp_0 + 0];
+      Term _f_1 = e.mem[_sp_0 + 1];
+      u32 _f_2 = e.mem[_sp_0 + 2];
+      Term _f_3 = e.mem[_sp_0 + 3];
       Term _o_0[1];
-      if (spin_pf_fasta_class_of(e, _o_0, _i_0) == 0) {
+      if (spin_pf_fasta_raws_onto(e, _o_0, _f_0, _rs_0) == 0) {
         return 0;
       }
-      Term _at_0 = blk_loc(e.mem, _t_0);
-      Term _at_1 = blk_at(_t_0, _i_0, 0);
-      u32 _c_0 = blk_read(e.mem, 0, _at_0, _at_1 + 0);
-      blk_write(e.mem, 0, _at_0, _at_1 + 0, (u32)_o_0[0]);
-      r0 = _p_0;
-      r1 = U32_BIN(_i_0, +, 1ull);
-      r2 = _t_0;
-      _n_0 = r0;
-      _i_0 = r1;
-      _t_0 = r2;
-      WL_AGAIN(spin_pf_fasta_table_go);
+      Term _o_1[1];
+      if (spin_pf_fasta_names_onto(e, _o_1, _f_1, _ns_0) == 0) {
+        return 0;
+      }
+      heap_free(e, 2, _sp_0);
+      r0 = _f_3;
+      r1 = _o_0[0];
+      r2 = _o_1[0];
+      r3 = U32_BIN(_n_0, +, _f_2);
+      _xs_0 = r0;
+      _rs_0 = r1;
+      _ns_0 = r2;
+      _n_0 = r3;
+      WL_AGAIN(spin_pf_fasta_pl_go);
     }
   break;
   }
@@ -13975,51 +14433,27 @@ INLINE Term spin_raws_sum(Env e, THR Term* o, Term r0, Term r1, u32 r2) {
   return 1;
 }
 
-INLINE Term spin_pf_fasta_table(Env e, THR Term* o) {
+INLINE Term spin_pf_fasta_fa_parsed(Env e, THR Term* o, u32 r0, Term r1, Term r2) {
+  u32 _k_0 = r0;
+  Term _fa_0 = r1;
+  Term _fa_1 = r2;
   for (;;) {
-    Term _fv_0[1];
-    _fv_0[0] = 0ull;
-    Term _o_0[1];
-    if (spin_pf_fasta_table_go(e, _o_0, 256ull, 0ull, blk_new(e, 0, 8ull, 0, 1, _fv_0)) == 0) {
+    Term _o_0[3];
+    if (spin_pf_fasta_piece_all(e, _o_0, _k_0, _fa_0) == 0) {
       return 0;
     }
-    o[0] = _o_0[0];
-  break;
-  }
-  return 1;
-}
-
-INLINE Term spin_pf_fasta_parsed_fin(Env e, THR Term* o, u32 r0, Term r1, Term r2, u32 r3, u32 r4, u32 r5, Term r6, u32 r7, u32 r8, Term r9, Term r10, u32 r11, Term r12) {
-  u32 _st_0 = r0;
-  Term _st_1 = r1;
-  Term _st_2 = r2;
-  u32 _st_3 = r3;
-  u32 _st_4 = r4;
-  u32 _st_5 = r5;
-  Term _st_6 = r6;
-  u32 _st_7 = r7;
-  u32 _st_8 = r8;
-  Term _st_9 = r9;
-  Term _st_10 = r10;
-  u32 _st_11 = r11;
-  Term _st_12 = r12;
-  for (;;) {
-    term_sink(e, _st_12);
-    Term _o_0[13];
-    if (spin_pf_fasta_get_mode(e, _o_0, _st_0, _st_1, _st_2, _st_3, _st_4, _st_5, _st_6, _st_7, _st_8, _st_9, _st_10, _st_11) == 0) {
+    u64 _nd_0 = heap_alloc(e, 2);
+    e.mem[_nd_0 + 0] = _o_0[0];
+    e.mem[_nd_0 + 1] = _o_0[1];
+    e.mem[_nd_0 + 2] = (u32)_o_0[2];
+    e.mem[_nd_0 + 3] = _fa_1;
+    Term _o_1[3];
+    if (spin_pf_fasta_pl_go(e, _o_1, term_ctr(CID_pf_fasta_PLCon, _nd_0), term_pak(CID_pf_fasta_RawNil, 0), term_pak(CID_Nil, 0), 0ull) == 0) {
       return 0;
     }
-    Term _o_1[12];
-    if (spin_pf_fasta_final_m(e, _o_1, (u32)_o_0[0], _o_0[1], _o_0[2], (u32)_o_0[3], (u32)_o_0[4], (u32)_o_0[5], _o_0[6], (u32)_o_0[7], (u32)_o_0[8], _o_0[9], _o_0[10], (u32)_o_0[11], (u32)_o_0[12]) == 0) {
-      return 0;
-    }
-    Term _o_2[3];
-    if (spin_pf_fasta_parsed_of(e, _o_2, (u32)_o_1[0], _o_1[1], _o_1[2], (u32)_o_1[3], (u32)_o_1[4], (u32)_o_1[5], _o_1[6], (u32)_o_1[7], (u32)_o_1[8], _o_1[9], _o_1[10], (u32)_o_1[11]) == 0) {
-      return 0;
-    }
-    o[0] = _o_2[0];
-    o[1] = _o_2[1];
-    o[2] = (u32)_o_2[2];
+    o[0] = _o_1[0];
+    o[1] = _o_1[1];
+    o[2] = (u32)_o_1[2];
   break;
   }
   return 1;
@@ -14245,6 +14679,115 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     r0 = term_ctr(CID_SCon, STAT_OFF + 6);
     r1 = _h_1;
     WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_take)
+    Term _n_0 = r0;
+    Term _xs_0 = r1;
+    WL_OPEN
+    WL_SPIN
+    if (_n_0 == 0) {
+      if (term_aux(_xs_0) == CID_Nil) {
+        r0 = term_pak(CID_Nil, 0);
+        WL_RETN(1);
+      } else {
+        r0 = term_pak(CID_Nil, 0);
+        WL_RETN(1);
+      }
+    } else {
+      Term _p_0 = (_n_0 - 1);
+      if (term_aux(_xs_0) == CID_Nil) {
+        r0 = term_pak(CID_Nil, 0);
+        WL_RETN(1);
+      } else {
+        u64 _sp_0 = term_peek(e.mem, _xs_0);
+        Term _f_0 = e.mem[_sp_0 + 0];
+        Term _f_1 = e.mem[_sp_0 + 1];
+        if (seq) {
+          WL_ROOM(2);
+          STK(0) = _f_0;
+          STK(1) = FID_pf_fasta_take_k1;
+          WL_PUSHN(2);
+        } else {
+          u64 _t_0 = task_node(e, FID_pf_fasta_take_k1, WL_CONT, WL_IDX, 1);
+          e.mem[_t_0 + 0] = _f_0;
+          WL_CONT = term_tsk(FID_pf_fasta_take_k1, _t_0);
+          WL_IDX = 1;
+        }
+        r0 = _p_0;
+        r1 = _f_1;
+        _n_0 = r0;
+        _xs_0 = r1;
+        WL_AGAIN(FID_pf_fasta_take);
+      }
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_take_k1)
+    WL_POPN(1);
+    u32 _f_2 = STK(0);
+    Term _h_0 = r0;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
+    r0 = term_ctr(CID_Con, _nd_0);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_app)
+    Term _xs_0 = r0;
+    Term _ys_0 = r1;
+    WL_OPEN
+    WL_SPIN
+    if (term_aux(_xs_0) == CID_Nil) {
+      r0 = _ys_0;
+      WL_RETN(1);
+    } else {
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+      Term _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      spare_free(e, 1, _sp_0);
+      if (seq) {
+        WL_ROOM(2);
+        STK(0) = _f_0;
+        STK(1) = FID_pf_fasta_app_k1;
+        WL_PUSHN(2);
+      } else {
+        u64 _t_0 = task_node(e, FID_pf_fasta_app_k1, WL_CONT, WL_IDX, 1);
+        e.mem[_t_0 + 0] = _f_0;
+        WL_CONT = term_tsk(FID_pf_fasta_app_k1, _t_0);
+        WL_IDX = 1;
+      }
+      r0 = _f_1;
+      r1 = _ys_0;
+      _xs_0 = r0;
+      _ys_0 = r1;
+      WL_AGAIN(FID_pf_fasta_app);
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_app_k1)
+    WL_POPN(1);
+    u32 _f_2 = STK(0);
+    Term _h_0 = r0;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
+    r0 = term_ctr(CID_Con, _nd_0);
+    WL_RETN(1);
   }}
 #endif
 
@@ -14513,56 +15056,10 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _h_0 = r0;
     WL_OPEN
     u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _f_2;
-    e.mem[_nd_0 + 1] = _h_0;
+    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
     r0 = term_ctr(CID_Con, _nd_0);
     WL_RETN(1);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_Nat_show_fin)
-    Term _g_0 = r0;
-    Term _acc_0 = r1;
-    u32 _dq_0 = r2;
-    Term _dq_1 = r3;
-    WL_OPEN
-    WL_SPIN
-    if (_dq_1 == 0) {
-      u64 _nd_0 = heap_alloc(e, 1);
-      e.mem[_nd_0 + 0] = rfc_seal(e, _dq_0);
-      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
-      r0 = term_ctr(CID_SCon, _nd_0);
-      WL_RETN(1);
-    } else {
-      u64 _nd_1 = heap_alloc(e, 1);
-      e.mem[_nd_1 + 0] = rfc_seal(e, _dq_0);
-      e.mem[_nd_1 + 1] = rfc_seal(e, _acc_0);
-      if (_g_0 == 0) {
-        Term _acc_1 = term_ctr(CID_SCon, _nd_1);
-        r0 = _acc_1;
-        WL_RETN(1);
-      } else {
-        Term _g_1 = (_g_0 - 1);
-        Term _acc_2 = term_ctr(CID_SCon, _nd_1);
-        Term _a_0 = (10ull == 0 ? 0 : _dq_1 / 10ull);
-        Term _a_1 = (10ull == 0 ? _dq_1 : _dq_1 % 10ull);
-        Term _o_0[2];
-        if (spin_Nat_show_put(e, _o_0, _a_0, _a_1) == 0) {
-          return 0;
-        }
-        r0 = _g_1;
-        r1 = _acc_2;
-        r2 = (u32)_o_0[0];
-        r3 = _o_0[1];
-        _g_0 = r0;
-        _acc_0 = r1;
-        _dq_0 = r2;
-        _dq_1 = r3;
-        WL_AGAIN(FID_Nat_show_fin);
-      }
-    }
-    WL_SPUN
   }}
 #endif
 
@@ -15143,6 +15640,85 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     r2 = _h_0;
     r3 = _h_1;
     WL_JMP(FID_pf_core_collect);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_chunk_task)
+    u32 _k_0 = r0;
+    Term _xs_0 = r1;
+    WL_OPEN
+    Term _o_0[3];
+    if (spin_pf_fasta_splits(e, _o_0, _xs_0, 0ull, 0ull, 0ull, 0ull) == 0) {
+      return 0;
+    }
+    _xs_0 = term_keep(e, _xs_0, 1);
+    Term _o_1[1];
+    if (spin_pf_fasta_drop(e, _o_1, ((u64)((u32)_o_0[0])), _xs_0) == 0) {
+      return 0;
+    }
+    if (seq) {
+      WL_ROOM(6);
+      STK(0) = _k_0;
+      STK(1) = _xs_0;
+      STK(2) = (u32)_o_0[0];
+      STK(3) = (u32)_o_0[1];
+      STK(4) = _o_1[0];
+      STK(5) = FID_pf_fasta_chunk_task_k1;
+      WL_PUSHN(6);
+    } else {
+      u64 _t_0 = task_node(e, FID_pf_fasta_chunk_task_k1, WL_CONT, WL_IDX, 1);
+      e.mem[_t_0 + 0] = _k_0;
+      e.mem[_t_0 + 1] = _xs_0;
+      e.mem[_t_0 + 2] = (u32)_o_0[0];
+      e.mem[_t_0 + 3] = (u32)_o_0[1];
+      e.mem[_t_0 + 4] = _o_1[0];
+      WL_CONT = term_tsk(FID_pf_fasta_chunk_task_k1, _t_0);
+      WL_IDX = 5;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_take)) {
+      u64 _t_1 = task_node(e, FID_pf_fasta_take, WL_CONT, WL_IDX, 0);
+      e.mem[_t_1 + 0] = ((u64)((u32)_o_0[0]));
+      e.mem[_t_1 + 1] = _xs_0;
+      return term_tsk(FID_pf_fasta_take, _t_1);
+    }
+    r0 = ((u64)((u32)_o_0[0]));
+    r1 = _xs_0;
+    WL_JMP(FID_pf_fasta_take);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_chunk_task_k1)
+    WL_POPN(5);
+    u32 _k_1 = STK(0);
+    Term _xs_1 = STK(1);
+    u32 _o_2 = STK(2);
+    u32 _o_3 = STK(3);
+    Term _o_4 = STK(4);
+    Term _h_0 = r0;
+    WL_OPEN
+    Term _o_5[1];
+    if (spin_pf_fasta_sel_list(e, _o_5, U32_BIN(_o_2, >, 0ull), _h_0, _xs_1) == 0) {
+      return 0;
+    }
+    Term _a_0 = U32_BIN(_o_3, -, _o_2);
+    _o_4 = term_keep(e, _o_4, 1);
+    Term _o_6[1];
+    if (spin_pf_fasta_drop(e, _o_6, ((u64)(_a_0)), _o_4) == 0) {
+      return 0;
+    }
+    Term _o_7[3];
+    if (spin_pf_fasta_piece(e, _o_7, _k_1, U32_BIN(_o_3, -, _o_2), _o_4) == 0) {
+      return 0;
+    }
+    r0 = U32_BIN(_o_2, >, 0ull);
+    r1 = _o_5[0];
+    r2 = _o_6[0];
+    r3 = _o_7[0];
+    r4 = _o_7[1];
+    r5 = (u32)_o_7[2];
+    WL_RETN(6);
   }}
 #endif
 
@@ -16227,6 +16803,338 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
+  WL_CASE(FID_pf_fasta_ap)
+    Term _body_0 = r0;
+    Term _value_0 = r1;
+    WL_OPEN
+    if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
+      u64 _t_0 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
+      e.mem[_t_0 + 0] = _body_0;
+      e.mem[_t_0 + 1] = _value_0;
+      return term_tsk(FID_Clo_apply, _t_0);
+    }
+    r0 = _body_0;
+    r1 = _value_0;
+    WL_JMP(FID_Clo_apply);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_par_chunks)
+    Term _ct_0 = r0;
+    u32 _k_0 = r1;
+    WL_OPEN
+    WL_SPIN
+    if (term_aux(_ct_0) == CID_pf_fasta_CTNil) {
+      r0 = term_pak(CID_pf_fasta_CONil, 0);
+      WL_RETN(1);
+    } else if (term_aux(_ct_0) == CID_pf_fasta_CTLeaf) {
+      u64 _sp_0 = term_loc(_ct_0);
+      Term _f_0 = e.mem[_sp_0 + 0];
+      heap_free(e, 0, _sp_0);
+      if (seq) {
+        WL_ROOM(1);
+        STK(0) = FID_pf_fasta_par_chunks_k1;
+        WL_PUSHN(1);
+      } else {
+        u64 _t_0 = task_node(e, FID_pf_fasta_par_chunks_k1, WL_CONT, WL_IDX, 1);
+        WL_CONT = term_tsk(FID_pf_fasta_par_chunks_k1, _t_0);
+        WL_IDX = 0;
+      }
+      if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_chunk_task)) {
+        u64 _t_1 = task_node(e, FID_pf_fasta_chunk_task, WL_CONT, WL_IDX, 0);
+        e.mem[_t_1 + 0] = _k_0;
+        e.mem[_t_1 + 1] = _f_0;
+        return term_tsk(FID_pf_fasta_chunk_task, _t_1);
+      }
+      r0 = _k_0;
+      r1 = _f_0;
+      WL_JMP(FID_pf_fasta_chunk_task);
+    } else {
+      u64 _sp_1 = term_loc(_ct_0);
+      Term _f_1 = e.mem[_sp_1 + 0];
+      Term _f_2 = e.mem[_sp_1 + 1];
+      heap_free(e, 1, _sp_1);
+      if (!seq) {
+        u64 _t_2 = task_node(e, FID_pf_fasta_par_chunks_j2, WL_CONT, WL_IDX, 2);
+        u64 _t_3 = task_node(e, FID_pf_fasta_par_chunks, term_tsk(FID_pf_fasta_par_chunks_j2, _t_2), 0, 0);
+        e.mem[_t_3 + 0] = _f_1;
+        e.mem[_t_3 + 1] = _k_0;
+        e.mem[_t_2 + 0] = term_tsk(FID_pf_fasta_par_chunks, _t_3);
+        u64 _t_4 = task_node(e, FID_pf_fasta_par_chunks, term_tsk(FID_pf_fasta_par_chunks_j2, _t_2), 1, 0);
+        e.mem[_t_4 + 0] = _f_2;
+        e.mem[_t_4 + 1] = _k_0;
+        e.mem[_t_2 + 1] = term_tsk(FID_pf_fasta_par_chunks, _t_4);
+        return term_tsk(FID_pf_fasta_par_chunks_j2, _t_2);
+      }
+      WL_ROOM(3);
+      STK(0) = _f_2;
+      STK(1) = _k_0;
+      STK(2) = FID_pf_fasta_par_chunks_k3;
+      WL_PUSHN(3);
+      r0 = _f_1;
+      r1 = _k_0;
+      _ct_0 = r0;
+      _k_0 = r1;
+      WL_AGAIN(FID_pf_fasta_par_chunks);
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_par_chunks_k1)
+    u32 _h_0 = r0;
+    Term _h_1 = r1;
+    Term _h_2 = r2;
+    Term _h_3 = r3;
+    Term _h_4 = r4;
+    u32 _h_5 = r5;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 3);
+    e.mem[_nd_0 + 0] = _h_0;
+    e.mem[_nd_0 + 1] = _h_1;
+    e.mem[_nd_0 + 2] = _h_2;
+    e.mem[_nd_0 + 3] = _h_3;
+    e.mem[_nd_0 + 4] = _h_4;
+    e.mem[_nd_0 + 5] = _h_5;
+    r0 = term_ctr(CID_pf_fasta_COLeaf, _nd_0);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_par_chunks_k3)
+    Term _f_3 = STK(-2);
+    u32 _k_1 = STK(-1);
+    Term _a_0 = r0;
+    WL_OPEN
+    WL_ROOM(2);
+    STK(0) = _a_0;
+    STK(1) = FID_pf_fasta_par_chunks_k4;
+    WL_PUSHN(2);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_par_chunks)) {
+      u64 _t_5 = task_node(e, FID_pf_fasta_par_chunks, WL_CONT, WL_IDX, 0);
+      e.mem[_t_5 + 0] = _f_3;
+      e.mem[_t_5 + 1] = _k_1;
+      return term_tsk(FID_pf_fasta_par_chunks, _t_5);
+    }
+    r0 = _f_3;
+    r1 = _k_1;
+    WL_JMP(FID_pf_fasta_par_chunks);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_par_chunks_k4)
+    WL_POPN(3);
+    Term _a_1 = STK(2);
+    Term _b_0 = r0;
+    WL_OPEN
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_par_chunks_j2)) {
+      u64 _t_6 = task_node(e, FID_pf_fasta_par_chunks_j2, WL_CONT, WL_IDX, 0);
+      e.mem[_t_6 + 0] = _a_1;
+      e.mem[_t_6 + 1] = _b_0;
+      return term_tsk(FID_pf_fasta_par_chunks_j2, _t_6);
+    }
+    r0 = _a_1;
+    r1 = _b_0;
+    WL_JMP(FID_pf_fasta_par_chunks_j2);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_par_chunks_j2)
+    Term _a_2 = r0;
+    Term _b_1 = r1;
+    WL_OPEN
+    Term _o_0[1];
+    if (spin_pf_fasta_co_join(e, _o_0, _a_2, _b_1) == 0) {
+      return 0;
+    }
+    r0 = _o_0[0];
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_co_fold)
+    Term _co_0 = r0;
+    u32 _k_0 = r1;
+    Term _fa_0 = r2;
+    Term _fa_1 = r3;
+    WL_OPEN
+    WL_SPIN
+    if (term_aux(_co_0) == CID_pf_fasta_CONil) {
+      r0 = _fa_0;
+      r1 = _fa_1;
+      WL_RETN(2);
+    } else if (term_aux(_co_0) == CID_pf_fasta_COLeaf) {
+      u64 _sp_0 = term_loc(_co_0);
+      u32 _f_0 = e.mem[_sp_0 + 0];
+      Term _f_1 = e.mem[_sp_0 + 1];
+      Term _f_2 = e.mem[_sp_0 + 2];
+      Term _f_3 = e.mem[_sp_0 + 3];
+      Term _f_4 = e.mem[_sp_0 + 4];
+      u32 _f_5 = e.mem[_sp_0 + 5];
+      if (_f_0 == 1) {
+        heap_free(e, 3, _sp_0);
+        if (seq) {
+          WL_ROOM(7);
+          STK(0) = _k_0;
+          STK(1) = _f_2;
+          STK(2) = _f_3;
+          STK(3) = _f_4;
+          STK(4) = _f_5;
+          STK(5) = _fa_1;
+          STK(6) = FID_pf_fasta_co_fold_k1;
+          WL_PUSHN(7);
+        } else {
+          u64 _t_0 = task_node(e, FID_pf_fasta_co_fold_k1, WL_CONT, WL_IDX, 1);
+          e.mem[_t_0 + 0] = _k_0;
+          e.mem[_t_0 + 1] = _f_2;
+          e.mem[_t_0 + 2] = _f_3;
+          e.mem[_t_0 + 3] = _f_4;
+          e.mem[_t_0 + 4] = _f_5;
+          e.mem[_t_0 + 5] = _fa_1;
+          WL_CONT = term_tsk(FID_pf_fasta_co_fold_k1, _t_0);
+          WL_IDX = 6;
+        }
+        if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_app)) {
+          u64 _t_1 = task_node(e, FID_pf_fasta_app, WL_CONT, WL_IDX, 0);
+          e.mem[_t_1 + 0] = _fa_0;
+          e.mem[_t_1 + 1] = _f_1;
+          return term_tsk(FID_pf_fasta_app, _t_1);
+        }
+        r0 = _fa_0;
+        r1 = _f_1;
+        WL_JMP(FID_pf_fasta_app);
+      } else {
+        term_sink(e, _f_2);
+        term_sink(e, _f_3);
+        term_sink(e, _f_4);
+        heap_free(e, 3, _sp_0);
+        if (seq) {
+          WL_ROOM(2);
+          STK(0) = _fa_1;
+          STK(1) = FID_pf_fasta_co_fold_k3;
+          WL_PUSHN(2);
+        } else {
+          u64 _t_2 = task_node(e, FID_pf_fasta_co_fold_k3, WL_CONT, WL_IDX, 1);
+          e.mem[_t_2 + 0] = _fa_1;
+          WL_CONT = term_tsk(FID_pf_fasta_co_fold_k3, _t_2);
+          WL_IDX = 1;
+        }
+        if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_app)) {
+          u64 _t_3 = task_node(e, FID_pf_fasta_app, WL_CONT, WL_IDX, 0);
+          e.mem[_t_3 + 0] = _fa_0;
+          e.mem[_t_3 + 1] = _f_1;
+          return term_tsk(FID_pf_fasta_app, _t_3);
+        }
+        r0 = _fa_0;
+        r1 = _f_1;
+        WL_JMP(FID_pf_fasta_app);
+      }
+    } else {
+      u64 _sp_1 = term_loc(_co_0);
+      Term _f_10 = e.mem[_sp_1 + 0];
+      Term _f_11 = e.mem[_sp_1 + 1];
+      heap_free(e, 1, _sp_1);
+      if (seq) {
+        WL_ROOM(3);
+        STK(0) = _f_11;
+        STK(1) = _k_0;
+        STK(2) = FID_pf_fasta_co_fold_k5;
+        WL_PUSHN(3);
+      } else {
+        u64 _t_4 = task_node(e, FID_pf_fasta_co_fold_k5, WL_CONT, WL_IDX, 1);
+        e.mem[_t_4 + 0] = _f_11;
+        e.mem[_t_4 + 1] = _k_0;
+        WL_CONT = term_tsk(FID_pf_fasta_co_fold_k5, _t_4);
+        WL_IDX = 2;
+      }
+      r0 = _f_10;
+      r1 = _k_0;
+      r2 = _fa_0;
+      r3 = _fa_1;
+      _co_0 = r0;
+      _k_0 = r1;
+      _fa_0 = r2;
+      _fa_1 = r3;
+      WL_AGAIN(FID_pf_fasta_co_fold);
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_co_fold_k1)
+    WL_POPN(6);
+    u32 _k_1 = STK(0);
+    Term _f_6 = STK(1);
+    Term _f_7 = STK(2);
+    Term _f_8 = STK(3);
+    u32 _f_9 = STK(4);
+    Term _fa_2 = STK(5);
+    Term _h_0 = r0;
+    WL_OPEN
+    Term _o_0[3];
+    if (spin_pf_fasta_piece_all(e, _o_0, _k_1, _h_0) == 0) {
+      return 0;
+    }
+    u64 _nd_0 = heap_alloc(e, 2);
+    e.mem[_nd_0 + 0] = _o_0[0];
+    e.mem[_nd_0 + 1] = _o_0[1];
+    e.mem[_nd_0 + 2] = (u32)_o_0[2];
+    e.mem[_nd_0 + 3] = _fa_2;
+    u64 _nd_1 = heap_alloc(e, 2);
+    e.mem[_nd_1 + 0] = _f_7;
+    e.mem[_nd_1 + 1] = _f_8;
+    e.mem[_nd_1 + 2] = _f_9;
+    e.mem[_nd_1 + 3] = term_ctr(CID_pf_fasta_PLCon, _nd_0);
+    r0 = _f_6;
+    r1 = term_ctr(CID_pf_fasta_PLCon, _nd_1);
+    WL_RETN(2);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_co_fold_k3)
+    WL_POPN(1);
+    Term _fa_3 = STK(0);
+    Term _h_1 = r0;
+    WL_OPEN
+    r0 = _h_1;
+    r1 = _fa_3;
+    WL_RETN(2);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_co_fold_k5)
+    WL_POPN(2);
+    Term _f_12 = STK(0);
+    u32 _k_2 = STK(1);
+    Term _h_2 = r0;
+    Term _h_3 = r1;
+    WL_OPEN
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_co_fold)) {
+      u64 _t_5 = task_node(e, FID_pf_fasta_co_fold, WL_CONT, WL_IDX, 0);
+      e.mem[_t_5 + 0] = _f_12;
+      e.mem[_t_5 + 1] = _k_2;
+      e.mem[_t_5 + 2] = _h_2;
+      e.mem[_t_5 + 3] = _h_3;
+      return term_tsk(FID_pf_fasta_co_fold, _t_5);
+    }
+    r0 = _f_12;
+    r1 = _k_2;
+    r2 = _h_2;
+    r3 = _h_3;
+    WL_JMP(FID_pf_fasta_co_fold);
+  }}
+#endif
+
+#if !DEVICE
   WL_CASE(FID_pf_core_apply)
     Term _body_0 = r0;
     Term _value_0 = r1;
@@ -16370,8 +17278,8 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _h_0 = r0;
     WL_OPEN
     u64 _nd_4 = heap_alloc(e, 1);
-    e.mem[_nd_4 + 0] = 44ull;
-    e.mem[_nd_4 + 1] = _h_0;
+    e.mem[_nd_4 + 0] = rfc_seal(e, 44ull);
+    e.mem[_nd_4 + 1] = rfc_seal(e, _h_0);
     if (seq) {
       WL_ROOM(4);
       STK(0) = _w_4;
@@ -16464,34 +17372,6 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     r0 = _k_5;
     r1 = term_ctr(CID_WF, _nd_7);
     WL_JMP(FID_Clo_apply);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_ms_since)
-    Term _t0_0 = r0;
-    Term _t1_0 = r1;
-    WL_OPEN
-    Term _n_0 = (_t1_0 < _t0_0 ? 0 : _t1_0 - _t0_0);
-    Term _a_0 = (10ull == 0 ? 0 : _n_0 / 10ull);
-    Term _a_1 = (10ull == 0 ? _n_0 : _n_0 % 10ull);
-    Term _o_0[2];
-    if (spin_Nat_show_put(e, _o_0, _a_0, _a_1) == 0) {
-      return 0;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_Nat_show_fin)) {
-      u64 _t_0 = task_node(e, FID_Nat_show_fin, WL_CONT, WL_IDX, 0);
-      e.mem[_t_0 + 0] = _n_0;
-      e.mem[_t_0 + 1] = term_pak(CID_SNil, 0);
-      e.mem[_t_0 + 2] = (u32)_o_0[0];
-      e.mem[_t_0 + 3] = _o_0[1];
-      return term_tsk(FID_Nat_show_fin, _t_0);
-    }
-    r0 = _n_0;
-    r1 = term_pak(CID_SNil, 0);
-    r2 = (u32)_o_0[0];
-    r3 = _o_0[1];
-    WL_JMP(FID_Nat_show_fin);
   }}
 #endif
 
@@ -18619,6 +19499,175 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     r26 = _s2_50;
     r27 = _s2_51;
     WL_JMP(FID_pass_io);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree)
+    Term _d_0 = r0;
+    Term _xs_0 = r1;
+    WL_OPEN
+    WL_SPIN
+    if (_d_0 == 0) {
+      if (term_aux(_xs_0) == CID_Nil) {
+        r0 = term_pak(CID_pf_fasta_CTNil, 0);
+        r1 = term_pak(CID_Nil, 0);
+        WL_RETN(2);
+      } else {
+        Term _fb_0[2];
+        u64 _sp_0 = ctr_take(e, _xs_0, 2, _fb_0);
+        Term _f_0 = _fb_0[0];
+        Term _f_1 = _fb_0[1];
+        u64 _nd_0 = heap_alloc(e, 0);
+        e.mem[_nd_0 + 0] = _f_0;
+        spare_free(e, 1, _sp_0);
+        r0 = term_ctr(CID_pf_fasta_CTLeaf, _nd_0);
+        r1 = _f_1;
+        WL_RETN(2);
+      }
+    } else {
+      Term _p_0 = (_d_0 - 1);
+      if (seq) {
+        WL_ROOM(2);
+        STK(0) = _p_0;
+        STK(1) = FID_pf_fasta_ct_tree_k1;
+        WL_PUSHN(2);
+      } else {
+        u64 _t_0 = task_node(e, FID_pf_fasta_ct_tree_k1, WL_CONT, WL_IDX, 1);
+        e.mem[_t_0 + 0] = _p_0;
+        WL_CONT = term_tsk(FID_pf_fasta_ct_tree_k1, _t_0);
+        WL_IDX = 1;
+      }
+      r0 = _p_0;
+      r1 = _xs_0;
+      _d_0 = r0;
+      _xs_0 = r1;
+      WL_AGAIN(FID_pf_fasta_ct_tree);
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree_k1)
+    WL_POPN(1);
+    Term _p_1 = STK(0);
+    Term _h_0 = r0;
+    Term _h_1 = r1;
+    WL_OPEN
+    u64 _nd_1 = heap_alloc(e, 0);
+    e.mem[_nd_1 + 0] = _p_1;
+    u64 _nd_6 = heap_alloc(e, 1);
+    e.mem[_nd_6 + 0] = _h_0;
+    e.mem[_nd_6 + 1] = _h_1;
+    if (seq) {
+      WL_ROOM(1);
+      STK(0) = FID_pf_fasta_ct_tree_k7;
+      WL_PUSHN(1);
+    } else {
+      u64 _t_4 = task_node(e, FID_pf_fasta_ct_tree_k7, WL_CONT, WL_IDX, 1);
+      WL_CONT = term_tsk(FID_pf_fasta_ct_tree_k7, _t_4);
+      WL_IDX = 0;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_ap)) {
+      u64 _t_5 = task_node(e, FID_pf_fasta_ap, WL_CONT, WL_IDX, 0);
+      e.mem[_t_5 + 0] = term_clo(FID_pf_fasta_ct_tree_c3, _nd_1);
+      e.mem[_t_5 + 1] = term_ctr(CID_Tuple, _nd_6);
+      return term_tsk(FID_pf_fasta_ap, _t_5);
+    }
+    r0 = term_clo(FID_pf_fasta_ct_tree_c3, _nd_1);
+    r1 = term_ctr(CID_Tuple, _nd_6);
+    WL_JMP(FID_pf_fasta_ap);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree_c3)
+    Term _p_2 = r0;
+    Term _x_0 = r1;
+    WL_OPEN
+    u64 _sp_1 = term_loc(_x_0);
+    Term _f_2 = e.mem[_sp_1 + 0];
+    Term _f_3 = e.mem[_sp_1 + 1];
+    heap_free(e, 1, _sp_1);
+    if (seq) {
+      WL_ROOM(2);
+      STK(0) = _f_2;
+      STK(1) = FID_pf_fasta_ct_tree_k5;
+      WL_PUSHN(2);
+    } else {
+      u64 _t_1 = task_node(e, FID_pf_fasta_ct_tree_k5, WL_CONT, WL_IDX, 1);
+      e.mem[_t_1 + 0] = _f_2;
+      WL_CONT = term_tsk(FID_pf_fasta_ct_tree_k5, _t_1);
+      WL_IDX = 1;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_ct_tree)) {
+      u64 _t_2 = task_node(e, FID_pf_fasta_ct_tree, WL_CONT, WL_IDX, 0);
+      e.mem[_t_2 + 0] = _p_2;
+      e.mem[_t_2 + 1] = _f_3;
+      return term_tsk(FID_pf_fasta_ct_tree, _t_2);
+    }
+    r0 = _p_2;
+    r1 = _f_3;
+    WL_JMP(FID_pf_fasta_ct_tree);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree_k5)
+    WL_POPN(1);
+    Term _f_4 = STK(0);
+    Term _h_2 = r0;
+    Term _h_3 = r1;
+    WL_OPEN
+    u64 _nd_2 = heap_alloc(e, 0);
+    e.mem[_nd_2 + 0] = _f_4;
+    u64 _nd_5 = heap_alloc(e, 1);
+    e.mem[_nd_5 + 0] = _h_2;
+    e.mem[_nd_5 + 1] = _h_3;
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_ap)) {
+      u64 _t_3 = task_node(e, FID_pf_fasta_ap, WL_CONT, WL_IDX, 0);
+      e.mem[_t_3 + 0] = term_clo(FID_pf_fasta_ct_tree_c6, _nd_2);
+      e.mem[_t_3 + 1] = term_ctr(CID_Tuple, _nd_5);
+      return term_tsk(FID_pf_fasta_ap, _t_3);
+    }
+    r0 = term_clo(FID_pf_fasta_ct_tree_c6, _nd_2);
+    r1 = term_ctr(CID_Tuple, _nd_5);
+    WL_JMP(FID_pf_fasta_ap);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree_c6)
+    Term _f_5 = r0;
+    Term _x_1 = r1;
+    WL_OPEN
+    u64 _sp_2 = term_loc(_x_1);
+    Term _f_6 = e.mem[_sp_2 + 0];
+    Term _f_7 = e.mem[_sp_2 + 1];
+    heap_free(e, 1, _sp_2);
+    u64 _nd_3 = heap_alloc(e, 1);
+    e.mem[_nd_3 + 0] = _f_5;
+    e.mem[_nd_3 + 1] = _f_6;
+    u64 _nd_4 = heap_alloc(e, 1);
+    e.mem[_nd_4 + 0] = term_ctr(CID_pf_fasta_CTNode, _nd_3);
+    e.mem[_nd_4 + 1] = _f_7;
+    r0 = term_ctr(CID_Tuple, _nd_4);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_ct_tree_k7)
+    Term _r_0 = r0;
+    WL_OPEN
+    u64 _sp_3 = term_loc(_r_0);
+    Term _f_8 = e.mem[_sp_3 + 0];
+    Term _f_9 = e.mem[_sp_3 + 1];
+    heap_free(e, 1, _sp_3);
+    r0 = _f_8;
+    r1 = _f_9;
+    WL_RETN(2);
   }}
 #endif
 
@@ -21509,56 +22558,6 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_String_append)
-    Term _a_0 = r0;
-    Term _b_0 = r1;
-    WL_OPEN
-    WL_SPIN
-    if (term_aux(_a_0) == CID_SNil) {
-      r0 = _b_0;
-      WL_RETN(1);
-    } else {
-      Term _fb_0[2];
-      u64 _sp_0 = ctr_take(e, _a_0, 2, _fb_0);
-      u32 _f_0 = _fb_0[0];
-      Term _f_1 = _fb_0[1];
-      spare_free(e, 1, _sp_0);
-      if (seq) {
-        WL_ROOM(2);
-        STK(0) = _f_0;
-        STK(1) = FID_String_append_k1;
-        WL_PUSHN(2);
-      } else {
-        u64 _t_0 = task_node(e, FID_String_append_k1, WL_CONT, WL_IDX, 1);
-        e.mem[_t_0 + 0] = _f_0;
-        WL_CONT = term_tsk(FID_String_append_k1, _t_0);
-        WL_IDX = 1;
-      }
-      r0 = _f_1;
-      r1 = _b_0;
-      _a_0 = r0;
-      _b_0 = r1;
-      WL_AGAIN(FID_String_append);
-    }
-    WL_SPUN
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_String_append_k1)
-    WL_POPN(1);
-    u32 _f_2 = STK(0);
-    Term _h_0 = r0;
-    WL_OPEN
-    u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
-    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
-    r0 = term_ctr(CID_SCon, _nd_0);
-    WL_RETN(1);
-  }}
-#endif
-
-#if !DEVICE
   WL_CASE(FID_bytes_app)
     Term _a_0 = r0;
     Term _b_0 = r1;
@@ -21601,10 +22600,109 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _h_0 = r0;
     WL_OPEN
     u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _f_2;
-    e.mem[_nd_0 + 1] = _h_0;
+    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
     r0 = term_ctr(CID_Con, _nd_0);
     WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_fa_batch)
+    Term _cs_0 = r0;
+    u32 _k_0 = r1;
+    Term _fa_0 = r2;
+    Term _fa_1 = r3;
+    WL_OPEN
+    Term _o_0[1];
+    if (spin_pf_fasta_cl_rev(e, _o_0, _cs_0, term_pak(CID_Nil, 0)) == 0) {
+      return 0;
+    }
+    if (seq) {
+      WL_ROOM(4);
+      STK(0) = _k_0;
+      STK(1) = _fa_0;
+      STK(2) = _fa_1;
+      STK(3) = FID_pf_fasta_fa_batch_k1;
+      WL_PUSHN(4);
+    } else {
+      u64 _t_0 = task_node(e, FID_pf_fasta_fa_batch_k1, WL_CONT, WL_IDX, 1);
+      e.mem[_t_0 + 0] = _k_0;
+      e.mem[_t_0 + 1] = _fa_0;
+      e.mem[_t_0 + 2] = _fa_1;
+      WL_CONT = term_tsk(FID_pf_fasta_fa_batch_k1, _t_0);
+      WL_IDX = 3;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_ct_tree)) {
+      u64 _t_1 = task_node(e, FID_pf_fasta_ct_tree, WL_CONT, WL_IDX, 0);
+      e.mem[_t_1 + 0] = 5ull;
+      e.mem[_t_1 + 1] = _o_0[0];
+      return term_tsk(FID_pf_fasta_ct_tree, _t_1);
+    }
+    r0 = 5ull;
+    r1 = _o_0[0];
+    WL_JMP(FID_pf_fasta_ct_tree);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_fa_batch_k1)
+    WL_POPN(3);
+    u32 _k_1 = STK(0);
+    Term _fa_2 = STK(1);
+    Term _fa_3 = STK(2);
+    Term _h_0 = r0;
+    Term _h_1 = r1;
+    WL_OPEN
+    term_sink(e, _h_1);
+    if (seq) {
+      WL_ROOM(4);
+      STK(0) = _k_1;
+      STK(1) = _fa_2;
+      STK(2) = _fa_3;
+      STK(3) = FID_pf_fasta_fa_batch_k3;
+      WL_PUSHN(4);
+    } else {
+      u64 _t_2 = task_node(e, FID_pf_fasta_fa_batch_k3, WL_CONT, WL_IDX, 1);
+      e.mem[_t_2 + 0] = _k_1;
+      e.mem[_t_2 + 1] = _fa_2;
+      e.mem[_t_2 + 2] = _fa_3;
+      WL_CONT = term_tsk(FID_pf_fasta_fa_batch_k3, _t_2);
+      WL_IDX = 3;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_par_chunks)) {
+      u64 _t_3 = task_node(e, FID_pf_fasta_par_chunks, WL_CONT, WL_IDX, 0);
+      e.mem[_t_3 + 0] = _h_0;
+      e.mem[_t_3 + 1] = _k_1;
+      return term_tsk(FID_pf_fasta_par_chunks, _t_3);
+    }
+    r0 = _h_0;
+    r1 = _k_1;
+    WL_JMP(FID_pf_fasta_par_chunks);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_fa_batch_k3)
+    WL_POPN(3);
+    u32 _k_2 = STK(0);
+    Term _fa_4 = STK(1);
+    Term _fa_5 = STK(2);
+    Term _h_2 = r0;
+    WL_OPEN
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_co_fold)) {
+      u64 _t_4 = task_node(e, FID_pf_fasta_co_fold, WL_CONT, WL_IDX, 0);
+      e.mem[_t_4 + 0] = _h_2;
+      e.mem[_t_4 + 1] = _k_2;
+      e.mem[_t_4 + 2] = _fa_4;
+      e.mem[_t_4 + 3] = _fa_5;
+      return term_tsk(FID_pf_fasta_co_fold, _t_4);
+    }
+    r0 = _h_2;
+    r1 = _k_2;
+    r2 = _fa_4;
+    r3 = _fa_5;
+    WL_JMP(FID_pf_fasta_co_fold);
   }}
 #endif
 
@@ -21759,6 +22857,315 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
+  WL_CASE(FID_Nat_show_fin)
+    Term _g_0 = r0;
+    Term _acc_0 = r1;
+    u32 _dq_0 = r2;
+    Term _dq_1 = r3;
+    WL_OPEN
+    WL_SPIN
+    if (_dq_1 == 0) {
+      u64 _nd_0 = heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = rfc_seal(e, _dq_0);
+      e.mem[_nd_0 + 1] = rfc_seal(e, _acc_0);
+      r0 = term_ctr(CID_SCon, _nd_0);
+      WL_RETN(1);
+    } else {
+      u64 _nd_1 = heap_alloc(e, 1);
+      e.mem[_nd_1 + 0] = rfc_seal(e, _dq_0);
+      e.mem[_nd_1 + 1] = rfc_seal(e, _acc_0);
+      if (_g_0 == 0) {
+        Term _acc_1 = term_ctr(CID_SCon, _nd_1);
+        r0 = _acc_1;
+        WL_RETN(1);
+      } else {
+        Term _g_1 = (_g_0 - 1);
+        Term _acc_2 = term_ctr(CID_SCon, _nd_1);
+        Term _a_0 = (10ull == 0 ? 0 : _dq_1 / 10ull);
+        Term _a_1 = (10ull == 0 ? _dq_1 : _dq_1 % 10ull);
+        Term _o_0[2];
+        if (spin_Nat_show_put(e, _o_0, _a_0, _a_1) == 0) {
+          return 0;
+        }
+        r0 = _g_1;
+        r1 = _acc_2;
+        r2 = (u32)_o_0[0];
+        r3 = _o_0[1];
+        _g_0 = r0;
+        _acc_0 = r1;
+        _dq_0 = r2;
+        _dq_1 = r3;
+        WL_AGAIN(FID_Nat_show_fin);
+      }
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop)
+    Term _n_0 = r0;
+    Term _f_0 = r1;
+    Term _cs_0 = r2;
+    WL_OPEN
+    if (_n_0 == 0) {
+      u64 _nd_0 = heap_alloc(e, 1);
+      e.mem[_nd_0 + 0] = _f_0;
+      e.mem[_nd_0 + 1] = _cs_0;
+      r0 = term_clo(FID_pf_fasta_rb_loop_c0, _nd_0);
+      WL_RETN(1);
+    } else {
+      Term _p_0 = (_n_0 - 1);
+      u64 _nd_2 = heap_alloc(e, 2);
+      e.mem[_nd_2 + 0] = _p_0;
+      e.mem[_nd_2 + 1] = _f_0;
+      e.mem[_nd_2 + 2] = _cs_0;
+      r0 = term_clo(FID_pf_fasta_rb_loop_c1, _nd_2);
+      WL_RETN(1);
+    }
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c0)
+    Term _f_1 = r0;
+    Term _cs_1 = r1;
+    Term _x_0 = r2;
+    WL_OPEN
+    u64 _nd_1 = heap_alloc(e, 2);
+    e.mem[_nd_1 + 0] = _f_1;
+    e.mem[_nd_1 + 1] = _cs_1;
+    e.mem[_nd_1 + 2] = 0;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
+      u64 _t_0 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
+      e.mem[_t_0 + 0] = term_ctr(CID_pf_fasta_RB, _nd_1);
+      e.mem[_t_0 + 1] = _x_0;
+      return term_tsk(FID_IO_pure, _t_0);
+    }
+    r0 = term_ctr(CID_pf_fasta_RB, _nd_1);
+    r1 = _x_0;
+    WL_JMP(FID_IO_pure);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c1)
+    Term _p_1 = r0;
+    Term _f_2 = r1;
+    Term _cs_2 = r2;
+    Term _x_1 = r3;
+    WL_OPEN
+    u64 _nd_3 = heap_alloc(e, 1);
+    e.mem[_nd_3 + 0] = _f_2;
+    e.mem[_nd_3 + 1] = 1048576ull;
+    u64 _nd_4 = heap_alloc(e, 1);
+    e.mem[_nd_4 + 0] = _p_1;
+    e.mem[_nd_4 + 1] = _cs_2;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
+      u64 _t_7 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_7 + 0] = term_clo(FID_File_read_bytes, _nd_3);
+      e.mem[_t_7 + 1] = term_clo(FID_pf_fasta_rb_loop_c2, _nd_4);
+      e.mem[_t_7 + 2] = _x_1;
+      return term_tsk(FID_IO_bind, _t_7);
+    }
+    r0 = term_clo(FID_File_read_bytes, _nd_3);
+    r1 = term_clo(FID_pf_fasta_rb_loop_c2, _nd_4);
+    r2 = _x_1;
+    WL_JMP(FID_IO_bind);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c2)
+    Term _p_2 = r0;
+    Term _cs_3 = r1;
+    Term _x_2 = r2;
+    WL_OPEN
+    u64 _sp_0 = term_loc(_x_2);
+    Term _f_3 = e.mem[_sp_0 + 0];
+    Term _f_4 = e.mem[_sp_0 + 1];
+    heap_free(e, 1, _sp_0);
+    u32 _o_0 = 0;
+    Term _o_1 = 0;
+    Term _o_2 = 0;
+    if (term_aux(_f_4) == CID_Fail) {
+      _o_0 = 0;
+      u64 _sp_1 = term_loc(_f_4);
+      Term _f_5 = e.mem[_sp_1 + 0];
+      heap_free(e, 0, _sp_1);
+      u64 _sp_2 = term_loc(_f_5);
+      Term _f_6 = e.mem[_sp_2 + 0];
+      Term _f_7 = e.mem[_sp_2 + 1];
+      heap_free(e, 1, _sp_2);
+      _o_1 = _f_6;
+      _o_2 = _f_7;
+    } else {
+      _o_0 = 1;
+      u64 _sp_3 = term_loc(_f_4);
+      Term _f_8 = e.mem[_sp_3 + 0];
+      heap_free(e, 0, _sp_3);
+      _o_1 = _f_8;
+    }
+    u64 _nd_5 = heap_alloc(e, 0);
+    e.mem[_nd_5 + 0] = _p_2;
+    if (_o_0 == 0) {
+      term_sink(e, _o_2);
+      Term _k_0 = term_clo(FID_pf_fasta_rb_loop_c3, _nd_5);
+      term_sink(e, _k_0);
+      u64 _nd_7 = heap_alloc(e, 1);
+      e.mem[_nd_7 + 0] = _f_3;
+      e.mem[_nd_7 + 1] = _cs_3;
+      r0 = term_clo(FID_pf_fasta_rb_loop_c5, _nd_7);
+      WL_RETN(1);
+    } else {
+      if (term_aux(_o_1) == CID_Nil) {
+        Term _k_1 = term_clo(FID_pf_fasta_rb_loop_c3, _nd_5);
+        term_sink(e, _k_1);
+        u64 _nd_9 = heap_alloc(e, 1);
+        e.mem[_nd_9 + 0] = _f_3;
+        e.mem[_nd_9 + 1] = _cs_3;
+        r0 = term_clo(FID_pf_fasta_rb_loop_c6, _nd_9);
+        WL_RETN(1);
+      } else {
+        Term _fb_0[2];
+        u64 _sp_4 = ctr_take(e, _o_1, 2, _fb_0);
+        Term _f_11 = _fb_0[0];
+        Term _f_12 = _fb_0[1];
+        Term _k_2 = term_clo(FID_pf_fasta_rb_loop_c3, _nd_5);
+        spare_free(e, 1, _sp_4);
+        if (seq) {
+          WL_ROOM(4);
+          STK(0) = _f_11;
+          STK(1) = _f_12;
+          STK(2) = _cs_3;
+          STK(3) = FID_pf_fasta_rb_loop_k8;
+          WL_PUSHN(4);
+        } else {
+          u64 _t_4 = task_node(e, FID_pf_fasta_rb_loop_k8, WL_CONT, WL_IDX, 1);
+          e.mem[_t_4 + 0] = _f_11;
+          e.mem[_t_4 + 1] = _f_12;
+          e.mem[_t_4 + 2] = _cs_3;
+          WL_CONT = term_tsk(FID_pf_fasta_rb_loop_k8, _t_4);
+          WL_IDX = 3;
+        }
+        if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
+          u64 _t_5 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
+          e.mem[_t_5 + 0] = _k_2;
+          e.mem[_t_5 + 1] = _f_3;
+          return term_tsk(FID_Clo_apply, _t_5);
+        }
+        r0 = _k_2;
+        r1 = _f_3;
+        WL_JMP(FID_Clo_apply);
+      }
+    }
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c3)
+    Term _p_3 = r0;
+    Term _x_3 = r1;
+    WL_OPEN
+    u64 _nd_6 = heap_alloc(e, 1);
+    e.mem[_nd_6 + 0] = _p_3;
+    e.mem[_nd_6 + 1] = _x_3;
+    r0 = term_clo(FID_pf_fasta_rb_loop_c4, _nd_6);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c4)
+    Term _p_4 = r0;
+    Term _x_5 = r1;
+    Term _x_4 = r2;
+    WL_OPEN
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_rb_loop)) {
+      u64 _t_1 = task_node(e, FID_pf_fasta_rb_loop, WL_CONT, WL_IDX, 0);
+      e.mem[_t_1 + 0] = _p_4;
+      e.mem[_t_1 + 1] = _x_5;
+      e.mem[_t_1 + 2] = _x_4;
+      return term_tsk(FID_pf_fasta_rb_loop, _t_1);
+    }
+    r0 = _p_4;
+    r1 = _x_5;
+    r2 = _x_4;
+    WL_JMP(FID_pf_fasta_rb_loop);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c5)
+    Term _f_9 = r0;
+    Term _cs_4 = r1;
+    Term _x_6 = r2;
+    WL_OPEN
+    u64 _nd_8 = heap_alloc(e, 2);
+    e.mem[_nd_8 + 0] = _f_9;
+    e.mem[_nd_8 + 1] = _cs_4;
+    e.mem[_nd_8 + 2] = 1;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
+      u64 _t_2 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
+      e.mem[_t_2 + 0] = term_ctr(CID_pf_fasta_RB, _nd_8);
+      e.mem[_t_2 + 1] = _x_6;
+      return term_tsk(FID_IO_pure, _t_2);
+    }
+    r0 = term_ctr(CID_pf_fasta_RB, _nd_8);
+    r1 = _x_6;
+    WL_JMP(FID_IO_pure);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_c6)
+    Term _f_10 = r0;
+    Term _cs_5 = r1;
+    Term _x_7 = r2;
+    WL_OPEN
+    u64 _nd_10 = heap_alloc(e, 2);
+    e.mem[_nd_10 + 0] = _f_10;
+    e.mem[_nd_10 + 1] = _cs_5;
+    e.mem[_nd_10 + 2] = 1;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
+      u64 _t_3 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
+      e.mem[_t_3 + 0] = term_ctr(CID_pf_fasta_RB, _nd_10);
+      e.mem[_t_3 + 1] = _x_7;
+      return term_tsk(FID_IO_pure, _t_3);
+    }
+    r0 = term_ctr(CID_pf_fasta_RB, _nd_10);
+    r1 = _x_7;
+    WL_JMP(FID_IO_pure);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_rb_loop_k8)
+    WL_POPN(3);
+    u32 _f_13 = STK(0);
+    Term _f_14 = STK(1);
+    Term _cs_6 = STK(2);
+    Term _h_0 = r0;
+    WL_OPEN
+    u64 _nd_11 = heap_alloc(e, 1);
+    e.mem[_nd_11 + 0] = rfc_seal(e, _f_13);
+    e.mem[_nd_11 + 1] = rfc_seal(e, _f_14);
+    u64 _nd_12 = heap_alloc(e, 1);
+    e.mem[_nd_12 + 0] = rfc_seal(e, term_ctr(CID_Con, _nd_11));
+    e.mem[_nd_12 + 1] = rfc_seal(e, _cs_6);
+    if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
+      u64 _t_6 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
+      e.mem[_t_6 + 0] = _h_0;
+      e.mem[_t_6 + 1] = term_ctr(CID_Con, _nd_12);
+      return term_tsk(FID_Clo_apply, _t_6);
+    }
+    r0 = _h_0;
+    r1 = term_ctr(CID_Con, _nd_12);
+    WL_JMP(FID_Clo_apply);
+  }}
+#endif
+
+#if !DEVICE
   WL_CASE(FID_U32_read_go)
     Term _s_0 = r0;
     u32 _acc_0 = r1;
@@ -21815,765 +23222,417 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop)
-    Term _fuel_0 = r0;
+  WL_CASE(FID_pf_fasta_fa_loop)
+    Term _n_0 = r0;
     Term _f_0 = r1;
-    u32 _st_0 = r2;
-    Term _st_1 = r3;
-    Term _st_2 = r4;
-    u32 _st_3 = r5;
-    u32 _st_4 = r6;
-    u32 _st_5 = r7;
-    Term _st_6 = r8;
-    u32 _st_7 = r9;
-    u32 _st_8 = r10;
-    Term _st_9 = r11;
-    Term _st_10 = r12;
-    u32 _st_11 = r13;
-    Term _st_12 = r14;
+    u32 _k_0 = r2;
+    Term _fa_0 = r3;
+    Term _fa_1 = r4;
     WL_OPEN
-    if (_fuel_0 == 0) {
-      u64 _nd_0 = heap_alloc(e, 4);
+    if (_n_0 == 0) {
+      u64 _nd_0 = heap_alloc(e, 2);
       e.mem[_nd_0 + 0] = _f_0;
-      e.mem[_nd_0 + 1] = _st_0;
-      e.mem[_nd_0 + 2] = _st_1;
-      e.mem[_nd_0 + 3] = _st_2;
-      e.mem[_nd_0 + 4] = _st_3;
-      e.mem[_nd_0 + 5] = _st_4;
-      e.mem[_nd_0 + 6] = _st_5;
-      e.mem[_nd_0 + 7] = _st_6;
-      e.mem[_nd_0 + 8] = _st_7;
-      e.mem[_nd_0 + 9] = _st_8;
-      e.mem[_nd_0 + 10] = _st_9;
-      e.mem[_nd_0 + 11] = _st_10;
-      e.mem[_nd_0 + 12] = _st_11;
-      e.mem[_nd_0 + 13] = _st_12;
-      r0 = term_clo(FID_pf_fasta_read_loop_c0, _nd_0);
+      e.mem[_nd_0 + 1] = _fa_0;
+      e.mem[_nd_0 + 2] = _fa_1;
+      r0 = term_clo(FID_pf_fasta_fa_loop_c0, _nd_0);
       WL_RETN(1);
     } else {
-      Term _p_0 = (_fuel_0 - 1);
-      u64 _nd_5 = heap_alloc(e, 4);
-      e.mem[_nd_5 + 0] = _p_0;
-      e.mem[_nd_5 + 1] = _f_0;
-      e.mem[_nd_5 + 2] = _st_0;
-      e.mem[_nd_5 + 3] = _st_1;
-      e.mem[_nd_5 + 4] = _st_2;
-      e.mem[_nd_5 + 5] = _st_3;
-      e.mem[_nd_5 + 6] = _st_4;
-      e.mem[_nd_5 + 7] = _st_5;
-      e.mem[_nd_5 + 8] = _st_6;
-      e.mem[_nd_5 + 9] = _st_7;
-      e.mem[_nd_5 + 10] = _st_8;
-      e.mem[_nd_5 + 11] = _st_9;
-      e.mem[_nd_5 + 12] = _st_10;
-      e.mem[_nd_5 + 13] = _st_11;
-      e.mem[_nd_5 + 14] = _st_12;
-      r0 = term_clo(FID_pf_fasta_read_loop_c3, _nd_5);
-      WL_RETN(1);
+      Term _p_0 = (_n_0 - 1);
+      if (seq) {
+        WL_ROOM(5);
+        STK(0) = _p_0;
+        STK(1) = _k_0;
+        STK(2) = _fa_0;
+        STK(3) = _fa_1;
+        STK(4) = FID_pf_fasta_fa_loop_k4;
+        WL_PUSHN(5);
+      } else {
+        u64 _t_2 = task_node(e, FID_pf_fasta_fa_loop_k4, WL_CONT, WL_IDX, 1);
+        e.mem[_t_2 + 0] = _p_0;
+        e.mem[_t_2 + 1] = _k_0;
+        e.mem[_t_2 + 2] = _fa_0;
+        e.mem[_t_2 + 3] = _fa_1;
+        WL_CONT = term_tsk(FID_pf_fasta_fa_loop_k4, _t_2);
+        WL_IDX = 4;
+      }
+      if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_rb_loop)) {
+        u64 _t_3 = task_node(e, FID_pf_fasta_rb_loop, WL_CONT, WL_IDX, 0);
+        e.mem[_t_3 + 0] = 12ull;
+        e.mem[_t_3 + 1] = _f_0;
+        e.mem[_t_3 + 2] = term_pak(CID_Nil, 0);
+        return term_tsk(FID_pf_fasta_rb_loop, _t_3);
+      }
+      r0 = 12ull;
+      r1 = _f_0;
+      r2 = term_pak(CID_Nil, 0);
+      WL_JMP(FID_pf_fasta_rb_loop);
     }
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c0)
+  WL_CASE(FID_pf_fasta_fa_loop_c0)
     Term _f_1 = r0;
-    u32 _st_13 = r1;
-    Term _st_14 = r2;
-    Term _st_15 = r3;
-    u32 _st_16 = r4;
-    u32 _st_17 = r5;
-    u32 _st_18 = r6;
-    Term _st_19 = r7;
-    u32 _st_20 = r8;
-    u32 _st_21 = r9;
-    Term _st_22 = r10;
-    Term _st_23 = r11;
-    u32 _st_24 = r12;
-    Term _st_25 = r13;
-    Term _x_0 = r14;
+    Term _fa_2 = r1;
+    Term _fa_3 = r2;
+    Term _x_0 = r3;
     WL_OPEN
     u64 _nd_1 = heap_alloc(e, 0);
     e.mem[_nd_1 + 0] = _f_1;
-    u64 _nd_2 = heap_alloc(e, 4);
-    e.mem[_nd_2 + 0] = _st_13;
-    e.mem[_nd_2 + 1] = _st_14;
-    e.mem[_nd_2 + 2] = _st_15;
-    e.mem[_nd_2 + 3] = _st_16;
-    e.mem[_nd_2 + 4] = _st_17;
-    e.mem[_nd_2 + 5] = _st_18;
-    e.mem[_nd_2 + 6] = _st_19;
-    e.mem[_nd_2 + 7] = _st_20;
-    e.mem[_nd_2 + 8] = _st_21;
-    e.mem[_nd_2 + 9] = _st_22;
-    e.mem[_nd_2 + 10] = _st_23;
-    e.mem[_nd_2 + 11] = _st_24;
-    e.mem[_nd_2 + 12] = _st_25;
+    u64 _nd_2 = heap_alloc(e, 1);
+    e.mem[_nd_2 + 0] = _fa_2;
+    e.mem[_nd_2 + 1] = _fa_3;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
       u64 _t_1 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
       e.mem[_t_1 + 0] = term_clo(FID_File_close, _nd_1);
-      e.mem[_t_1 + 1] = term_clo(FID_pf_fasta_read_loop_c1, _nd_2);
+      e.mem[_t_1 + 1] = term_clo(FID_pf_fasta_fa_loop_c1, _nd_2);
       e.mem[_t_1 + 2] = _x_0;
       return term_tsk(FID_IO_bind, _t_1);
     }
     r0 = term_clo(FID_File_close, _nd_1);
-    r1 = term_clo(FID_pf_fasta_read_loop_c1, _nd_2);
+    r1 = term_clo(FID_pf_fasta_fa_loop_c1, _nd_2);
     r2 = _x_0;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c1)
-    u32 _st_26 = r0;
-    Term _st_27 = r1;
-    Term _st_28 = r2;
-    u32 _st_29 = r3;
-    u32 _st_30 = r4;
-    u32 _st_31 = r5;
-    Term _st_32 = r6;
-    u32 _st_33 = r7;
-    u32 _st_34 = r8;
-    Term _st_35 = r9;
-    Term _st_36 = r10;
-    u32 _st_37 = r11;
-    Term _st_38 = r12;
-    Term _x_1 = r13;
+  WL_CASE(FID_pf_fasta_fa_loop_c1)
+    Term _fa_4 = r0;
+    Term _fa_5 = r1;
+    Term _x_1 = r2;
     WL_OPEN
-    u64 _nd_3 = heap_alloc(e, 4);
-    e.mem[_nd_3 + 0] = _st_26;
-    e.mem[_nd_3 + 1] = _st_27;
-    e.mem[_nd_3 + 2] = _st_28;
-    e.mem[_nd_3 + 3] = _st_29;
-    e.mem[_nd_3 + 4] = _st_30;
-    e.mem[_nd_3 + 5] = _st_31;
-    e.mem[_nd_3 + 6] = _st_32;
-    e.mem[_nd_3 + 7] = _st_33;
-    e.mem[_nd_3 + 8] = _st_34;
-    e.mem[_nd_3 + 9] = _st_35;
-    e.mem[_nd_3 + 10] = _st_36;
-    e.mem[_nd_3 + 11] = _st_37;
-    e.mem[_nd_3 + 12] = _st_38;
-    r0 = term_clo(FID_pf_fasta_read_loop_c2, _nd_3);
+    u64 _nd_3 = heap_alloc(e, 1);
+    e.mem[_nd_3 + 0] = _fa_4;
+    e.mem[_nd_3 + 1] = _fa_5;
+    r0 = term_clo(FID_pf_fasta_fa_loop_c2, _nd_3);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c2)
-    u32 _st_39 = r0;
-    Term _st_40 = r1;
-    Term _st_41 = r2;
-    u32 _st_42 = r3;
-    u32 _st_43 = r4;
-    u32 _st_44 = r5;
-    Term _st_45 = r6;
-    u32 _st_46 = r7;
-    u32 _st_47 = r8;
-    Term _st_48 = r9;
-    Term _st_49 = r10;
-    u32 _st_50 = r11;
-    Term _st_51 = r12;
-    Term _x_2 = r13;
+  WL_CASE(FID_pf_fasta_fa_loop_c2)
+    Term _fa_6 = r0;
+    Term _fa_7 = r1;
+    Term _x_2 = r2;
     WL_OPEN
-    u64 _nd_4 = heap_alloc(e, 4);
-    e.mem[_nd_4 + 0] = _st_39;
-    e.mem[_nd_4 + 1] = _st_40;
-    e.mem[_nd_4 + 2] = _st_41;
-    e.mem[_nd_4 + 3] = _st_42;
-    e.mem[_nd_4 + 4] = _st_43;
-    e.mem[_nd_4 + 5] = _st_44;
-    e.mem[_nd_4 + 6] = _st_45;
-    e.mem[_nd_4 + 7] = _st_46;
-    e.mem[_nd_4 + 8] = _st_47;
-    e.mem[_nd_4 + 9] = _st_48;
-    e.mem[_nd_4 + 10] = _st_49;
-    e.mem[_nd_4 + 11] = _st_50;
-    e.mem[_nd_4 + 12] = _st_51;
+    u64 _nd_4 = heap_alloc(e, 1);
+    e.mem[_nd_4 + 0] = _fa_6;
+    e.mem[_nd_4 + 1] = _fa_7;
     if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
       u64 _t_0 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
-      e.mem[_t_0 + 0] = term_ctr(CID_pf_fasta_PT, _nd_4);
+      e.mem[_t_0 + 0] = term_ctr(CID_pf_fasta_FA, _nd_4);
       e.mem[_t_0 + 1] = _x_2;
       return term_tsk(FID_IO_pure, _t_0);
     }
-    r0 = term_ctr(CID_pf_fasta_PT, _nd_4);
+    r0 = term_ctr(CID_pf_fasta_FA, _nd_4);
     r1 = _x_2;
     WL_JMP(FID_IO_pure);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c3)
-    Term _p_1 = r0;
-    Term _f_2 = r1;
-    u32 _st_52 = r2;
-    Term _st_53 = r3;
-    Term _st_54 = r4;
-    u32 _st_55 = r5;
-    u32 _st_56 = r6;
-    u32 _st_57 = r7;
-    Term _st_58 = r8;
-    u32 _st_59 = r9;
-    u32 _st_60 = r10;
-    Term _st_61 = r11;
-    Term _st_62 = r12;
-    u32 _st_63 = r13;
-    Term _st_64 = r14;
-    Term _x_3 = r15;
+  WL_CASE(FID_pf_fasta_fa_loop_k4)
+    WL_POPN(4);
+    Term _p_1 = STK(0);
+    u32 _k_1 = STK(1);
+    Term _fa_8 = STK(2);
+    Term _fa_9 = STK(3);
+    Term _h_0 = r0;
     WL_OPEN
-    u64 _nd_6 = heap_alloc(e, 1);
-    e.mem[_nd_6 + 0] = _f_2;
-    e.mem[_nd_6 + 1] = 1048576ull;
-    u64 _nd_7 = heap_alloc(e, 4);
-    e.mem[_nd_7 + 0] = _p_1;
-    e.mem[_nd_7 + 1] = _st_52;
-    e.mem[_nd_7 + 2] = _st_53;
-    e.mem[_nd_7 + 3] = _st_54;
-    e.mem[_nd_7 + 4] = _st_55;
-    e.mem[_nd_7 + 5] = _st_56;
-    e.mem[_nd_7 + 6] = _st_57;
-    e.mem[_nd_7 + 7] = _st_58;
-    e.mem[_nd_7 + 8] = _st_59;
-    e.mem[_nd_7 + 9] = _st_60;
-    e.mem[_nd_7 + 10] = _st_61;
-    e.mem[_nd_7 + 11] = _st_62;
-    e.mem[_nd_7 + 12] = _st_63;
-    e.mem[_nd_7 + 13] = _st_64;
+    u64 _nd_5 = heap_alloc(e, 3);
+    e.mem[_nd_5 + 0] = _p_1;
+    e.mem[_nd_5 + 1] = _k_1;
+    e.mem[_nd_5 + 2] = _fa_8;
+    e.mem[_nd_5 + 3] = _fa_9;
+    e.mem[_nd_5 + 4] = _h_0;
+    r0 = term_clo(FID_pf_fasta_fa_loop_c5, _nd_5);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_fa_loop_c5)
+    Term _p_2 = r0;
+    u32 _k_2 = r1;
+    Term _fa_10 = r2;
+    Term _fa_11 = r3;
+    Term _h_1 = r4;
+    Term _x_3 = r5;
+    WL_OPEN
+    u64 _nd_6 = heap_alloc(e, 2);
+    e.mem[_nd_6 + 0] = _p_2;
+    e.mem[_nd_6 + 1] = _k_2;
+    e.mem[_nd_6 + 2] = _fa_10;
+    e.mem[_nd_6 + 3] = _fa_11;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_10 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_10 + 0] = term_clo(FID_File_read_bytes, _nd_6);
-      e.mem[_t_10 + 1] = term_clo(FID_pf_fasta_read_loop_c4, _nd_7);
-      e.mem[_t_10 + 2] = _x_3;
-      return term_tsk(FID_IO_bind, _t_10);
+      u64 _t_14 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_14 + 0] = _h_1;
+      e.mem[_t_14 + 1] = term_clo(FID_pf_fasta_fa_loop_c6, _nd_6);
+      e.mem[_t_14 + 2] = _x_3;
+      return term_tsk(FID_IO_bind, _t_14);
     }
-    r0 = term_clo(FID_File_read_bytes, _nd_6);
-    r1 = term_clo(FID_pf_fasta_read_loop_c4, _nd_7);
+    r0 = _h_1;
+    r1 = term_clo(FID_pf_fasta_fa_loop_c6, _nd_6);
     r2 = _x_3;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c4)
-    Term _p_2 = r0;
-    u32 _st_65 = r1;
-    Term _st_66 = r2;
-    Term _st_67 = r3;
-    u32 _st_68 = r4;
-    u32 _st_69 = r5;
-    u32 _st_70 = r6;
-    Term _st_71 = r7;
-    u32 _st_72 = r8;
-    u32 _st_73 = r9;
-    Term _st_74 = r10;
-    Term _st_75 = r11;
-    u32 _st_76 = r12;
-    Term _st_77 = r13;
-    Term _x_4 = r14;
+  WL_CASE(FID_pf_fasta_fa_loop_c6)
+    Term _p_3 = r0;
+    u32 _k_3 = r1;
+    Term _fa_12 = r2;
+    Term _fa_13 = r3;
+    Term _x_4 = r4;
     WL_OPEN
     u64 _sp_0 = term_loc(_x_4);
-    Term _f_3 = e.mem[_sp_0 + 0];
-    Term _f_4 = e.mem[_sp_0 + 1];
-    heap_free(e, 1, _sp_0);
-    u32 _o_0 = 0;
-    Term _o_1 = 0;
-    Term _o_2 = 0;
-    if (term_aux(_f_4) == CID_Fail) {
-      _o_0 = 0;
-      u64 _sp_1 = term_loc(_f_4);
-      Term _f_5 = e.mem[_sp_1 + 0];
-      heap_free(e, 0, _sp_1);
-      u64 _sp_2 = term_loc(_f_5);
-      Term _f_6 = e.mem[_sp_2 + 0];
-      Term _f_7 = e.mem[_sp_2 + 1];
-      heap_free(e, 1, _sp_2);
-      _o_1 = _f_6;
-      _o_2 = _f_7;
-    } else {
-      _o_0 = 1;
-      u64 _sp_3 = term_loc(_f_4);
-      Term _f_8 = e.mem[_sp_3 + 0];
-      heap_free(e, 0, _sp_3);
-      _o_1 = _f_8;
-    }
-    u64 _nd_8 = heap_alloc(e, 0);
-    e.mem[_nd_8 + 0] = _p_2;
-    if (_o_0 == 0) {
-      term_sink(e, _o_2);
-      Term _k_0 = term_clo(FID_pf_fasta_read_loop_c5, _nd_8);
-      term_sink(e, _k_0);
-      u64 _nd_10 = heap_alloc(e, 4);
-      e.mem[_nd_10 + 0] = _f_3;
-      e.mem[_nd_10 + 1] = _st_65;
-      e.mem[_nd_10 + 2] = _st_66;
-      e.mem[_nd_10 + 3] = _st_67;
-      e.mem[_nd_10 + 4] = _st_68;
-      e.mem[_nd_10 + 5] = _st_69;
-      e.mem[_nd_10 + 6] = _st_70;
-      e.mem[_nd_10 + 7] = _st_71;
-      e.mem[_nd_10 + 8] = _st_72;
-      e.mem[_nd_10 + 9] = _st_73;
-      e.mem[_nd_10 + 10] = _st_74;
-      e.mem[_nd_10 + 11] = _st_75;
-      e.mem[_nd_10 + 12] = _st_76;
-      e.mem[_nd_10 + 13] = _st_77;
-      r0 = term_clo(FID_pf_fasta_read_loop_c7, _nd_10);
+    Term _f_2 = e.mem[_sp_0 + 0];
+    Term _f_3 = e.mem[_sp_0 + 1];
+    u32 _f_4 = e.mem[_sp_0 + 2];
+    heap_free(e, 2, _sp_0);
+    u64 _nd_7 = heap_alloc(e, 1);
+    e.mem[_nd_7 + 0] = _p_3;
+    e.mem[_nd_7 + 1] = _k_3;
+    if (_f_4 == 1) {
+      Term _kk_0 = term_clo(FID_pf_fasta_fa_loop_c7, _nd_7);
+      term_sink(e, _kk_0);
+      u64 _nd_9 = heap_alloc(e, 3);
+      e.mem[_nd_9 + 0] = _f_2;
+      e.mem[_nd_9 + 1] = _f_3;
+      e.mem[_nd_9 + 2] = _k_3;
+      e.mem[_nd_9 + 3] = _fa_12;
+      e.mem[_nd_9 + 4] = _fa_13;
+      r0 = term_clo(FID_pf_fasta_fa_loop_c9, _nd_9);
       WL_RETN(1);
     } else {
-      if (term_aux(_o_1) == CID_Nil) {
-        Term _k_1 = term_clo(FID_pf_fasta_read_loop_c5, _nd_8);
-        term_sink(e, _k_1);
-        u64 _nd_15 = heap_alloc(e, 4);
-        e.mem[_nd_15 + 0] = _f_3;
-        e.mem[_nd_15 + 1] = _st_65;
-        e.mem[_nd_15 + 2] = _st_66;
-        e.mem[_nd_15 + 3] = _st_67;
-        e.mem[_nd_15 + 4] = _st_68;
-        e.mem[_nd_15 + 5] = _st_69;
-        e.mem[_nd_15 + 6] = _st_70;
-        e.mem[_nd_15 + 7] = _st_71;
-        e.mem[_nd_15 + 8] = _st_72;
-        e.mem[_nd_15 + 9] = _st_73;
-        e.mem[_nd_15 + 10] = _st_74;
-        e.mem[_nd_15 + 11] = _st_75;
-        e.mem[_nd_15 + 12] = _st_76;
-        e.mem[_nd_15 + 13] = _st_77;
-        r0 = term_clo(FID_pf_fasta_read_loop_c10, _nd_15);
-        WL_RETN(1);
+      Term _kk_1 = term_clo(FID_pf_fasta_fa_loop_c7, _nd_7);
+      if (seq) {
+        WL_ROOM(5);
+        STK(0) = _f_3;
+        STK(1) = _k_3;
+        STK(2) = _fa_12;
+        STK(3) = _fa_13;
+        STK(4) = FID_pf_fasta_fa_loop_k15;
+        WL_PUSHN(5);
       } else {
-        Term _fb_0[2];
-        u64 _sp_5 = ctr_take(e, _o_1, 2, _fb_0);
-        Term _f_24 = _fb_0[0];
-        Term _f_25 = _fb_0[1];
-        Term _k_2 = term_clo(FID_pf_fasta_read_loop_c5, _nd_8);
-        spare_free(e, 1, _sp_5);
-        if (seq) {
-          WL_ROOM(16);
-          STK(0) = _f_24;
-          STK(1) = _f_25;
-          STK(2) = _st_65;
-          STK(3) = _st_66;
-          STK(4) = _st_67;
-          STK(5) = _st_68;
-          STK(6) = _st_69;
-          STK(7) = _st_70;
-          STK(8) = _st_71;
-          STK(9) = _st_72;
-          STK(10) = _st_73;
-          STK(11) = _st_74;
-          STK(12) = _st_75;
-          STK(13) = _st_76;
-          STK(14) = _st_77;
-          STK(15) = FID_pf_fasta_read_loop_k14;
-          WL_PUSHN(16);
-        } else {
-          u64 _t_7 = task_node(e, FID_pf_fasta_read_loop_k14, WL_CONT, WL_IDX, 1);
-          e.mem[_t_7 + 0] = _f_24;
-          e.mem[_t_7 + 1] = _f_25;
-          e.mem[_t_7 + 2] = _st_65;
-          e.mem[_t_7 + 3] = _st_66;
-          e.mem[_t_7 + 4] = _st_67;
-          e.mem[_t_7 + 5] = _st_68;
-          e.mem[_t_7 + 6] = _st_69;
-          e.mem[_t_7 + 7] = _st_70;
-          e.mem[_t_7 + 8] = _st_71;
-          e.mem[_t_7 + 9] = _st_72;
-          e.mem[_t_7 + 10] = _st_73;
-          e.mem[_t_7 + 11] = _st_74;
-          e.mem[_t_7 + 12] = _st_75;
-          e.mem[_t_7 + 13] = _st_76;
-          e.mem[_t_7 + 14] = _st_77;
-          WL_CONT = term_tsk(FID_pf_fasta_read_loop_k14, _t_7);
-          WL_IDX = 15;
-        }
-        if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
-          u64 _t_8 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
-          e.mem[_t_8 + 0] = _k_2;
-          e.mem[_t_8 + 1] = _f_3;
-          return term_tsk(FID_Clo_apply, _t_8);
-        }
-        r0 = _k_2;
-        r1 = _f_3;
-        WL_JMP(FID_Clo_apply);
+        u64 _t_9 = task_node(e, FID_pf_fasta_fa_loop_k15, WL_CONT, WL_IDX, 1);
+        e.mem[_t_9 + 0] = _f_3;
+        e.mem[_t_9 + 1] = _k_3;
+        e.mem[_t_9 + 2] = _fa_12;
+        e.mem[_t_9 + 3] = _fa_13;
+        WL_CONT = term_tsk(FID_pf_fasta_fa_loop_k15, _t_9);
+        WL_IDX = 4;
       }
+      if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
+        u64 _t_10 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
+        e.mem[_t_10 + 0] = _kk_1;
+        e.mem[_t_10 + 1] = _f_2;
+        return term_tsk(FID_Clo_apply, _t_10);
+      }
+      r0 = _kk_1;
+      r1 = _f_2;
+      WL_JMP(FID_Clo_apply);
     }
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c5)
-    Term _p_3 = r0;
-    Term _x_5 = r1;
+  WL_CASE(FID_pf_fasta_fa_loop_c7)
+    Term _p_4 = r0;
+    u32 _k_4 = r1;
+    Term _x_5 = r2;
     WL_OPEN
-    u64 _nd_9 = heap_alloc(e, 1);
-    e.mem[_nd_9 + 0] = _p_3;
-    e.mem[_nd_9 + 1] = _x_5;
-    r0 = term_clo(FID_pf_fasta_read_loop_c6, _nd_9);
+    u64 _nd_8 = heap_alloc(e, 2);
+    e.mem[_nd_8 + 0] = _p_4;
+    e.mem[_nd_8 + 1] = _k_4;
+    e.mem[_nd_8 + 2] = _x_5;
+    r0 = term_clo(FID_pf_fasta_fa_loop_c8, _nd_8);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c6)
-    Term _p_4 = r0;
-    Term _x_7 = r1;
-    Term _x_6 = r2;
+  WL_CASE(FID_pf_fasta_fa_loop_c8)
+    Term _p_5 = r0;
+    u32 _k_5 = r1;
+    Term _x_7 = r2;
+    Term _x_6 = r3;
     WL_OPEN
-    u64 _sp_4 = term_loc(_x_6);
-    u32 _f_9 = e.mem[_sp_4 + 0];
-    Term _f_10 = e.mem[_sp_4 + 1];
-    Term _f_11 = e.mem[_sp_4 + 2];
-    u32 _f_12 = e.mem[_sp_4 + 3];
-    u32 _f_13 = e.mem[_sp_4 + 4];
-    u32 _f_14 = e.mem[_sp_4 + 5];
-    Term _f_15 = e.mem[_sp_4 + 6];
-    u32 _f_16 = e.mem[_sp_4 + 7];
-    u32 _f_17 = e.mem[_sp_4 + 8];
-    Term _f_18 = e.mem[_sp_4 + 9];
-    Term _f_19 = e.mem[_sp_4 + 10];
-    u32 _f_20 = e.mem[_sp_4 + 11];
-    Term _f_21 = e.mem[_sp_4 + 12];
-    heap_free(e, 4, _sp_4);
-    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_read_loop)) {
-      u64 _t_2 = task_node(e, FID_pf_fasta_read_loop, WL_CONT, WL_IDX, 0);
-      e.mem[_t_2 + 0] = _p_4;
-      e.mem[_t_2 + 1] = _x_7;
-      e.mem[_t_2 + 2] = _f_9;
-      e.mem[_t_2 + 3] = _f_10;
-      e.mem[_t_2 + 4] = _f_11;
-      e.mem[_t_2 + 5] = _f_12;
-      e.mem[_t_2 + 6] = _f_13;
-      e.mem[_t_2 + 7] = _f_14;
-      e.mem[_t_2 + 8] = _f_15;
-      e.mem[_t_2 + 9] = _f_16;
-      e.mem[_t_2 + 10] = _f_17;
-      e.mem[_t_2 + 11] = _f_18;
-      e.mem[_t_2 + 12] = _f_19;
-      e.mem[_t_2 + 13] = _f_20;
-      e.mem[_t_2 + 14] = _f_21;
-      return term_tsk(FID_pf_fasta_read_loop, _t_2);
+    u64 _sp_1 = term_loc(_x_6);
+    Term _f_5 = e.mem[_sp_1 + 0];
+    Term _f_6 = e.mem[_sp_1 + 1];
+    heap_free(e, 1, _sp_1);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_fa_loop)) {
+      u64 _t_4 = task_node(e, FID_pf_fasta_fa_loop, WL_CONT, WL_IDX, 0);
+      e.mem[_t_4 + 0] = _p_5;
+      e.mem[_t_4 + 1] = _x_7;
+      e.mem[_t_4 + 2] = _k_5;
+      e.mem[_t_4 + 3] = _f_5;
+      e.mem[_t_4 + 4] = _f_6;
+      return term_tsk(FID_pf_fasta_fa_loop, _t_4);
     }
-    r0 = _p_4;
+    r0 = _p_5;
     r1 = _x_7;
-    r2 = _f_9;
-    r3 = _f_10;
-    r4 = _f_11;
-    r5 = _f_12;
-    r6 = _f_13;
-    r7 = _f_14;
-    r8 = _f_15;
-    r9 = _f_16;
-    r10 = _f_17;
-    r11 = _f_18;
-    r12 = _f_19;
-    r13 = _f_20;
-    r14 = _f_21;
-    WL_JMP(FID_pf_fasta_read_loop);
+    r2 = _k_5;
+    r3 = _f_5;
+    r4 = _f_6;
+    WL_JMP(FID_pf_fasta_fa_loop);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c7)
-    Term _f_22 = r0;
-    u32 _st_78 = r1;
-    Term _st_79 = r2;
-    Term _st_80 = r3;
-    u32 _st_81 = r4;
-    u32 _st_82 = r5;
-    u32 _st_83 = r6;
-    Term _st_84 = r7;
-    u32 _st_85 = r8;
-    u32 _st_86 = r9;
-    Term _st_87 = r10;
-    Term _st_88 = r11;
-    u32 _st_89 = r12;
-    Term _st_90 = r13;
-    Term _x_8 = r14;
+  WL_CASE(FID_pf_fasta_fa_loop_c9)
+    Term _f_7 = r0;
+    Term _f_8 = r1;
+    u32 _k_6 = r2;
+    Term _fa_14 = r3;
+    Term _fa_15 = r4;
+    Term _x_8 = r5;
     WL_OPEN
-    u64 _nd_11 = heap_alloc(e, 0);
-    e.mem[_nd_11 + 0] = _f_22;
-    u64 _nd_12 = heap_alloc(e, 4);
-    e.mem[_nd_12 + 0] = _st_78;
-    e.mem[_nd_12 + 1] = _st_79;
-    e.mem[_nd_12 + 2] = _st_80;
-    e.mem[_nd_12 + 3] = _st_81;
-    e.mem[_nd_12 + 4] = _st_82;
-    e.mem[_nd_12 + 5] = _st_83;
-    e.mem[_nd_12 + 6] = _st_84;
-    e.mem[_nd_12 + 7] = _st_85;
-    e.mem[_nd_12 + 8] = _st_86;
-    e.mem[_nd_12 + 9] = _st_87;
-    e.mem[_nd_12 + 10] = _st_88;
-    e.mem[_nd_12 + 11] = _st_89;
-    e.mem[_nd_12 + 12] = _st_90;
+    u64 _nd_10 = heap_alloc(e, 0);
+    e.mem[_nd_10 + 0] = _f_7;
+    u64 _nd_11 = heap_alloc(e, 2);
+    e.mem[_nd_11 + 0] = _f_8;
+    e.mem[_nd_11 + 1] = _k_6;
+    e.mem[_nd_11 + 2] = _fa_14;
+    e.mem[_nd_11 + 3] = _fa_15;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_4 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_4 + 0] = term_clo(FID_File_close, _nd_11);
-      e.mem[_t_4 + 1] = term_clo(FID_pf_fasta_read_loop_c8, _nd_12);
-      e.mem[_t_4 + 2] = _x_8;
-      return term_tsk(FID_IO_bind, _t_4);
+      u64 _t_8 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_8 + 0] = term_clo(FID_File_close, _nd_10);
+      e.mem[_t_8 + 1] = term_clo(FID_pf_fasta_fa_loop_c10, _nd_11);
+      e.mem[_t_8 + 2] = _x_8;
+      return term_tsk(FID_IO_bind, _t_8);
     }
-    r0 = term_clo(FID_File_close, _nd_11);
-    r1 = term_clo(FID_pf_fasta_read_loop_c8, _nd_12);
+    r0 = term_clo(FID_File_close, _nd_10);
+    r1 = term_clo(FID_pf_fasta_fa_loop_c10, _nd_11);
     r2 = _x_8;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c8)
-    u32 _st_91 = r0;
-    Term _st_92 = r1;
-    Term _st_93 = r2;
-    u32 _st_94 = r3;
-    u32 _st_95 = r4;
-    u32 _st_96 = r5;
-    Term _st_97 = r6;
-    u32 _st_98 = r7;
-    u32 _st_99 = r8;
-    Term _st_100 = r9;
-    Term _st_101 = r10;
-    u32 _st_102 = r11;
-    Term _st_103 = r12;
-    Term _x_9 = r13;
+  WL_CASE(FID_pf_fasta_fa_loop_c10)
+    Term _f_9 = r0;
+    u32 _k_7 = r1;
+    Term _fa_16 = r2;
+    Term _fa_17 = r3;
+    Term _x_9 = r4;
     WL_OPEN
-    u64 _nd_13 = heap_alloc(e, 4);
-    e.mem[_nd_13 + 0] = _st_91;
-    e.mem[_nd_13 + 1] = _st_92;
-    e.mem[_nd_13 + 2] = _st_93;
-    e.mem[_nd_13 + 3] = _st_94;
-    e.mem[_nd_13 + 4] = _st_95;
-    e.mem[_nd_13 + 5] = _st_96;
-    e.mem[_nd_13 + 6] = _st_97;
-    e.mem[_nd_13 + 7] = _st_98;
-    e.mem[_nd_13 + 8] = _st_99;
-    e.mem[_nd_13 + 9] = _st_100;
-    e.mem[_nd_13 + 10] = _st_101;
-    e.mem[_nd_13 + 11] = _st_102;
-    e.mem[_nd_13 + 12] = _st_103;
-    r0 = term_clo(FID_pf_fasta_read_loop_c9, _nd_13);
+    if (seq) {
+      WL_ROOM(1);
+      STK(0) = FID_pf_fasta_fa_loop_k12;
+      WL_PUSHN(1);
+    } else {
+      u64 _t_5 = task_node(e, FID_pf_fasta_fa_loop_k12, WL_CONT, WL_IDX, 1);
+      WL_CONT = term_tsk(FID_pf_fasta_fa_loop_k12, _t_5);
+      WL_IDX = 0;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_fa_batch)) {
+      u64 _t_6 = task_node(e, FID_pf_fasta_fa_batch, WL_CONT, WL_IDX, 0);
+      e.mem[_t_6 + 0] = _f_9;
+      e.mem[_t_6 + 1] = _k_7;
+      e.mem[_t_6 + 2] = _fa_16;
+      e.mem[_t_6 + 3] = _fa_17;
+      return term_tsk(FID_pf_fasta_fa_batch, _t_6);
+    }
+    r0 = _f_9;
+    r1 = _k_7;
+    r2 = _fa_16;
+    r3 = _fa_17;
+    WL_JMP(FID_pf_fasta_fa_batch);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_pf_fasta_fa_loop_k12)
+    Term _h_2 = r0;
+    Term _h_3 = r1;
+    WL_OPEN
+    u64 _nd_12 = heap_alloc(e, 1);
+    e.mem[_nd_12 + 0] = _h_2;
+    e.mem[_nd_12 + 1] = _h_3;
+    r0 = term_clo(FID_pf_fasta_fa_loop_c13, _nd_12);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c9)
-    u32 _st_104 = r0;
-    Term _st_105 = r1;
-    Term _st_106 = r2;
-    u32 _st_107 = r3;
-    u32 _st_108 = r4;
-    u32 _st_109 = r5;
-    Term _st_110 = r6;
-    u32 _st_111 = r7;
-    u32 _st_112 = r8;
-    Term _st_113 = r9;
-    Term _st_114 = r10;
-    u32 _st_115 = r11;
-    Term _st_116 = r12;
-    Term _x_10 = r13;
+  WL_CASE(FID_pf_fasta_fa_loop_c13)
+    Term _h_4 = r0;
+    Term _h_5 = r1;
+    Term _x_10 = r2;
     WL_OPEN
-    u64 _nd_14 = heap_alloc(e, 4);
-    e.mem[_nd_14 + 0] = _st_104;
-    e.mem[_nd_14 + 1] = _st_105;
-    e.mem[_nd_14 + 2] = _st_106;
-    e.mem[_nd_14 + 3] = _st_107;
-    e.mem[_nd_14 + 4] = _st_108;
-    e.mem[_nd_14 + 5] = _st_109;
-    e.mem[_nd_14 + 6] = _st_110;
-    e.mem[_nd_14 + 7] = _st_111;
-    e.mem[_nd_14 + 8] = _st_112;
-    e.mem[_nd_14 + 9] = _st_113;
-    e.mem[_nd_14 + 10] = _st_114;
-    e.mem[_nd_14 + 11] = _st_115;
-    e.mem[_nd_14 + 12] = _st_116;
+    u64 _nd_13 = heap_alloc(e, 1);
+    e.mem[_nd_13 + 0] = _h_4;
+    e.mem[_nd_13 + 1] = _h_5;
     if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
-      u64 _t_3 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
-      e.mem[_t_3 + 0] = term_ctr(CID_pf_fasta_PT, _nd_14);
-      e.mem[_t_3 + 1] = _x_10;
-      return term_tsk(FID_IO_pure, _t_3);
+      u64 _t_7 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
+      e.mem[_t_7 + 0] = term_ctr(CID_pf_fasta_FA, _nd_13);
+      e.mem[_t_7 + 1] = _x_10;
+      return term_tsk(FID_IO_pure, _t_7);
     }
-    r0 = term_ctr(CID_pf_fasta_PT, _nd_14);
+    r0 = term_ctr(CID_pf_fasta_FA, _nd_13);
     r1 = _x_10;
     WL_JMP(FID_IO_pure);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c10)
-    Term _f_23 = r0;
-    u32 _st_117 = r1;
-    Term _st_118 = r2;
-    Term _st_119 = r3;
-    u32 _st_120 = r4;
-    u32 _st_121 = r5;
-    u32 _st_122 = r6;
-    Term _st_123 = r7;
-    u32 _st_124 = r8;
-    u32 _st_125 = r9;
-    Term _st_126 = r10;
-    Term _st_127 = r11;
-    u32 _st_128 = r12;
-    Term _st_129 = r13;
-    Term _x_11 = r14;
+  WL_CASE(FID_pf_fasta_fa_loop_k15)
+    WL_POPN(4);
+    Term _f_10 = STK(0);
+    u32 _k_8 = STK(1);
+    Term _fa_18 = STK(2);
+    Term _fa_19 = STK(3);
+    Term _h_6 = r0;
     WL_OPEN
-    u64 _nd_16 = heap_alloc(e, 0);
-    e.mem[_nd_16 + 0] = _f_23;
-    u64 _nd_17 = heap_alloc(e, 4);
-    e.mem[_nd_17 + 0] = _st_117;
-    e.mem[_nd_17 + 1] = _st_118;
-    e.mem[_nd_17 + 2] = _st_119;
-    e.mem[_nd_17 + 3] = _st_120;
-    e.mem[_nd_17 + 4] = _st_121;
-    e.mem[_nd_17 + 5] = _st_122;
-    e.mem[_nd_17 + 6] = _st_123;
-    e.mem[_nd_17 + 7] = _st_124;
-    e.mem[_nd_17 + 8] = _st_125;
-    e.mem[_nd_17 + 9] = _st_126;
-    e.mem[_nd_17 + 10] = _st_127;
-    e.mem[_nd_17 + 11] = _st_128;
-    e.mem[_nd_17 + 12] = _st_129;
-    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_6 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_6 + 0] = term_clo(FID_File_close, _nd_16);
-      e.mem[_t_6 + 1] = term_clo(FID_pf_fasta_read_loop_c11, _nd_17);
-      e.mem[_t_6 + 2] = _x_11;
-      return term_tsk(FID_IO_bind, _t_6);
+    if (seq) {
+      WL_ROOM(2);
+      STK(0) = _h_6;
+      STK(1) = FID_pf_fasta_fa_loop_k17;
+      WL_PUSHN(2);
+    } else {
+      u64 _t_11 = task_node(e, FID_pf_fasta_fa_loop_k17, WL_CONT, WL_IDX, 1);
+      e.mem[_t_11 + 0] = _h_6;
+      WL_CONT = term_tsk(FID_pf_fasta_fa_loop_k17, _t_11);
+      WL_IDX = 1;
     }
-    r0 = term_clo(FID_File_close, _nd_16);
-    r1 = term_clo(FID_pf_fasta_read_loop_c11, _nd_17);
-    r2 = _x_11;
-    WL_JMP(FID_IO_bind);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_fa_batch)) {
+      u64 _t_12 = task_node(e, FID_pf_fasta_fa_batch, WL_CONT, WL_IDX, 0);
+      e.mem[_t_12 + 0] = _f_10;
+      e.mem[_t_12 + 1] = _k_8;
+      e.mem[_t_12 + 2] = _fa_18;
+      e.mem[_t_12 + 3] = _fa_19;
+      return term_tsk(FID_pf_fasta_fa_batch, _t_12);
+    }
+    r0 = _f_10;
+    r1 = _k_8;
+    r2 = _fa_18;
+    r3 = _fa_19;
+    WL_JMP(FID_pf_fasta_fa_batch);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c11)
-    u32 _st_130 = r0;
-    Term _st_131 = r1;
-    Term _st_132 = r2;
-    u32 _st_133 = r3;
-    u32 _st_134 = r4;
-    u32 _st_135 = r5;
-    Term _st_136 = r6;
-    u32 _st_137 = r7;
-    u32 _st_138 = r8;
-    Term _st_139 = r9;
-    Term _st_140 = r10;
-    u32 _st_141 = r11;
-    Term _st_142 = r12;
-    Term _x_12 = r13;
+  WL_CASE(FID_pf_fasta_fa_loop_k17)
+    WL_POPN(1);
+    Term _h_9 = STK(0);
+    Term _h_7 = r0;
+    Term _h_8 = r1;
     WL_OPEN
-    u64 _nd_18 = heap_alloc(e, 4);
-    e.mem[_nd_18 + 0] = _st_130;
-    e.mem[_nd_18 + 1] = _st_131;
-    e.mem[_nd_18 + 2] = _st_132;
-    e.mem[_nd_18 + 3] = _st_133;
-    e.mem[_nd_18 + 4] = _st_134;
-    e.mem[_nd_18 + 5] = _st_135;
-    e.mem[_nd_18 + 6] = _st_136;
-    e.mem[_nd_18 + 7] = _st_137;
-    e.mem[_nd_18 + 8] = _st_138;
-    e.mem[_nd_18 + 9] = _st_139;
-    e.mem[_nd_18 + 10] = _st_140;
-    e.mem[_nd_18 + 11] = _st_141;
-    e.mem[_nd_18 + 12] = _st_142;
-    r0 = term_clo(FID_pf_fasta_read_loop_c12, _nd_18);
-    WL_RETN(1);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_c12)
-    u32 _st_143 = r0;
-    Term _st_144 = r1;
-    Term _st_145 = r2;
-    u32 _st_146 = r3;
-    u32 _st_147 = r4;
-    u32 _st_148 = r5;
-    Term _st_149 = r6;
-    u32 _st_150 = r7;
-    u32 _st_151 = r8;
-    Term _st_152 = r9;
-    Term _st_153 = r10;
-    u32 _st_154 = r11;
-    Term _st_155 = r12;
-    Term _x_13 = r13;
-    WL_OPEN
-    u64 _nd_19 = heap_alloc(e, 4);
-    e.mem[_nd_19 + 0] = _st_143;
-    e.mem[_nd_19 + 1] = _st_144;
-    e.mem[_nd_19 + 2] = _st_145;
-    e.mem[_nd_19 + 3] = _st_146;
-    e.mem[_nd_19 + 4] = _st_147;
-    e.mem[_nd_19 + 5] = _st_148;
-    e.mem[_nd_19 + 6] = _st_149;
-    e.mem[_nd_19 + 7] = _st_150;
-    e.mem[_nd_19 + 8] = _st_151;
-    e.mem[_nd_19 + 9] = _st_152;
-    e.mem[_nd_19 + 10] = _st_153;
-    e.mem[_nd_19 + 11] = _st_154;
-    e.mem[_nd_19 + 12] = _st_155;
-    if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
-      u64 _t_5 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
-      e.mem[_t_5 + 0] = term_ctr(CID_pf_fasta_PT, _nd_19);
-      e.mem[_t_5 + 1] = _x_13;
-      return term_tsk(FID_IO_pure, _t_5);
-    }
-    r0 = term_ctr(CID_pf_fasta_PT, _nd_19);
-    r1 = _x_13;
-    WL_JMP(FID_IO_pure);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_pf_fasta_read_loop_k14)
-    WL_POPN(15);
-    u32 _f_26 = STK(0);
-    Term _f_27 = STK(1);
-    u32 _st_156 = STK(2);
-    Term _st_157 = STK(3);
-    Term _st_158 = STK(4);
-    u32 _st_159 = STK(5);
-    u32 _st_160 = STK(6);
-    u32 _st_161 = STK(7);
-    Term _st_162 = STK(8);
-    u32 _st_163 = STK(9);
-    u32 _st_164 = STK(10);
-    Term _st_165 = STK(11);
-    Term _st_166 = STK(12);
-    u32 _st_167 = STK(13);
-    Term _st_168 = STK(14);
-    Term _h_0 = r0;
-    WL_OPEN
-    u64 _nd_20 = heap_alloc(e, 1);
-    e.mem[_nd_20 + 0] = _f_26;
-    e.mem[_nd_20 + 1] = _f_27;
-    Term _o_3[13];
-    if (spin_pf_fasta_chunk_go(e, _o_3, term_ctr(CID_Con, _nd_20), _st_156, _st_157, _st_158, _st_159, _st_160, _st_161, _st_162, _st_163, _st_164, _st_165, _st_166, _st_167, _st_168) == 0) {
-      return 0;
-    }
-    u64 _nd_21 = heap_alloc(e, 4);
-    e.mem[_nd_21 + 0] = (u32)_o_3[0];
-    e.mem[_nd_21 + 1] = _o_3[1];
-    e.mem[_nd_21 + 2] = _o_3[2];
-    e.mem[_nd_21 + 3] = (u32)_o_3[3];
-    e.mem[_nd_21 + 4] = (u32)_o_3[4];
-    e.mem[_nd_21 + 5] = (u32)_o_3[5];
-    e.mem[_nd_21 + 6] = _o_3[6];
-    e.mem[_nd_21 + 7] = (u32)_o_3[7];
-    e.mem[_nd_21 + 8] = (u32)_o_3[8];
-    e.mem[_nd_21 + 9] = _o_3[9];
-    e.mem[_nd_21 + 10] = _o_3[10];
-    e.mem[_nd_21 + 11] = (u32)_o_3[11];
-    e.mem[_nd_21 + 12] = _o_3[12];
+    u64 _nd_14 = heap_alloc(e, 1);
+    e.mem[_nd_14 + 0] = _h_7;
+    e.mem[_nd_14 + 1] = _h_8;
     if (!DEVICE && !seq && fid_nofk(FID_Clo_apply)) {
-      u64 _t_9 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
-      e.mem[_t_9 + 0] = _h_0;
-      e.mem[_t_9 + 1] = term_ctr(CID_pf_fasta_PT, _nd_21);
-      return term_tsk(FID_Clo_apply, _t_9);
+      u64 _t_13 = task_node(e, FID_Clo_apply, WL_CONT, WL_IDX, 0);
+      e.mem[_t_13 + 0] = _h_9;
+      e.mem[_t_13 + 1] = term_ctr(CID_pf_fasta_FA, _nd_14);
+      return term_tsk(FID_Clo_apply, _t_13);
     }
-    r0 = _h_0;
-    r1 = term_ctr(CID_pf_fasta_PT, _nd_21);
+    r0 = _h_9;
+    r1 = term_ctr(CID_pf_fasta_FA, _nd_14);
     WL_JMP(FID_Clo_apply);
   }}
 #endif
@@ -22604,6 +23663,84 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
       r1 = 0ull;
       WL_JMP(FID_U32_read_go);
     }
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_ms_since)
+    Term _t0_0 = r0;
+    Term _t1_0 = r1;
+    WL_OPEN
+    Term _n_0 = (_t1_0 < _t0_0 ? 0 : _t1_0 - _t0_0);
+    Term _a_0 = (10ull == 0 ? 0 : _n_0 / 10ull);
+    Term _a_1 = (10ull == 0 ? _n_0 : _n_0 % 10ull);
+    Term _o_0[2];
+    if (spin_Nat_show_put(e, _o_0, _a_0, _a_1) == 0) {
+      return 0;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_Nat_show_fin)) {
+      u64 _t_0 = task_node(e, FID_Nat_show_fin, WL_CONT, WL_IDX, 0);
+      e.mem[_t_0 + 0] = _n_0;
+      e.mem[_t_0 + 1] = term_pak(CID_SNil, 0);
+      e.mem[_t_0 + 2] = (u32)_o_0[0];
+      e.mem[_t_0 + 3] = _o_0[1];
+      return term_tsk(FID_Nat_show_fin, _t_0);
+    }
+    r0 = _n_0;
+    r1 = term_pak(CID_SNil, 0);
+    r2 = (u32)_o_0[0];
+    r3 = _o_0[1];
+    WL_JMP(FID_Nat_show_fin);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_String_append)
+    Term _a_0 = r0;
+    Term _b_0 = r1;
+    WL_OPEN
+    WL_SPIN
+    if (term_aux(_a_0) == CID_SNil) {
+      r0 = _b_0;
+      WL_RETN(1);
+    } else {
+      Term _fb_0[2];
+      u64 _sp_0 = ctr_take(e, _a_0, 2, _fb_0);
+      u32 _f_0 = _fb_0[0];
+      Term _f_1 = _fb_0[1];
+      spare_free(e, 1, _sp_0);
+      if (seq) {
+        WL_ROOM(2);
+        STK(0) = _f_0;
+        STK(1) = FID_String_append_k1;
+        WL_PUSHN(2);
+      } else {
+        u64 _t_0 = task_node(e, FID_String_append_k1, WL_CONT, WL_IDX, 1);
+        e.mem[_t_0 + 0] = _f_0;
+        WL_CONT = term_tsk(FID_String_append_k1, _t_0);
+        WL_IDX = 1;
+      }
+      r0 = _f_1;
+      r1 = _b_0;
+      _a_0 = r0;
+      _b_0 = r1;
+      WL_AGAIN(FID_String_append);
+    }
+    WL_SPUN
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_String_append_k1)
+    WL_POPN(1);
+    u32 _f_2 = STK(0);
+    Term _h_0 = r0;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = rfc_seal(e, _f_2);
+    e.mem[_nd_0 + 1] = rfc_seal(e, _h_0);
+    r0 = term_ctr(CID_SCon, _nd_0);
+    WL_RETN(1);
   }}
 #endif
 
@@ -22654,65 +23791,44 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     u32 _k_2 = r0;
     Term _x_1 = r1;
     WL_OPEN
-    Term _fv_0[1];
-    _fv_0[0] = 0ull;
-    Term _o_1[1];
-    if (spin_pf_fasta_table(e, _o_1) == 0) {
-      return 0;
-    }
     if (seq) {
-      WL_ROOM(1);
-      STK(0) = FID_pf_fasta_read_fasta_k3;
-      WL_PUSHN(1);
+      WL_ROOM(2);
+      STK(0) = _k_2;
+      STK(1) = FID_pf_fasta_read_fasta_k3;
+      WL_PUSHN(2);
     } else {
       u64 _t_0 = task_node(e, FID_pf_fasta_read_fasta_k3, WL_CONT, WL_IDX, 1);
+      e.mem[_t_0 + 0] = _k_2;
       WL_CONT = term_tsk(FID_pf_fasta_read_fasta_k3, _t_0);
-      WL_IDX = 0;
+      WL_IDX = 1;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_read_loop)) {
-      u64 _t_1 = task_node(e, FID_pf_fasta_read_loop, WL_CONT, WL_IDX, 0);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_fa_loop)) {
+      u64 _t_1 = task_node(e, FID_pf_fasta_fa_loop, WL_CONT, WL_IDX, 0);
       e.mem[_t_1 + 0] = ((u64)(4194304ull));
       e.mem[_t_1 + 1] = _x_1;
-      e.mem[_t_1 + 2] = 0ull;
+      e.mem[_t_1 + 2] = _k_2;
       e.mem[_t_1 + 3] = term_pak(CID_Nil, 0);
-      e.mem[_t_1 + 4] = blk_new(e, 0, 22ull, 0, 1, _fv_0);
-      e.mem[_t_1 + 5] = 0ull;
-      e.mem[_t_1 + 6] = 0ull;
-      e.mem[_t_1 + 7] = 0ull;
-      e.mem[_t_1 + 8] = term_pak(CID_pf_fasta_SegNil, 0);
-      e.mem[_t_1 + 9] = 0ull;
-      e.mem[_t_1 + 10] = _k_2;
-      e.mem[_t_1 + 11] = term_pak(CID_pf_fasta_RawNil, 0);
-      e.mem[_t_1 + 12] = term_pak(CID_Nil, 0);
-      e.mem[_t_1 + 13] = 0ull;
-      e.mem[_t_1 + 14] = _o_1[0];
-      return term_tsk(FID_pf_fasta_read_loop, _t_1);
+      e.mem[_t_1 + 4] = term_pak(CID_pf_fasta_PLNil, 0);
+      return term_tsk(FID_pf_fasta_fa_loop, _t_1);
     }
     r0 = ((u64)(4194304ull));
     r1 = _x_1;
-    r2 = 0ull;
+    r2 = _k_2;
     r3 = term_pak(CID_Nil, 0);
-    r4 = blk_new(e, 0, 22ull, 0, 1, _fv_0);
-    r5 = 0ull;
-    r6 = 0ull;
-    r7 = 0ull;
-    r8 = term_pak(CID_pf_fasta_SegNil, 0);
-    r9 = 0ull;
-    r10 = _k_2;
-    r11 = term_pak(CID_pf_fasta_RawNil, 0);
-    r12 = term_pak(CID_Nil, 0);
-    r13 = 0ull;
-    r14 = _o_1[0];
-    WL_JMP(FID_pf_fasta_read_loop);
+    r4 = term_pak(CID_pf_fasta_PLNil, 0);
+    WL_JMP(FID_pf_fasta_fa_loop);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_pf_fasta_read_fasta_k3)
+    WL_POPN(1);
+    u32 _k_3 = STK(0);
     Term _h_0 = r0;
     WL_OPEN
-    u64 _nd_3 = heap_alloc(e, 0);
-    e.mem[_nd_3 + 0] = _h_0;
+    u64 _nd_3 = heap_alloc(e, 1);
+    e.mem[_nd_3 + 0] = _k_3;
+    e.mem[_nd_3 + 1] = _h_0;
     r0 = term_clo(FID_pf_fasta_read_fasta_c4, _nd_3);
     WL_RETN(1);
   }}
@@ -22720,18 +23836,21 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 
 #if !DEVICE
   WL_CASE(FID_pf_fasta_read_fasta_c4)
-    Term _h_1 = r0;
-    Term _x_2 = r1;
+    u32 _k_4 = r0;
+    Term _h_1 = r1;
+    Term _x_2 = r2;
     WL_OPEN
+    u64 _nd_4 = heap_alloc(e, 0);
+    e.mem[_nd_4 + 0] = _k_4;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
       u64 _t_3 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
       e.mem[_t_3 + 0] = _h_1;
-      e.mem[_t_3 + 1] = term_clo(FID_pf_fasta_read_fasta_c5, 0);
+      e.mem[_t_3 + 1] = term_clo(FID_pf_fasta_read_fasta_c5, _nd_4);
       e.mem[_t_3 + 2] = _x_2;
       return term_tsk(FID_IO_bind, _t_3);
     }
     r0 = _h_1;
-    r1 = term_clo(FID_pf_fasta_read_fasta_c5, 0);
+    r1 = term_clo(FID_pf_fasta_read_fasta_c5, _nd_4);
     r2 = _x_2;
     WL_JMP(FID_IO_bind);
   }}
@@ -22739,74 +23858,44 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 
 #if !DEVICE
   WL_CASE(FID_pf_fasta_read_fasta_c5)
-    Term _x_3 = r0;
+    u32 _k_5 = r0;
+    Term _x_3 = r1;
     WL_OPEN
     u64 _sp_0 = term_loc(_x_3);
-    u32 _f_0 = e.mem[_sp_0 + 0];
+    Term _f_0 = e.mem[_sp_0 + 0];
     Term _f_1 = e.mem[_sp_0 + 1];
-    Term _f_2 = e.mem[_sp_0 + 2];
-    u32 _f_3 = e.mem[_sp_0 + 3];
-    u32 _f_4 = e.mem[_sp_0 + 4];
-    u32 _f_5 = e.mem[_sp_0 + 5];
-    Term _f_6 = e.mem[_sp_0 + 6];
-    u32 _f_7 = e.mem[_sp_0 + 7];
-    u32 _f_8 = e.mem[_sp_0 + 8];
-    Term _f_9 = e.mem[_sp_0 + 9];
-    Term _f_10 = e.mem[_sp_0 + 10];
-    u32 _f_11 = e.mem[_sp_0 + 11];
-    Term _f_12 = e.mem[_sp_0 + 12];
-    heap_free(e, 4, _sp_0);
-    u64 _nd_4 = heap_alloc(e, 4);
-    e.mem[_nd_4 + 0] = _f_0;
-    e.mem[_nd_4 + 1] = _f_1;
-    e.mem[_nd_4 + 2] = _f_2;
-    e.mem[_nd_4 + 3] = _f_3;
-    e.mem[_nd_4 + 4] = _f_4;
-    e.mem[_nd_4 + 5] = _f_5;
-    e.mem[_nd_4 + 6] = _f_6;
-    e.mem[_nd_4 + 7] = _f_7;
-    e.mem[_nd_4 + 8] = _f_8;
-    e.mem[_nd_4 + 9] = _f_9;
-    e.mem[_nd_4 + 10] = _f_10;
-    e.mem[_nd_4 + 11] = _f_11;
-    e.mem[_nd_4 + 12] = _f_12;
-    r0 = term_clo(FID_pf_fasta_read_fasta_c6, _nd_4);
+    heap_free(e, 1, _sp_0);
+    u64 _nd_5 = heap_alloc(e, 2);
+    e.mem[_nd_5 + 0] = _k_5;
+    e.mem[_nd_5 + 1] = _f_0;
+    e.mem[_nd_5 + 2] = _f_1;
+    r0 = term_clo(FID_pf_fasta_read_fasta_c6, _nd_5);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_pf_fasta_read_fasta_c6)
-    u32 _f_13 = r0;
-    Term _f_14 = r1;
-    Term _f_15 = r2;
-    u32 _f_16 = r3;
-    u32 _f_17 = r4;
-    u32 _f_18 = r5;
-    Term _f_19 = r6;
-    u32 _f_20 = r7;
-    u32 _f_21 = r8;
-    Term _f_22 = r9;
-    Term _f_23 = r10;
-    u32 _f_24 = r11;
-    Term _f_25 = r12;
-    Term _x_4 = r13;
+    u32 _k_6 = r0;
+    Term _f_2 = r1;
+    Term _f_3 = r2;
+    Term _x_4 = r3;
     WL_OPEN
-    Term _o_2[3];
-    if (spin_pf_fasta_parsed_fin(e, _o_2, _f_13, _f_14, _f_15, _f_16, _f_17, _f_18, _f_19, _f_20, _f_21, _f_22, _f_23, _f_24, _f_25) == 0) {
+    Term _o_1[3];
+    if (spin_pf_fasta_fa_parsed(e, _o_1, _k_6, _f_2, _f_3) == 0) {
       return 0;
     }
-    u64 _nd_5 = heap_alloc(e, 2);
-    e.mem[_nd_5 + 0] = _o_2[0];
-    e.mem[_nd_5 + 1] = _o_2[1];
-    e.mem[_nd_5 + 2] = (u32)_o_2[2];
+    u64 _nd_6 = heap_alloc(e, 2);
+    e.mem[_nd_6 + 0] = _o_1[0];
+    e.mem[_nd_6 + 1] = _o_1[1];
+    e.mem[_nd_6 + 2] = (u32)_o_1[2];
     if (!DEVICE && !seq && fid_nofk(FID_IO_pure)) {
       u64 _t_2 = task_node(e, FID_IO_pure, WL_CONT, WL_IDX, 0);
-      e.mem[_t_2 + 0] = term_ctr(CID_pf_fasta_Parsed, _nd_5);
+      e.mem[_t_2 + 0] = term_ctr(CID_pf_fasta_Parsed, _nd_6);
       e.mem[_t_2 + 1] = _x_4;
       return term_tsk(FID_IO_pure, _t_2);
     }
-    r0 = term_ctr(CID_pf_fasta_Parsed, _nd_5);
+    r0 = term_ctr(CID_pf_fasta_Parsed, _nd_6);
     r1 = _x_4;
     WL_JMP(FID_IO_pure);
   }}
@@ -23034,13 +24123,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_1 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_1 + 0] = _f_0;
-      e.mem[_t_1 + 1] = term_ctr(CID_SCon, STAT_OFF + 488);
-      e.mem[_t_1 + 2] = term_ctr(CID_SCon, STAT_OFF + 496);
+      e.mem[_t_1 + 1] = term_ctr(CID_SCon, STAT_OFF + 496);
+      e.mem[_t_1 + 2] = term_ctr(CID_SCon, STAT_OFF + 504);
       return term_tsk(FID_is_flag, _t_1);
     }
     r0 = _f_0;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 488);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 496);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 496);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 504);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23094,13 +24183,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_3 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_3 + 0] = _f_1;
-      e.mem[_t_3 + 1] = term_ctr(CID_SCon, STAT_OFF + 500);
-      e.mem[_t_3 + 2] = term_ctr(CID_SCon, STAT_OFF + 510);
+      e.mem[_t_3 + 1] = term_ctr(CID_SCon, STAT_OFF + 508);
+      e.mem[_t_3 + 2] = term_ctr(CID_SCon, STAT_OFF + 518);
       return term_tsk(FID_is_flag, _t_3);
     }
     r0 = _f_1;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 500);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 510);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 508);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 518);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23157,13 +24246,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_5 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_5 + 0] = _f_2;
-      e.mem[_t_5 + 1] = term_ctr(CID_SCon, STAT_OFF + 514);
-      e.mem[_t_5 + 2] = term_ctr(CID_SCon, STAT_OFF + 516);
+      e.mem[_t_5 + 1] = term_ctr(CID_SCon, STAT_OFF + 522);
+      e.mem[_t_5 + 2] = term_ctr(CID_SCon, STAT_OFF + 524);
       return term_tsk(FID_is_flag, _t_5);
     }
     r0 = _f_2;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 514);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 516);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 522);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 524);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23223,13 +24312,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_7 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_7 + 0] = _f_3;
-      e.mem[_t_7 + 1] = term_ctr(CID_SCon, STAT_OFF + 538);
-      e.mem[_t_7 + 2] = term_ctr(CID_SCon, STAT_OFF + 538);
+      e.mem[_t_7 + 1] = term_ctr(CID_SCon, STAT_OFF + 546);
+      e.mem[_t_7 + 2] = term_ctr(CID_SCon, STAT_OFF + 546);
       return term_tsk(FID_is_flag, _t_7);
     }
     r0 = _f_3;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 538);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 538);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 546);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 546);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23292,13 +24381,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_9 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_9 + 0] = _f_4;
-      e.mem[_t_9 + 1] = term_ctr(CID_SCon, STAT_OFF + 558);
-      e.mem[_t_9 + 2] = term_ctr(CID_SCon, STAT_OFF + 558);
+      e.mem[_t_9 + 1] = term_ctr(CID_SCon, STAT_OFF + 566);
+      e.mem[_t_9 + 2] = term_ctr(CID_SCon, STAT_OFF + 566);
       return term_tsk(FID_is_flag, _t_9);
     }
     r0 = _f_4;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 558);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 558);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 566);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 566);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23364,13 +24453,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_11 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_11 + 0] = _f_5;
-      e.mem[_t_11 + 1] = term_ctr(CID_SCon, STAT_OFF + 580);
-      e.mem[_t_11 + 2] = term_ctr(CID_SCon, STAT_OFF + 580);
+      e.mem[_t_11 + 1] = term_ctr(CID_SCon, STAT_OFF + 588);
+      e.mem[_t_11 + 2] = term_ctr(CID_SCon, STAT_OFF + 588);
       return term_tsk(FID_is_flag, _t_11);
     }
     r0 = _f_5;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 580);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 580);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 588);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 588);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23439,13 +24528,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_13 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_13 + 0] = _f_6;
-      e.mem[_t_13 + 1] = term_ctr(CID_SCon, STAT_OFF + 610);
-      e.mem[_t_13 + 2] = term_ctr(CID_SCon, STAT_OFF + 610);
+      e.mem[_t_13 + 1] = term_ctr(CID_SCon, STAT_OFF + 618);
+      e.mem[_t_13 + 2] = term_ctr(CID_SCon, STAT_OFF + 618);
       return term_tsk(FID_is_flag, _t_13);
     }
     r0 = _f_6;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 610);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 610);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 618);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 618);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23517,13 +24606,13 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     if (!DEVICE && !seq && fid_nofk(FID_is_flag)) {
       u64 _t_15 = task_node(e, FID_is_flag, WL_CONT, WL_IDX, 0);
       e.mem[_t_15 + 0] = _f_7;
-      e.mem[_t_15 + 1] = term_ctr(CID_SCon, STAT_OFF + 628);
-      e.mem[_t_15 + 2] = term_ctr(CID_SCon, STAT_OFF + 628);
+      e.mem[_t_15 + 1] = term_ctr(CID_SCon, STAT_OFF + 636);
+      e.mem[_t_15 + 2] = term_ctr(CID_SCon, STAT_OFF + 636);
       return term_tsk(FID_is_flag, _t_15);
     }
     r0 = _f_7;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 628);
-    r2 = term_ctr(CID_SCon, STAT_OFF + 628);
+    r1 = term_ctr(CID_SCon, STAT_OFF + 636);
+    r2 = term_ctr(CID_SCon, STAT_OFF + 636);
     WL_JMP(FID_is_flag);
   }}
 #endif
@@ -23809,11 +24898,11 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _x_0 = r0;
     WL_OPEN
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_46 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_46 + 0] = term_clo(FID_IO_args, 0);
-      e.mem[_t_46 + 1] = term_clo(FID_main_c1, 0);
-      e.mem[_t_46 + 2] = _x_0;
-      return term_tsk(FID_IO_bind, _t_46);
+      u64 _t_54 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_54 + 0] = term_clo(FID_IO_args, 0);
+      e.mem[_t_54 + 1] = term_clo(FID_main_c1, 0);
+      e.mem[_t_54 + 2] = _x_0;
+      return term_tsk(FID_IO_bind, _t_54);
     }
     r0 = term_clo(FID_IO_args, 0);
     r1 = term_clo(FID_main_c1, 0);
@@ -23844,22 +24933,22 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
       e.mem[_t_1 + 0] = _o_0[0];
       e.mem[_t_1 + 1] = term_pak(CID_SNil, 0);
       e.mem[_t_1 + 2] = term_pak(CID_SNil, 0);
-      e.mem[_t_1 + 3] = term_ctr(CID_SCon, STAT_OFF + 632);
-      e.mem[_t_1 + 4] = term_ctr(CID_SCon, STAT_OFF + 634);
-      e.mem[_t_1 + 5] = term_ctr(CID_SCon, STAT_OFF + 640);
+      e.mem[_t_1 + 3] = term_ctr(CID_SCon, STAT_OFF + 640);
+      e.mem[_t_1 + 4] = term_ctr(CID_SCon, STAT_OFF + 642);
+      e.mem[_t_1 + 5] = term_ctr(CID_SCon, STAT_OFF + 648);
       e.mem[_t_1 + 6] = term_ctr(CID_SCon, STAT_OFF + 0);
-      e.mem[_t_1 + 7] = term_ctr(CID_SCon, STAT_OFF + 642);
+      e.mem[_t_1 + 7] = term_ctr(CID_SCon, STAT_OFF + 650);
       e.mem[_t_1 + 8] = term_ctr(CID_SCon, STAT_OFF + 0);
       return term_tsk(FID_parse_args, _t_1);
     }
     r0 = _o_0[0];
     r1 = term_pak(CID_SNil, 0);
     r2 = term_pak(CID_SNil, 0);
-    r3 = term_ctr(CID_SCon, STAT_OFF + 632);
-    r4 = term_ctr(CID_SCon, STAT_OFF + 634);
-    r5 = term_ctr(CID_SCon, STAT_OFF + 640);
+    r3 = term_ctr(CID_SCon, STAT_OFF + 640);
+    r4 = term_ctr(CID_SCon, STAT_OFF + 642);
+    r5 = term_ctr(CID_SCon, STAT_OFF + 648);
     r6 = term_ctr(CID_SCon, STAT_OFF + 0);
-    r7 = term_ctr(CID_SCon, STAT_OFF + 642);
+    r7 = term_ctr(CID_SCon, STAT_OFF + 650);
     r8 = term_ctr(CID_SCon, STAT_OFF + 0);
     WL_JMP(FID_parse_args);
   }}
@@ -23936,7 +25025,7 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
       term_sink(e, _o_15);
       term_sink(e, _o_16);
       u64 _nd_0 = heap_alloc(e, 0);
-      e.mem[_nd_0 + 0] = term_ctr(CID_SCon, STAT_OFF + 484);
+      e.mem[_nd_0 + 0] = term_ctr(CID_SCon, STAT_OFF + 492);
       r0 = term_clo(FID_IO_print_err, _nd_0);
       WL_RETN(1);
     } else {
@@ -23992,78 +25081,60 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _o_24 = STK(7);
     u32 _k_0 = r0;
     WL_OPEN
-    _o_17 = term_keep(e, _o_17, 1);
-    if (seq) {
-      WL_ROOM(10);
-      STK(0) = _o_17;
-      STK(1) = _o_18;
-      STK(2) = _o_19;
-      STK(3) = _o_20;
-      STK(4) = _o_21;
-      STK(5) = _o_22;
-      STK(6) = _o_23;
-      STK(7) = _o_24;
-      STK(8) = _k_0;
-      STK(9) = FID_main_k9;
-      WL_PUSHN(10);
-    } else {
-      u64 _t_6 = task_node(e, FID_main_k9, WL_CONT, WL_IDX, 1);
-      e.mem[_t_6 + 0] = _o_17;
-      e.mem[_t_6 + 1] = _o_18;
-      e.mem[_t_6 + 2] = _o_19;
-      e.mem[_t_6 + 3] = _o_20;
-      e.mem[_t_6 + 4] = _o_21;
-      e.mem[_t_6 + 5] = _o_22;
-      e.mem[_t_6 + 6] = _o_23;
-      e.mem[_t_6 + 7] = _o_24;
-      e.mem[_t_6 + 8] = _k_0;
-      WL_CONT = term_tsk(FID_main_k9, _t_6);
-      WL_IDX = 9;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_read_fasta)) {
-      u64 _t_7 = task_node(e, FID_pf_fasta_read_fasta, WL_CONT, WL_IDX, 0);
-      e.mem[_t_7 + 0] = _o_17;
-      e.mem[_t_7 + 1] = _k_0;
-      return term_tsk(FID_pf_fasta_read_fasta, _t_7);
-    }
-    r0 = _o_17;
-    r1 = _k_0;
-    WL_JMP(FID_pf_fasta_read_fasta);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k9)
-    WL_POPN(9);
-    Term _o_25 = STK(0);
-    Term _o_26 = STK(1);
-    Term _o_27 = STK(2);
-    Term _o_28 = STK(3);
-    Term _o_29 = STK(4);
-    Term _o_30 = STK(5);
-    Term _o_31 = STK(6);
-    Term _o_32 = STK(7);
-    u32 _k_1 = STK(8);
-    Term _h_1 = r0;
-    WL_OPEN
     u64 _nd_1 = heap_alloc(e, 4);
-    e.mem[_nd_1 + 0] = _o_25;
-    e.mem[_nd_1 + 1] = _o_26;
-    e.mem[_nd_1 + 2] = _o_27;
-    e.mem[_nd_1 + 3] = _o_28;
-    e.mem[_nd_1 + 4] = _o_29;
-    e.mem[_nd_1 + 5] = _o_30;
-    e.mem[_nd_1 + 6] = _o_31;
-    e.mem[_nd_1 + 7] = _o_32;
-    e.mem[_nd_1 + 8] = _k_1;
-    e.mem[_nd_1 + 9] = _h_1;
-    r0 = term_clo(FID_main_c10, _nd_1);
+    e.mem[_nd_1 + 0] = _o_17;
+    e.mem[_nd_1 + 1] = _o_18;
+    e.mem[_nd_1 + 2] = _o_19;
+    e.mem[_nd_1 + 3] = _o_20;
+    e.mem[_nd_1 + 4] = _o_21;
+    e.mem[_nd_1 + 5] = _o_22;
+    e.mem[_nd_1 + 6] = _o_23;
+    e.mem[_nd_1 + 7] = _o_24;
+    e.mem[_nd_1 + 8] = _k_0;
+    r0 = term_clo(FID_main_c8, _nd_1);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c10)
+  WL_CASE(FID_main_c8)
+    Term _o_25 = r0;
+    Term _o_26 = r1;
+    Term _o_27 = r2;
+    Term _o_28 = r3;
+    Term _o_29 = r4;
+    Term _o_30 = r5;
+    Term _o_31 = r6;
+    Term _o_32 = r7;
+    u32 _k_1 = r8;
+    Term _x_2 = r9;
+    WL_OPEN
+    u64 _nd_2 = heap_alloc(e, 4);
+    e.mem[_nd_2 + 0] = _o_25;
+    e.mem[_nd_2 + 1] = _o_26;
+    e.mem[_nd_2 + 2] = _o_27;
+    e.mem[_nd_2 + 3] = _o_28;
+    e.mem[_nd_2 + 4] = _o_29;
+    e.mem[_nd_2 + 5] = _o_30;
+    e.mem[_nd_2 + 6] = _o_31;
+    e.mem[_nd_2 + 7] = _o_32;
+    e.mem[_nd_2 + 8] = _k_1;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
+      u64 _t_53 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_53 + 0] = term_clo(FID_IO_now, 0);
+      e.mem[_t_53 + 1] = term_clo(FID_main_c9, _nd_2);
+      e.mem[_t_53 + 2] = _x_2;
+      return term_tsk(FID_IO_bind, _t_53);
+    }
+    r0 = term_clo(FID_IO_now, 0);
+    r1 = term_clo(FID_main_c9, _nd_2);
+    r2 = _x_2;
+    WL_JMP(FID_IO_bind);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c9)
     Term _o_33 = r0;
     Term _o_34 = r1;
     Term _o_35 = r2;
@@ -24073,1805 +25144,2319 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     Term _o_39 = r6;
     Term _o_40 = r7;
     u32 _k_2 = r8;
-    Term _h_2 = r9;
-    Term _x_2 = r10;
+    Term _x_3 = r9;
     WL_OPEN
-    u64 _nd_2 = heap_alloc(e, 4);
-    e.mem[_nd_2 + 0] = _o_33;
-    e.mem[_nd_2 + 1] = _o_34;
-    e.mem[_nd_2 + 2] = _o_35;
-    e.mem[_nd_2 + 3] = _o_36;
-    e.mem[_nd_2 + 4] = _o_37;
-    e.mem[_nd_2 + 5] = _o_38;
-    e.mem[_nd_2 + 6] = _o_39;
-    e.mem[_nd_2 + 7] = _o_40;
-    e.mem[_nd_2 + 8] = _k_2;
+    _o_33 = term_keep(e, _o_33, 1);
+    if (seq) {
+      WL_ROOM(11);
+      STK(0) = _o_33;
+      STK(1) = _o_34;
+      STK(2) = _o_35;
+      STK(3) = _o_36;
+      STK(4) = _o_37;
+      STK(5) = _o_38;
+      STK(6) = _o_39;
+      STK(7) = _o_40;
+      STK(8) = _k_2;
+      STK(9) = _x_3;
+      STK(10) = FID_main_k11;
+      WL_PUSHN(11);
+    } else {
+      u64 _t_6 = task_node(e, FID_main_k11, WL_CONT, WL_IDX, 1);
+      e.mem[_t_6 + 0] = _o_33;
+      e.mem[_t_6 + 1] = _o_34;
+      e.mem[_t_6 + 2] = _o_35;
+      e.mem[_t_6 + 3] = _o_36;
+      e.mem[_t_6 + 4] = _o_37;
+      e.mem[_t_6 + 5] = _o_38;
+      e.mem[_t_6 + 6] = _o_39;
+      e.mem[_t_6 + 7] = _o_40;
+      e.mem[_t_6 + 8] = _k_2;
+      e.mem[_t_6 + 9] = _x_3;
+      WL_CONT = term_tsk(FID_main_k11, _t_6);
+      WL_IDX = 10;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_pf_fasta_read_fasta)) {
+      u64 _t_7 = task_node(e, FID_pf_fasta_read_fasta, WL_CONT, WL_IDX, 0);
+      e.mem[_t_7 + 0] = _o_33;
+      e.mem[_t_7 + 1] = _k_2;
+      return term_tsk(FID_pf_fasta_read_fasta, _t_7);
+    }
+    r0 = _o_33;
+    r1 = _k_2;
+    WL_JMP(FID_pf_fasta_read_fasta);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k11)
+    WL_POPN(10);
+    Term _o_41 = STK(0);
+    Term _o_42 = STK(1);
+    Term _o_43 = STK(2);
+    Term _o_44 = STK(3);
+    Term _o_45 = STK(4);
+    Term _o_46 = STK(5);
+    Term _o_47 = STK(6);
+    Term _o_48 = STK(7);
+    u32 _k_3 = STK(8);
+    Term _x_4 = STK(9);
+    Term _h_1 = r0;
+    WL_OPEN
+    u64 _nd_3 = heap_alloc(e, 4);
+    e.mem[_nd_3 + 0] = _o_41;
+    e.mem[_nd_3 + 1] = _o_42;
+    e.mem[_nd_3 + 2] = _o_43;
+    e.mem[_nd_3 + 3] = _o_44;
+    e.mem[_nd_3 + 4] = _o_45;
+    e.mem[_nd_3 + 5] = _o_46;
+    e.mem[_nd_3 + 6] = _o_47;
+    e.mem[_nd_3 + 7] = _o_48;
+    e.mem[_nd_3 + 8] = _k_3;
+    e.mem[_nd_3 + 9] = _x_4;
+    e.mem[_nd_3 + 10] = _h_1;
+    r0 = term_clo(FID_main_c12, _nd_3);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c12)
+    Term _o_49 = r0;
+    Term _o_50 = r1;
+    Term _o_51 = r2;
+    Term _o_52 = r3;
+    Term _o_53 = r4;
+    Term _o_54 = r5;
+    Term _o_55 = r6;
+    Term _o_56 = r7;
+    u32 _k_4 = r8;
+    Term _x_6 = r9;
+    Term _h_2 = r10;
+    Term _x_5 = r11;
+    WL_OPEN
+    u64 _nd_4 = heap_alloc(e, 4);
+    e.mem[_nd_4 + 0] = _o_49;
+    e.mem[_nd_4 + 1] = _o_50;
+    e.mem[_nd_4 + 2] = _o_51;
+    e.mem[_nd_4 + 3] = _o_52;
+    e.mem[_nd_4 + 4] = _o_53;
+    e.mem[_nd_4 + 5] = _o_54;
+    e.mem[_nd_4 + 6] = _o_55;
+    e.mem[_nd_4 + 7] = _o_56;
+    e.mem[_nd_4 + 8] = _k_4;
+    e.mem[_nd_4 + 9] = _x_6;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_45 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_45 + 0] = _h_2;
-      e.mem[_t_45 + 1] = term_clo(FID_main_c11, _nd_2);
-      e.mem[_t_45 + 2] = _x_2;
-      return term_tsk(FID_IO_bind, _t_45);
+      u64 _t_52 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_52 + 0] = _h_2;
+      e.mem[_t_52 + 1] = term_clo(FID_main_c13, _nd_4);
+      e.mem[_t_52 + 2] = _x_5;
+      return term_tsk(FID_IO_bind, _t_52);
     }
     r0 = _h_2;
-    r1 = term_clo(FID_main_c11, _nd_2);
-    r2 = _x_2;
+    r1 = term_clo(FID_main_c13, _nd_4);
+    r2 = _x_5;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c11)
-    Term _o_41 = r0;
-    Term _o_42 = r1;
-    Term _o_43 = r2;
-    Term _o_44 = r3;
-    Term _o_45 = r4;
-    Term _o_46 = r5;
-    Term _o_47 = r6;
-    Term _o_48 = r7;
-    u32 _k_3 = r8;
-    Term _x_3 = r9;
+  WL_CASE(FID_main_c13)
+    Term _o_57 = r0;
+    Term _o_58 = r1;
+    Term _o_59 = r2;
+    Term _o_60 = r3;
+    Term _o_61 = r4;
+    Term _o_62 = r5;
+    Term _o_63 = r6;
+    Term _o_64 = r7;
+    u32 _k_5 = r8;
+    Term _x_8 = r9;
+    Term _x_7 = r10;
     WL_OPEN
-    u64 _sp_0 = term_loc(_x_3);
+    u64 _sp_0 = term_loc(_x_7);
     Term _f_0 = e.mem[_sp_0 + 0];
     Term _f_1 = e.mem[_sp_0 + 1];
     u32 _f_2 = e.mem[_sp_0 + 2];
     heap_free(e, 2, _sp_0);
-    term_sink(e, _o_41);
-    term_sink(e, _o_43);
-    Term _o_49[2];
-    if (spin_raws_sum(e, _o_49, _f_0, term_pak(CID_pf_fasta_RawNil, 0), 0ull) == 0) {
+    u64 _nd_5 = heap_alloc(e, 4);
+    e.mem[_nd_5 + 0] = _o_57;
+    e.mem[_nd_5 + 1] = _o_58;
+    e.mem[_nd_5 + 2] = _o_59;
+    e.mem[_nd_5 + 3] = _o_60;
+    e.mem[_nd_5 + 4] = _o_61;
+    e.mem[_nd_5 + 5] = _o_62;
+    e.mem[_nd_5 + 6] = _o_63;
+    e.mem[_nd_5 + 7] = _o_64;
+    e.mem[_nd_5 + 8] = _k_5;
+    e.mem[_nd_5 + 9] = _x_8;
+    e.mem[_nd_5 + 10] = _f_0;
+    e.mem[_nd_5 + 11] = _f_1;
+    e.mem[_nd_5 + 12] = _f_2;
+    r0 = term_clo(FID_main_c14, _nd_5);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c14)
+    Term _o_65 = r0;
+    Term _o_66 = r1;
+    Term _o_67 = r2;
+    Term _o_68 = r3;
+    Term _o_69 = r4;
+    Term _o_70 = r5;
+    Term _o_71 = r6;
+    Term _o_72 = r7;
+    u32 _k_6 = r8;
+    Term _x_10 = r9;
+    Term _f_3 = r10;
+    Term _f_4 = r11;
+    u32 _f_5 = r12;
+    Term _x_9 = r13;
+    WL_OPEN
+    u64 _nd_6 = heap_alloc(e, 4);
+    e.mem[_nd_6 + 0] = _o_65;
+    e.mem[_nd_6 + 1] = _o_66;
+    e.mem[_nd_6 + 2] = _o_67;
+    e.mem[_nd_6 + 3] = _o_68;
+    e.mem[_nd_6 + 4] = _o_69;
+    e.mem[_nd_6 + 5] = _o_70;
+    e.mem[_nd_6 + 6] = _o_71;
+    e.mem[_nd_6 + 7] = _o_72;
+    e.mem[_nd_6 + 8] = _k_6;
+    e.mem[_nd_6 + 9] = _x_10;
+    e.mem[_nd_6 + 10] = _f_3;
+    e.mem[_nd_6 + 11] = _f_4;
+    e.mem[_nd_6 + 12] = _f_5;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
+      u64 _t_51 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_51 + 0] = term_clo(FID_IO_now, 0);
+      e.mem[_t_51 + 1] = term_clo(FID_main_c15, _nd_6);
+      e.mem[_t_51 + 2] = _x_9;
+      return term_tsk(FID_IO_bind, _t_51);
+    }
+    r0 = term_clo(FID_IO_now, 0);
+    r1 = term_clo(FID_main_c15, _nd_6);
+    r2 = _x_9;
+    WL_JMP(FID_IO_bind);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c15)
+    Term _o_73 = r0;
+    Term _o_74 = r1;
+    Term _o_75 = r2;
+    Term _o_76 = r3;
+    Term _o_77 = r4;
+    Term _o_78 = r5;
+    Term _o_79 = r6;
+    Term _o_80 = r7;
+    u32 _k_7 = r8;
+    Term _x_12 = r9;
+    Term _f_6 = r10;
+    Term _f_7 = r11;
+    u32 _f_8 = r12;
+    Term _x_11 = r13;
+    WL_OPEN
+    u64 _nd_7 = heap_alloc(e, 4);
+    e.mem[_nd_7 + 0] = _o_73;
+    e.mem[_nd_7 + 1] = _o_74;
+    e.mem[_nd_7 + 2] = _o_75;
+    e.mem[_nd_7 + 3] = _o_76;
+    e.mem[_nd_7 + 4] = _o_77;
+    e.mem[_nd_7 + 5] = _o_78;
+    e.mem[_nd_7 + 6] = _o_79;
+    e.mem[_nd_7 + 7] = _o_80;
+    e.mem[_nd_7 + 8] = _k_7;
+    e.mem[_nd_7 + 9] = _x_12;
+    e.mem[_nd_7 + 10] = _f_6;
+    e.mem[_nd_7 + 11] = _f_7;
+    e.mem[_nd_7 + 12] = _f_8;
+    e.mem[_nd_7 + 13] = _x_11;
+    r0 = term_clo(FID_main_c16, _nd_7);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c16)
+    Term _o_81 = r0;
+    Term _o_82 = r1;
+    Term _o_83 = r2;
+    Term _o_84 = r3;
+    Term _o_85 = r4;
+    Term _o_86 = r5;
+    Term _o_87 = r6;
+    Term _o_88 = r7;
+    u32 _k_8 = r8;
+    Term _x_14 = r9;
+    Term _f_9 = r10;
+    Term _f_10 = r11;
+    u32 _f_11 = r12;
+    Term _x_15 = r13;
+    Term _x_13 = r14;
+    WL_OPEN
+    u64 _nd_8 = heap_alloc(e, 0);
+    e.mem[_nd_8 + 0] = term_ctr(CID_SCon, STAT_OFF + 160);
+    u64 _nd_9 = heap_alloc(e, 4);
+    e.mem[_nd_9 + 0] = _o_81;
+    e.mem[_nd_9 + 1] = _o_82;
+    e.mem[_nd_9 + 2] = _o_83;
+    e.mem[_nd_9 + 3] = _o_84;
+    e.mem[_nd_9 + 4] = _o_85;
+    e.mem[_nd_9 + 5] = _o_86;
+    e.mem[_nd_9 + 6] = _o_87;
+    e.mem[_nd_9 + 7] = _o_88;
+    e.mem[_nd_9 + 8] = _k_8;
+    e.mem[_nd_9 + 9] = _x_14;
+    e.mem[_nd_9 + 10] = _f_9;
+    e.mem[_nd_9 + 11] = _f_10;
+    e.mem[_nd_9 + 12] = _f_11;
+    e.mem[_nd_9 + 13] = _x_15;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
+      u64 _t_50 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_50 + 0] = term_clo(FID_IO_get_env, _nd_8);
+      e.mem[_t_50 + 1] = term_clo(FID_main_c17, _nd_9);
+      e.mem[_t_50 + 2] = _x_13;
+      return term_tsk(FID_IO_bind, _t_50);
+    }
+    r0 = term_clo(FID_IO_get_env, _nd_8);
+    r1 = term_clo(FID_main_c17, _nd_9);
+    r2 = _x_13;
+    WL_JMP(FID_IO_bind);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c17)
+    Term _o_89 = r0;
+    Term _o_90 = r1;
+    Term _o_91 = r2;
+    Term _o_92 = r3;
+    Term _o_93 = r4;
+    Term _o_94 = r5;
+    Term _o_95 = r6;
+    Term _o_96 = r7;
+    u32 _k_9 = r8;
+    Term _x_17 = r9;
+    Term _f_12 = r10;
+    Term _f_13 = r11;
+    u32 _f_14 = r12;
+    Term _x_18 = r13;
+    Term _x_16 = r14;
+    WL_OPEN
+    u32 _o_97 = 0;
+    Term _o_98 = 0;
+    Term _o_99 = 0;
+    if (term_aux(_x_16) == CID_Fail) {
+      _o_97 = 0;
+      u64 _sp_1 = term_loc(_x_16);
+      Term _f_15 = e.mem[_sp_1 + 0];
+      heap_free(e, 0, _sp_1);
+      u64 _sp_2 = term_loc(_f_15);
+      Term _f_16 = e.mem[_sp_2 + 0];
+      Term _f_17 = e.mem[_sp_2 + 1];
+      heap_free(e, 1, _sp_2);
+      _o_98 = _f_16;
+      _o_99 = _f_17;
+    } else {
+      _o_97 = 1;
+      u64 _sp_3 = term_loc(_x_16);
+      Term _f_18 = e.mem[_sp_3 + 0];
+      heap_free(e, 0, _sp_3);
+      _o_98 = _f_18;
+    }
+    if (seq) {
+      WL_ROOM(16);
+      STK(0) = _o_89;
+      STK(1) = _o_90;
+      STK(2) = _o_91;
+      STK(3) = _o_92;
+      STK(4) = _o_93;
+      STK(5) = _o_94;
+      STK(6) = _o_95;
+      STK(7) = _o_96;
+      STK(8) = _k_9;
+      STK(9) = _f_12;
+      STK(10) = _f_13;
+      STK(11) = _f_14;
+      STK(12) = _o_97;
+      STK(13) = _o_98;
+      STK(14) = _o_99;
+      STK(15) = FID_main_k19;
+      WL_PUSHN(16);
+    } else {
+      u64 _t_8 = task_node(e, FID_main_k19, WL_CONT, WL_IDX, 1);
+      e.mem[_t_8 + 0] = _o_89;
+      e.mem[_t_8 + 1] = _o_90;
+      e.mem[_t_8 + 2] = _o_91;
+      e.mem[_t_8 + 3] = _o_92;
+      e.mem[_t_8 + 4] = _o_93;
+      e.mem[_t_8 + 5] = _o_94;
+      e.mem[_t_8 + 6] = _o_95;
+      e.mem[_t_8 + 7] = _o_96;
+      e.mem[_t_8 + 8] = _k_9;
+      e.mem[_t_8 + 9] = _f_12;
+      e.mem[_t_8 + 10] = _f_13;
+      e.mem[_t_8 + 11] = _f_14;
+      e.mem[_t_8 + 12] = _o_97;
+      e.mem[_t_8 + 13] = _o_98;
+      e.mem[_t_8 + 14] = _o_99;
+      WL_CONT = term_tsk(FID_main_k19, _t_8);
+      WL_IDX = 15;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_ms_since)) {
+      u64 _t_9 = task_node(e, FID_ms_since, WL_CONT, WL_IDX, 0);
+      e.mem[_t_9 + 0] = _x_17;
+      e.mem[_t_9 + 1] = _x_18;
+      return term_tsk(FID_ms_since, _t_9);
+    }
+    r0 = _x_17;
+    r1 = _x_18;
+    WL_JMP(FID_ms_since);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k19)
+    WL_POPN(15);
+    Term _o_100 = STK(0);
+    Term _o_101 = STK(1);
+    Term _o_102 = STK(2);
+    Term _o_103 = STK(3);
+    Term _o_104 = STK(4);
+    Term _o_105 = STK(5);
+    Term _o_106 = STK(6);
+    Term _o_107 = STK(7);
+    u32 _k_10 = STK(8);
+    Term _f_19 = STK(9);
+    Term _f_20 = STK(10);
+    u32 _f_21 = STK(11);
+    u32 _o_108 = STK(12);
+    Term _o_109 = STK(13);
+    Term _o_110 = STK(14);
+    Term _h_3 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(16);
+      STK(0) = _o_100;
+      STK(1) = _o_101;
+      STK(2) = _o_102;
+      STK(3) = _o_103;
+      STK(4) = _o_104;
+      STK(5) = _o_105;
+      STK(6) = _o_106;
+      STK(7) = _o_107;
+      STK(8) = _k_10;
+      STK(9) = _f_19;
+      STK(10) = _f_20;
+      STK(11) = _f_21;
+      STK(12) = _o_108;
+      STK(13) = _o_109;
+      STK(14) = _o_110;
+      STK(15) = FID_main_k21;
+      WL_PUSHN(16);
+    } else {
+      u64 _t_10 = task_node(e, FID_main_k21, WL_CONT, WL_IDX, 1);
+      e.mem[_t_10 + 0] = _o_100;
+      e.mem[_t_10 + 1] = _o_101;
+      e.mem[_t_10 + 2] = _o_102;
+      e.mem[_t_10 + 3] = _o_103;
+      e.mem[_t_10 + 4] = _o_104;
+      e.mem[_t_10 + 5] = _o_105;
+      e.mem[_t_10 + 6] = _o_106;
+      e.mem[_t_10 + 7] = _o_107;
+      e.mem[_t_10 + 8] = _k_10;
+      e.mem[_t_10 + 9] = _f_19;
+      e.mem[_t_10 + 10] = _f_20;
+      e.mem[_t_10 + 11] = _f_21;
+      e.mem[_t_10 + 12] = _o_108;
+      e.mem[_t_10 + 13] = _o_109;
+      e.mem[_t_10 + 14] = _o_110;
+      WL_CONT = term_tsk(FID_main_k21, _t_10);
+      WL_IDX = 15;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
+      u64 _t_11 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
+      e.mem[_t_11 + 0] = term_ctr(CID_SCon, STAT_OFF + 170);
+      e.mem[_t_11 + 1] = _h_3;
+      return term_tsk(FID_String_append, _t_11);
+    }
+    r0 = term_ctr(CID_SCon, STAT_OFF + 170);
+    r1 = _h_3;
+    WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k21)
+    WL_POPN(15);
+    Term _o_111 = STK(0);
+    Term _o_112 = STK(1);
+    Term _o_113 = STK(2);
+    Term _o_114 = STK(3);
+    Term _o_115 = STK(4);
+    Term _o_116 = STK(5);
+    Term _o_117 = STK(6);
+    Term _o_118 = STK(7);
+    u32 _k_11 = STK(8);
+    Term _f_22 = STK(9);
+    Term _f_23 = STK(10);
+    u32 _f_24 = STK(11);
+    u32 _o_119 = STK(12);
+    Term _o_120 = STK(13);
+    Term _o_121 = STK(14);
+    Term _h_4 = r0;
+    WL_OPEN
+    u64 _nd_10 = heap_alloc(e, 4);
+    e.mem[_nd_10 + 0] = _o_111;
+    e.mem[_nd_10 + 1] = _o_112;
+    e.mem[_nd_10 + 2] = _o_113;
+    e.mem[_nd_10 + 3] = _o_114;
+    e.mem[_nd_10 + 4] = _o_115;
+    e.mem[_nd_10 + 5] = _o_116;
+    e.mem[_nd_10 + 6] = _o_117;
+    e.mem[_nd_10 + 7] = _o_118;
+    e.mem[_nd_10 + 8] = _k_11;
+    e.mem[_nd_10 + 9] = _f_22;
+    e.mem[_nd_10 + 10] = _f_23;
+    e.mem[_nd_10 + 11] = _f_24;
+    e.mem[_nd_10 + 12] = _o_119;
+    e.mem[_nd_10 + 13] = _o_120;
+    e.mem[_nd_10 + 14] = _o_121;
+    e.mem[_nd_10 + 15] = _h_4;
+    r0 = term_clo(FID_main_c22, _nd_10);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c22)
+    Term _o_122 = r0;
+    Term _o_123 = r1;
+    Term _o_124 = r2;
+    Term _o_125 = r3;
+    Term _o_126 = r4;
+    Term _o_127 = r5;
+    Term _o_128 = r6;
+    Term _o_129 = r7;
+    u32 _k_12 = r8;
+    Term _f_25 = r9;
+    Term _f_26 = r10;
+    u32 _f_27 = r11;
+    u32 _o_130 = r12;
+    Term _o_131 = r13;
+    Term _o_132 = r14;
+    Term _h_5 = r15;
+    Term _x_19 = r16;
+    WL_OPEN
+    Term _o_133[1];
+    if (spin_is_done(e, _o_133, _o_130, _o_131, _o_132) == 0) {
       return 0;
     }
-    Term _o_50[1];
-    if (spin_lp_of(e, _o_50, (u32)_o_49[1]) == 0) {
+    Term _o_134[1];
+    if (spin_log_if(e, _o_134, (u32)_o_133[0], _h_5) == 0) {
       return 0;
     }
-    u32 _lq_0 = 6ull;
-    Term _o_51[1];
-    if (spin_lr_of(e, _o_51, _f_2) == 0) {
+    u64 _nd_11 = heap_alloc(e, 4);
+    e.mem[_nd_11 + 0] = _o_122;
+    e.mem[_nd_11 + 1] = _o_123;
+    e.mem[_nd_11 + 2] = _o_124;
+    e.mem[_nd_11 + 3] = _o_125;
+    e.mem[_nd_11 + 4] = _o_126;
+    e.mem[_nd_11 + 5] = _o_127;
+    e.mem[_nd_11 + 6] = _o_128;
+    e.mem[_nd_11 + 7] = _o_129;
+    e.mem[_nd_11 + 8] = _k_12;
+    e.mem[_nd_11 + 9] = _f_25;
+    e.mem[_nd_11 + 10] = _f_26;
+    e.mem[_nd_11 + 11] = _f_27;
+    if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
+      u64 _t_49 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_49 + 0] = _o_134[0];
+      e.mem[_t_49 + 1] = term_clo(FID_main_c23, _nd_11);
+      e.mem[_t_49 + 2] = _x_19;
+      return term_tsk(FID_IO_bind, _t_49);
+    }
+    r0 = _o_134[0];
+    r1 = term_clo(FID_main_c23, _nd_11);
+    r2 = _x_19;
+    WL_JMP(FID_IO_bind);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_c23)
+    Term _o_135 = r0;
+    Term _o_136 = r1;
+    Term _o_137 = r2;
+    Term _o_138 = r3;
+    Term _o_139 = r4;
+    Term _o_140 = r5;
+    Term _o_141 = r6;
+    Term _o_142 = r7;
+    u32 _k_13 = r8;
+    Term _f_28 = r9;
+    Term _f_29 = r10;
+    u32 _f_30 = r11;
+    Term _x_20 = r12;
+    WL_OPEN
+    term_sink(e, _o_135);
+    term_sink(e, _o_137);
+    Term _o_143[2];
+    if (spin_raws_sum(e, _o_143, _f_28, term_pak(CID_pf_fasta_RawNil, 0), 0ull) == 0) {
       return 0;
     }
-    Term _o_52[13];
-    if (spin_cfg_of(e, _o_52, _k_3, _o_47) == 0) {
+    Term _o_144[1];
+    if (spin_lp_of(e, _o_144, (u32)_o_143[1]) == 0) {
       return 0;
     }
-    Term _o_53[13];
-    if (spin_cfg_bits(e, _o_53, (u32)_o_52[0], (u32)_o_52[1], (u32)_o_52[2], (u32)_o_52[3], (u32)_o_52[4], (u32)_o_52[5], (u32)_o_52[6], (u32)_o_52[7], (u32)_o_52[8], (u32)_o_52[9], (u32)_o_52[10], (u32)_o_52[11], (u32)_o_52[12], U32_BIN((u32)_o_50[0], +, _lq_0), _lq_0) == 0) {
+    u32 _lq_0 = 7ull;
+    Term _o_145[1];
+    if (spin_lr_of(e, _o_145, _f_30) == 0) {
+      return 0;
+    }
+    Term _o_146[13];
+    if (spin_cfg_of(e, _o_146, _k_13, _o_141) == 0) {
+      return 0;
+    }
+    Term _o_147[13];
+    if (spin_cfg_bits(e, _o_147, (u32)_o_146[0], (u32)_o_146[1], (u32)_o_146[2], (u32)_o_146[3], (u32)_o_146[4], (u32)_o_146[5], (u32)_o_146[6], (u32)_o_146[7], (u32)_o_146[8], (u32)_o_146[9], (u32)_o_146[10], (u32)_o_146[11], (u32)_o_146[12], U32_BIN((u32)_o_144[0], +, _lq_0), _lq_0) == 0) {
       return 0;
     }
     if (seq) {
       WL_ROOM(27);
-      STK(0) = _o_42;
-      STK(1) = _k_3;
-      STK(2) = _f_2;
-      STK(3) = _o_45;
-      STK(4) = _o_46;
-      STK(5) = _o_47;
-      STK(6) = _o_48;
-      STK(7) = _f_1;
-      STK(8) = _o_49[0];
-      STK(9) = (u32)_o_50[0];
+      STK(0) = _o_136;
+      STK(1) = _k_13;
+      STK(2) = _f_30;
+      STK(3) = _o_139;
+      STK(4) = _o_140;
+      STK(5) = _o_141;
+      STK(6) = _o_142;
+      STK(7) = _f_29;
+      STK(8) = _o_143[0];
+      STK(9) = (u32)_o_144[0];
       STK(10) = _lq_0;
-      STK(11) = (u32)_o_51[0];
-      STK(12) = _f_2;
-      STK(13) = (u32)_o_53[0];
-      STK(14) = (u32)_o_53[1];
-      STK(15) = (u32)_o_53[2];
-      STK(16) = (u32)_o_53[3];
-      STK(17) = (u32)_o_53[4];
-      STK(18) = (u32)_o_53[5];
-      STK(19) = (u32)_o_53[6];
-      STK(20) = (u32)_o_53[7];
-      STK(21) = (u32)_o_53[8];
-      STK(22) = (u32)_o_53[9];
-      STK(23) = (u32)_o_53[10];
-      STK(24) = (u32)_o_53[11];
-      STK(25) = (u32)_o_53[12];
-      STK(26) = FID_main_k13;
+      STK(11) = (u32)_o_145[0];
+      STK(12) = _f_30;
+      STK(13) = (u32)_o_147[0];
+      STK(14) = (u32)_o_147[1];
+      STK(15) = (u32)_o_147[2];
+      STK(16) = (u32)_o_147[3];
+      STK(17) = (u32)_o_147[4];
+      STK(18) = (u32)_o_147[5];
+      STK(19) = (u32)_o_147[6];
+      STK(20) = (u32)_o_147[7];
+      STK(21) = (u32)_o_147[8];
+      STK(22) = (u32)_o_147[9];
+      STK(23) = (u32)_o_147[10];
+      STK(24) = (u32)_o_147[11];
+      STK(25) = (u32)_o_147[12];
+      STK(26) = FID_main_k25;
       WL_PUSHN(27);
     } else {
-      u64 _t_8 = task_node(e, FID_main_k13, WL_CONT, WL_IDX, 1);
-      e.mem[_t_8 + 0] = _o_42;
-      e.mem[_t_8 + 1] = _k_3;
-      e.mem[_t_8 + 2] = _f_2;
-      e.mem[_t_8 + 3] = _o_45;
-      e.mem[_t_8 + 4] = _o_46;
-      e.mem[_t_8 + 5] = _o_47;
-      e.mem[_t_8 + 6] = _o_48;
-      e.mem[_t_8 + 7] = _f_1;
-      e.mem[_t_8 + 8] = _o_49[0];
-      e.mem[_t_8 + 9] = (u32)_o_50[0];
-      e.mem[_t_8 + 10] = _lq_0;
-      e.mem[_t_8 + 11] = (u32)_o_51[0];
-      e.mem[_t_8 + 12] = _f_2;
-      e.mem[_t_8 + 13] = (u32)_o_53[0];
-      e.mem[_t_8 + 14] = (u32)_o_53[1];
-      e.mem[_t_8 + 15] = (u32)_o_53[2];
-      e.mem[_t_8 + 16] = (u32)_o_53[3];
-      e.mem[_t_8 + 17] = (u32)_o_53[4];
-      e.mem[_t_8 + 18] = (u32)_o_53[5];
-      e.mem[_t_8 + 19] = (u32)_o_53[6];
-      e.mem[_t_8 + 20] = (u32)_o_53[7];
-      e.mem[_t_8 + 21] = (u32)_o_53[8];
-      e.mem[_t_8 + 22] = (u32)_o_53[9];
-      e.mem[_t_8 + 23] = (u32)_o_53[10];
-      e.mem[_t_8 + 24] = (u32)_o_53[11];
-      e.mem[_t_8 + 25] = (u32)_o_53[12];
-      WL_CONT = term_tsk(FID_main_k13, _t_8);
+      u64 _t_12 = task_node(e, FID_main_k25, WL_CONT, WL_IDX, 1);
+      e.mem[_t_12 + 0] = _o_136;
+      e.mem[_t_12 + 1] = _k_13;
+      e.mem[_t_12 + 2] = _f_30;
+      e.mem[_t_12 + 3] = _o_139;
+      e.mem[_t_12 + 4] = _o_140;
+      e.mem[_t_12 + 5] = _o_141;
+      e.mem[_t_12 + 6] = _o_142;
+      e.mem[_t_12 + 7] = _f_29;
+      e.mem[_t_12 + 8] = _o_143[0];
+      e.mem[_t_12 + 9] = (u32)_o_144[0];
+      e.mem[_t_12 + 10] = _lq_0;
+      e.mem[_t_12 + 11] = (u32)_o_145[0];
+      e.mem[_t_12 + 12] = _f_30;
+      e.mem[_t_12 + 13] = (u32)_o_147[0];
+      e.mem[_t_12 + 14] = (u32)_o_147[1];
+      e.mem[_t_12 + 15] = (u32)_o_147[2];
+      e.mem[_t_12 + 16] = (u32)_o_147[3];
+      e.mem[_t_12 + 17] = (u32)_o_147[4];
+      e.mem[_t_12 + 18] = (u32)_o_147[5];
+      e.mem[_t_12 + 19] = (u32)_o_147[6];
+      e.mem[_t_12 + 20] = (u32)_o_147[7];
+      e.mem[_t_12 + 21] = (u32)_o_147[8];
+      e.mem[_t_12 + 22] = (u32)_o_147[9];
+      e.mem[_t_12 + 23] = (u32)_o_147[10];
+      e.mem[_t_12 + 24] = (u32)_o_147[11];
+      e.mem[_t_12 + 25] = (u32)_o_147[12];
+      WL_CONT = term_tsk(FID_main_k25, _t_12);
       WL_IDX = 26;
     }
     if (!DEVICE && !seq && fid_nofk(FID_u32_or)) {
-      u64 _t_9 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
-      e.mem[_t_9 + 0] = _o_44;
-      e.mem[_t_9 + 1] = 20ull;
-      return term_tsk(FID_u32_or, _t_9);
+      u64 _t_13 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
+      e.mem[_t_13 + 0] = _o_138;
+      e.mem[_t_13 + 1] = 20ull;
+      return term_tsk(FID_u32_or, _t_13);
     }
-    r0 = _o_44;
+    r0 = _o_138;
     r1 = 20ull;
     WL_JMP(FID_u32_or);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_k13)
+  WL_CASE(FID_main_k25)
     WL_POPN(26);
-    Term _o_54 = STK(0);
-    u32 _k_4 = STK(1);
-    u32 _f_3 = STK(2);
-    Term _o_55 = STK(3);
-    Term _o_56 = STK(4);
-    Term _o_57 = STK(5);
-    Term _o_58 = STK(6);
-    Term _f_4 = STK(7);
-    Term _o_59 = STK(8);
-    u32 _o_60 = STK(9);
+    Term _o_148 = STK(0);
+    u32 _k_14 = STK(1);
+    u32 _f_31 = STK(2);
+    Term _o_149 = STK(3);
+    Term _o_150 = STK(4);
+    Term _o_151 = STK(5);
+    Term _o_152 = STK(6);
+    Term _f_32 = STK(7);
+    Term _o_153 = STK(8);
+    u32 _o_154 = STK(9);
     u32 _lq_1 = STK(10);
-    u32 _o_61 = STK(11);
-    u32 _f_5 = STK(12);
-    u32 _o_62 = STK(13);
-    u32 _o_63 = STK(14);
-    u32 _o_64 = STK(15);
-    u32 _o_65 = STK(16);
-    u32 _o_66 = STK(17);
-    u32 _o_67 = STK(18);
-    u32 _o_68 = STK(19);
-    u32 _o_69 = STK(20);
-    u32 _o_70 = STK(21);
-    u32 _o_71 = STK(22);
-    u32 _o_72 = STK(23);
-    u32 _o_73 = STK(24);
-    u32 _o_74 = STK(25);
-    u32 _h_3 = r0;
+    u32 _o_155 = STK(11);
+    u32 _f_33 = STK(12);
+    u32 _o_156 = STK(13);
+    u32 _o_157 = STK(14);
+    u32 _o_158 = STK(15);
+    u32 _o_159 = STK(16);
+    u32 _o_160 = STK(17);
+    u32 _o_161 = STK(18);
+    u32 _o_162 = STK(19);
+    u32 _o_163 = STK(20);
+    u32 _o_164 = STK(21);
+    u32 _o_165 = STK(22);
+    u32 _o_166 = STK(23);
+    u32 _o_167 = STK(24);
+    u32 _o_168 = STK(25);
+    u32 _h_6 = r0;
     WL_OPEN
     if (seq) {
       WL_ROOM(27);
-      STK(0) = _o_54;
-      STK(1) = _k_4;
-      STK(2) = _f_3;
-      STK(3) = _o_55;
-      STK(4) = _o_56;
-      STK(5) = _o_57;
-      STK(6) = _f_4;
-      STK(7) = _o_59;
-      STK(8) = _o_60;
+      STK(0) = _o_148;
+      STK(1) = _k_14;
+      STK(2) = _f_31;
+      STK(3) = _o_149;
+      STK(4) = _o_150;
+      STK(5) = _o_151;
+      STK(6) = _f_32;
+      STK(7) = _o_153;
+      STK(8) = _o_154;
       STK(9) = _lq_1;
-      STK(10) = _o_61;
-      STK(11) = _f_5;
-      STK(12) = _o_62;
-      STK(13) = _o_63;
-      STK(14) = _o_64;
-      STK(15) = _o_65;
-      STK(16) = _o_66;
-      STK(17) = _o_67;
-      STK(18) = _o_68;
-      STK(19) = _o_69;
-      STK(20) = _o_70;
-      STK(21) = _o_71;
-      STK(22) = _o_72;
-      STK(23) = _o_73;
-      STK(24) = _o_74;
-      STK(25) = _h_3;
-      STK(26) = FID_main_k15;
+      STK(10) = _o_155;
+      STK(11) = _f_33;
+      STK(12) = _o_156;
+      STK(13) = _o_157;
+      STK(14) = _o_158;
+      STK(15) = _o_159;
+      STK(16) = _o_160;
+      STK(17) = _o_161;
+      STK(18) = _o_162;
+      STK(19) = _o_163;
+      STK(20) = _o_164;
+      STK(21) = _o_165;
+      STK(22) = _o_166;
+      STK(23) = _o_167;
+      STK(24) = _o_168;
+      STK(25) = _h_6;
+      STK(26) = FID_main_k27;
       WL_PUSHN(27);
     } else {
-      u64 _t_10 = task_node(e, FID_main_k15, WL_CONT, WL_IDX, 1);
-      e.mem[_t_10 + 0] = _o_54;
-      e.mem[_t_10 + 1] = _k_4;
-      e.mem[_t_10 + 2] = _f_3;
-      e.mem[_t_10 + 3] = _o_55;
-      e.mem[_t_10 + 4] = _o_56;
-      e.mem[_t_10 + 5] = _o_57;
-      e.mem[_t_10 + 6] = _f_4;
-      e.mem[_t_10 + 7] = _o_59;
-      e.mem[_t_10 + 8] = _o_60;
-      e.mem[_t_10 + 9] = _lq_1;
-      e.mem[_t_10 + 10] = _o_61;
-      e.mem[_t_10 + 11] = _f_5;
-      e.mem[_t_10 + 12] = _o_62;
-      e.mem[_t_10 + 13] = _o_63;
-      e.mem[_t_10 + 14] = _o_64;
-      e.mem[_t_10 + 15] = _o_65;
-      e.mem[_t_10 + 16] = _o_66;
-      e.mem[_t_10 + 17] = _o_67;
-      e.mem[_t_10 + 18] = _o_68;
-      e.mem[_t_10 + 19] = _o_69;
-      e.mem[_t_10 + 20] = _o_70;
-      e.mem[_t_10 + 21] = _o_71;
-      e.mem[_t_10 + 22] = _o_72;
-      e.mem[_t_10 + 23] = _o_73;
-      e.mem[_t_10 + 24] = _o_74;
-      e.mem[_t_10 + 25] = _h_3;
-      WL_CONT = term_tsk(FID_main_k15, _t_10);
+      u64 _t_14 = task_node(e, FID_main_k27, WL_CONT, WL_IDX, 1);
+      e.mem[_t_14 + 0] = _o_148;
+      e.mem[_t_14 + 1] = _k_14;
+      e.mem[_t_14 + 2] = _f_31;
+      e.mem[_t_14 + 3] = _o_149;
+      e.mem[_t_14 + 4] = _o_150;
+      e.mem[_t_14 + 5] = _o_151;
+      e.mem[_t_14 + 6] = _f_32;
+      e.mem[_t_14 + 7] = _o_153;
+      e.mem[_t_14 + 8] = _o_154;
+      e.mem[_t_14 + 9] = _lq_1;
+      e.mem[_t_14 + 10] = _o_155;
+      e.mem[_t_14 + 11] = _f_33;
+      e.mem[_t_14 + 12] = _o_156;
+      e.mem[_t_14 + 13] = _o_157;
+      e.mem[_t_14 + 14] = _o_158;
+      e.mem[_t_14 + 15] = _o_159;
+      e.mem[_t_14 + 16] = _o_160;
+      e.mem[_t_14 + 17] = _o_161;
+      e.mem[_t_14 + 18] = _o_162;
+      e.mem[_t_14 + 19] = _o_163;
+      e.mem[_t_14 + 20] = _o_164;
+      e.mem[_t_14 + 21] = _o_165;
+      e.mem[_t_14 + 22] = _o_166;
+      e.mem[_t_14 + 23] = _o_167;
+      e.mem[_t_14 + 24] = _o_168;
+      e.mem[_t_14 + 25] = _h_6;
+      WL_CONT = term_tsk(FID_main_k27, _t_14);
       WL_IDX = 26;
     }
     if (!DEVICE && !seq && fid_nofk(FID_u32_or)) {
-      u64 _t_11 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
-      e.mem[_t_11 + 0] = _o_58;
-      e.mem[_t_11 + 1] = 0ull;
-      return term_tsk(FID_u32_or, _t_11);
+      u64 _t_15 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
+      e.mem[_t_15 + 0] = _o_152;
+      e.mem[_t_15 + 1] = 0ull;
+      return term_tsk(FID_u32_or, _t_15);
     }
-    r0 = _o_58;
+    r0 = _o_152;
     r1 = 0ull;
     WL_JMP(FID_u32_or);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k15)
-    WL_POPN(26);
-    Term _o_75 = STK(0);
-    u32 _k_5 = STK(1);
-    u32 _f_6 = STK(2);
-    Term _o_76 = STK(3);
-    Term _o_77 = STK(4);
-    Term _o_78 = STK(5);
-    Term _f_7 = STK(6);
-    Term _o_79 = STK(7);
-    u32 _o_80 = STK(8);
-    u32 _lq_2 = STK(9);
-    u32 _o_81 = STK(10);
-    u32 _f_8 = STK(11);
-    u32 _o_82 = STK(12);
-    u32 _o_83 = STK(13);
-    u32 _o_84 = STK(14);
-    u32 _o_85 = STK(15);
-    u32 _o_86 = STK(16);
-    u32 _o_87 = STK(17);
-    u32 _o_88 = STK(18);
-    u32 _o_89 = STK(19);
-    u32 _o_90 = STK(20);
-    u32 _o_91 = STK(21);
-    u32 _o_92 = STK(22);
-    u32 _o_93 = STK(23);
-    u32 _o_94 = STK(24);
-    u32 _h_5 = STK(25);
-    u32 _h_4 = r0;
-    WL_OPEN
-    Term _o_95[5];
-    if (spin_pf_num_dec_parse(e, _o_95, _o_76) == 0) {
-      return 0;
-    }
-    term_sink(e, _o_76);
-    Term _o_96[4];
-    if (spin_pf_num_dec_value(e, _o_96, (u32)_o_95[0], _o_95[1], (u32)_o_95[2], (u32)_o_95[3], (u32)_o_95[4]) == 0) {
-      return 0;
-    }
-    Term _o_97[3];
-    if (spin_pf_num_thr_of(e, _o_97, (u32)_o_96[0], (u32)_o_96[1], (u32)_o_96[2], (u32)_o_96[3]) == 0) {
-      return 0;
-    }
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_75;
-      STK(1) = _k_5;
-      STK(2) = _f_6;
-      STK(3) = _o_78;
-      STK(4) = _f_7;
-      STK(5) = _o_79;
-      STK(6) = _o_80;
-      STK(7) = _lq_2;
-      STK(8) = _o_81;
-      STK(9) = _f_8;
-      STK(10) = _o_82;
-      STK(11) = _o_83;
-      STK(12) = _o_84;
-      STK(13) = _o_85;
-      STK(14) = _o_86;
-      STK(15) = _o_87;
-      STK(16) = _o_88;
-      STK(17) = _o_89;
-      STK(18) = _o_90;
-      STK(19) = _o_91;
-      STK(20) = _o_92;
-      STK(21) = _o_93;
-      STK(22) = _o_94;
-      STK(23) = _h_5;
-      STK(24) = _k_5;
-      STK(25) = (u32)_o_97[0];
-      STK(26) = (u32)_o_97[1];
-      STK(27) = (u32)_o_97[2];
-      STK(28) = _h_4;
-      STK(29) = FID_main_k17;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_12 = task_node(e, FID_main_k17, WL_CONT, WL_IDX, 1);
-      e.mem[_t_12 + 0] = _o_75;
-      e.mem[_t_12 + 1] = _k_5;
-      e.mem[_t_12 + 2] = _f_6;
-      e.mem[_t_12 + 3] = _o_78;
-      e.mem[_t_12 + 4] = _f_7;
-      e.mem[_t_12 + 5] = _o_79;
-      e.mem[_t_12 + 6] = _o_80;
-      e.mem[_t_12 + 7] = _lq_2;
-      e.mem[_t_12 + 8] = _o_81;
-      e.mem[_t_12 + 9] = _f_8;
-      e.mem[_t_12 + 10] = _o_82;
-      e.mem[_t_12 + 11] = _o_83;
-      e.mem[_t_12 + 12] = _o_84;
-      e.mem[_t_12 + 13] = _o_85;
-      e.mem[_t_12 + 14] = _o_86;
-      e.mem[_t_12 + 15] = _o_87;
-      e.mem[_t_12 + 16] = _o_88;
-      e.mem[_t_12 + 17] = _o_89;
-      e.mem[_t_12 + 18] = _o_90;
-      e.mem[_t_12 + 19] = _o_91;
-      e.mem[_t_12 + 20] = _o_92;
-      e.mem[_t_12 + 21] = _o_93;
-      e.mem[_t_12 + 22] = _o_94;
-      e.mem[_t_12 + 23] = _h_5;
-      e.mem[_t_12 + 24] = _k_5;
-      e.mem[_t_12 + 25] = (u32)_o_97[0];
-      e.mem[_t_12 + 26] = (u32)_o_97[1];
-      e.mem[_t_12 + 27] = (u32)_o_97[2];
-      e.mem[_t_12 + 28] = _h_4;
-      WL_CONT = term_tsk(FID_main_k17, _t_12);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_u32_or)) {
-      u64 _t_13 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
-      e.mem[_t_13 + 0] = _o_77;
-      e.mem[_t_13 + 1] = 0ull;
-      return term_tsk(FID_u32_or, _t_13);
-    }
-    r0 = _o_77;
-    r1 = 0ull;
-    WL_JMP(FID_u32_or);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k17)
-    WL_POPN(29);
-    Term _o_98 = STK(0);
-    u32 _k_6 = STK(1);
-    u32 _f_9 = STK(2);
-    Term _o_99 = STK(3);
-    Term _f_10 = STK(4);
-    Term _o_100 = STK(5);
-    u32 _o_101 = STK(6);
-    u32 _lq_3 = STK(7);
-    u32 _o_102 = STK(8);
-    u32 _f_11 = STK(9);
-    u32 _o_103 = STK(10);
-    u32 _o_104 = STK(11);
-    u32 _o_105 = STK(12);
-    u32 _o_106 = STK(13);
-    u32 _o_107 = STK(14);
-    u32 _o_108 = STK(15);
-    u32 _o_109 = STK(16);
-    u32 _o_110 = STK(17);
-    u32 _o_111 = STK(18);
-    u32 _o_112 = STK(19);
-    u32 _o_113 = STK(20);
-    u32 _o_114 = STK(21);
-    u32 _o_115 = STK(22);
-    u32 _h_6 = STK(23);
-    u32 _k_7 = STK(24);
-    u32 _o_116 = STK(25);
-    u32 _o_117 = STK(26);
-    u32 _o_118 = STK(27);
-    u32 _h_7 = STK(28);
-    u32 _bs_0 = r0;
-    WL_OPEN
-    Term _o_119[1];
-    if (spin_U32_max(e, _o_119, _f_9, 1ull) == 0) {
-      return 0;
-    }
-    Term _o_120[1];
-    if (spin_pf_core_sel(e, _o_120, U32_BIN(_bs_0, ==, 0ull), (u32)_o_119[0], _bs_0) == 0) {
-      return 0;
-    }
-    Term _a_0 = U32_BIN(_f_9, +, (u32)_o_120[0]);
-    Term _a_1 = U32_BIN(_a_0, -, 1ull);
-    u32 _nb_0 = ((u32)((u32)_o_120[0]) == 0 ? 0 : (u64)U32_QUO((u32)(_a_1), (u32)((u32)_o_120[0])));
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_98;
-      STK(1) = _k_6;
-      STK(2) = _o_99;
-      STK(3) = _f_10;
-      STK(4) = _o_101;
-      STK(5) = _lq_3;
-      STK(6) = _o_102;
-      STK(7) = _f_11;
-      STK(8) = _o_103;
-      STK(9) = _o_104;
-      STK(10) = _o_105;
-      STK(11) = _o_106;
-      STK(12) = _o_107;
-      STK(13) = _o_108;
-      STK(14) = _o_109;
-      STK(15) = _o_110;
-      STK(16) = _o_111;
-      STK(17) = _o_112;
-      STK(18) = _o_113;
-      STK(19) = _o_114;
-      STK(20) = _o_115;
-      STK(21) = _h_6;
-      STK(22) = _k_7;
-      STK(23) = _o_116;
-      STK(24) = _o_117;
-      STK(25) = _o_118;
-      STK(26) = _h_7;
-      STK(27) = (u32)_o_120[0];
-      STK(28) = _nb_0;
-      STK(29) = FID_main_k19;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_14 = task_node(e, FID_main_k19, WL_CONT, WL_IDX, 1);
-      e.mem[_t_14 + 0] = _o_98;
-      e.mem[_t_14 + 1] = _k_6;
-      e.mem[_t_14 + 2] = _o_99;
-      e.mem[_t_14 + 3] = _f_10;
-      e.mem[_t_14 + 4] = _o_101;
-      e.mem[_t_14 + 5] = _lq_3;
-      e.mem[_t_14 + 6] = _o_102;
-      e.mem[_t_14 + 7] = _f_11;
-      e.mem[_t_14 + 8] = _o_103;
-      e.mem[_t_14 + 9] = _o_104;
-      e.mem[_t_14 + 10] = _o_105;
-      e.mem[_t_14 + 11] = _o_106;
-      e.mem[_t_14 + 12] = _o_107;
-      e.mem[_t_14 + 13] = _o_108;
-      e.mem[_t_14 + 14] = _o_109;
-      e.mem[_t_14 + 15] = _o_110;
-      e.mem[_t_14 + 16] = _o_111;
-      e.mem[_t_14 + 17] = _o_112;
-      e.mem[_t_14 + 18] = _o_113;
-      e.mem[_t_14 + 19] = _o_114;
-      e.mem[_t_14 + 20] = _o_115;
-      e.mem[_t_14 + 21] = _h_6;
-      e.mem[_t_14 + 22] = _k_7;
-      e.mem[_t_14 + 23] = _o_116;
-      e.mem[_t_14 + 24] = _o_117;
-      e.mem[_t_14 + 25] = _o_118;
-      e.mem[_t_14 + 26] = _h_7;
-      e.mem[_t_14 + 27] = (u32)_o_120[0];
-      e.mem[_t_14 + 28] = _nb_0;
-      WL_CONT = term_tsk(FID_main_k19, _t_14);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_tree_of)) {
-      u64 _t_15 = task_node(e, FID_tree_of, WL_CONT, WL_IDX, 0);
-      e.mem[_t_15 + 0] = _f_9;
-      e.mem[_t_15 + 1] = _o_100;
-      return term_tsk(FID_tree_of, _t_15);
-    }
-    r0 = _f_9;
-    r1 = _o_100;
-    WL_JMP(FID_tree_of);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k19)
-    WL_POPN(29);
-    Term _o_121 = STK(0);
-    u32 _k_8 = STK(1);
-    Term _o_122 = STK(2);
-    Term _f_12 = STK(3);
-    u32 _o_123 = STK(4);
-    u32 _lq_4 = STK(5);
-    u32 _o_124 = STK(6);
-    u32 _f_13 = STK(7);
-    u32 _o_125 = STK(8);
-    u32 _o_126 = STK(9);
-    u32 _o_127 = STK(10);
-    u32 _o_128 = STK(11);
-    u32 _o_129 = STK(12);
-    u32 _o_130 = STK(13);
-    u32 _o_131 = STK(14);
-    u32 _o_132 = STK(15);
-    u32 _o_133 = STK(16);
-    u32 _o_134 = STK(17);
-    u32 _o_135 = STK(18);
-    u32 _o_136 = STK(19);
-    u32 _o_137 = STK(20);
-    u32 _h_9 = STK(21);
-    u32 _k_9 = STK(22);
-    u32 _o_138 = STK(23);
-    u32 _o_139 = STK(24);
-    u32 _o_140 = STK(25);
-    u32 _h_10 = STK(26);
-    u32 _o_141 = STK(27);
-    u32 _nb_1 = STK(28);
-    Term _h_8 = r0;
-    WL_OPEN
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_121;
-      STK(1) = _k_8;
-      STK(2) = _o_122;
-      STK(3) = _f_12;
-      STK(4) = _o_123;
-      STK(5) = _lq_4;
-      STK(6) = _o_124;
-      STK(7) = _f_13;
-      STK(8) = _o_125;
-      STK(9) = _o_126;
-      STK(10) = _o_127;
-      STK(11) = _o_128;
-      STK(12) = _o_129;
-      STK(13) = _o_130;
-      STK(14) = _o_131;
-      STK(15) = _o_132;
-      STK(16) = _o_133;
-      STK(17) = _o_134;
-      STK(18) = _o_135;
-      STK(19) = _o_136;
-      STK(20) = _o_137;
-      STK(21) = _h_9;
-      STK(22) = _k_9;
-      STK(23) = _o_138;
-      STK(24) = _o_139;
-      STK(25) = _o_140;
-      STK(26) = _h_10;
-      STK(27) = _o_141;
-      STK(28) = _nb_1;
-      STK(29) = FID_main_k21;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_16 = task_node(e, FID_main_k21, WL_CONT, WL_IDX, 1);
-      e.mem[_t_16 + 0] = _o_121;
-      e.mem[_t_16 + 1] = _k_8;
-      e.mem[_t_16 + 2] = _o_122;
-      e.mem[_t_16 + 3] = _f_12;
-      e.mem[_t_16 + 4] = _o_123;
-      e.mem[_t_16 + 5] = _lq_4;
-      e.mem[_t_16 + 6] = _o_124;
-      e.mem[_t_16 + 7] = _f_13;
-      e.mem[_t_16 + 8] = _o_125;
-      e.mem[_t_16 + 9] = _o_126;
-      e.mem[_t_16 + 10] = _o_127;
-      e.mem[_t_16 + 11] = _o_128;
-      e.mem[_t_16 + 12] = _o_129;
-      e.mem[_t_16 + 13] = _o_130;
-      e.mem[_t_16 + 14] = _o_131;
-      e.mem[_t_16 + 15] = _o_132;
-      e.mem[_t_16 + 16] = _o_133;
-      e.mem[_t_16 + 17] = _o_134;
-      e.mem[_t_16 + 18] = _o_135;
-      e.mem[_t_16 + 19] = _o_136;
-      e.mem[_t_16 + 20] = _o_137;
-      e.mem[_t_16 + 21] = _h_9;
-      e.mem[_t_16 + 22] = _k_9;
-      e.mem[_t_16 + 23] = _o_138;
-      e.mem[_t_16 + 24] = _o_139;
-      e.mem[_t_16 + 25] = _o_140;
-      e.mem[_t_16 + 26] = _h_10;
-      e.mem[_t_16 + 27] = _o_141;
-      e.mem[_t_16 + 28] = _nb_1;
-      WL_CONT = term_tsk(FID_main_k21, _t_16);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_pf_core_count_pass)) {
-      u64 _t_17 = task_node(e, FID_pf_core_count_pass, WL_CONT, WL_IDX, 0);
-      e.mem[_t_17 + 0] = _h_8;
-      e.mem[_t_17 + 1] = _o_125;
-      e.mem[_t_17 + 2] = _o_126;
-      e.mem[_t_17 + 3] = _o_127;
-      e.mem[_t_17 + 4] = _o_128;
-      e.mem[_t_17 + 5] = _o_129;
-      e.mem[_t_17 + 6] = _o_130;
-      e.mem[_t_17 + 7] = _o_131;
-      e.mem[_t_17 + 8] = _o_132;
-      e.mem[_t_17 + 9] = _o_133;
-      e.mem[_t_17 + 10] = _o_134;
-      e.mem[_t_17 + 11] = _o_135;
-      e.mem[_t_17 + 12] = _o_136;
-      e.mem[_t_17 + 13] = _o_137;
-      e.mem[_t_17 + 14] = _o_123;
-      e.mem[_t_17 + 15] = _lq_4;
-      e.mem[_t_17 + 16] = _o_124;
-      e.mem[_t_17 + 17] = _f_13;
-      return term_tsk(FID_pf_core_count_pass, _t_17);
-    }
-    r0 = _h_8;
-    r1 = _o_125;
-    r2 = _o_126;
-    r3 = _o_127;
-    r4 = _o_128;
-    r5 = _o_129;
-    r6 = _o_130;
-    r7 = _o_131;
-    r8 = _o_132;
-    r9 = _o_133;
-    r10 = _o_134;
-    r11 = _o_135;
-    r12 = _o_136;
-    r13 = _o_137;
-    r14 = _o_123;
-    r15 = _lq_4;
-    r16 = _o_124;
-    r17 = _f_13;
-    WL_JMP(FID_pf_core_count_pass);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k21)
-    WL_POPN(29);
-    Term _o_142 = STK(0);
-    u32 _k_10 = STK(1);
-    Term _o_143 = STK(2);
-    Term _f_14 = STK(3);
-    u32 _o_144 = STK(4);
-    u32 _lq_5 = STK(5);
-    u32 _o_145 = STK(6);
-    u32 _f_15 = STK(7);
-    u32 _o_146 = STK(8);
-    u32 _o_147 = STK(9);
-    u32 _o_148 = STK(10);
-    u32 _o_149 = STK(11);
-    u32 _o_150 = STK(12);
-    u32 _o_151 = STK(13);
-    u32 _o_152 = STK(14);
-    u32 _o_153 = STK(15);
-    u32 _o_154 = STK(16);
-    u32 _o_155 = STK(17);
-    u32 _o_156 = STK(18);
-    u32 _o_157 = STK(19);
-    u32 _o_158 = STK(20);
-    u32 _h_12 = STK(21);
-    u32 _k_11 = STK(22);
-    u32 _o_159 = STK(23);
-    u32 _o_160 = STK(24);
-    u32 _o_161 = STK(25);
-    u32 _h_13 = STK(26);
-    u32 _o_162 = STK(27);
-    u32 _nb_2 = STK(28);
-    Term _h_11 = r0;
-    WL_OPEN
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_142;
-      STK(1) = _o_143;
-      STK(2) = _f_14;
-      STK(3) = _o_146;
-      STK(4) = _o_147;
-      STK(5) = _o_148;
-      STK(6) = _o_149;
-      STK(7) = _o_150;
-      STK(8) = _o_151;
-      STK(9) = _o_152;
-      STK(10) = _o_153;
-      STK(11) = _o_154;
-      STK(12) = _o_155;
-      STK(13) = _o_156;
-      STK(14) = _o_157;
-      STK(15) = _o_158;
-      STK(16) = _o_144;
-      STK(17) = _lq_5;
-      STK(18) = _o_145;
-      STK(19) = _f_15;
-      STK(20) = _h_12;
-      STK(21) = _k_11;
-      STK(22) = _o_159;
-      STK(23) = _o_160;
-      STK(24) = _o_161;
-      STK(25) = _h_13;
-      STK(26) = _o_162;
-      STK(27) = _nb_2;
-      STK(28) = _h_11;
-      STK(29) = FID_main_k23;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_18 = task_node(e, FID_main_k23, WL_CONT, WL_IDX, 1);
-      e.mem[_t_18 + 0] = _o_142;
-      e.mem[_t_18 + 1] = _o_143;
-      e.mem[_t_18 + 2] = _f_14;
-      e.mem[_t_18 + 3] = _o_146;
-      e.mem[_t_18 + 4] = _o_147;
-      e.mem[_t_18 + 5] = _o_148;
-      e.mem[_t_18 + 6] = _o_149;
-      e.mem[_t_18 + 7] = _o_150;
-      e.mem[_t_18 + 8] = _o_151;
-      e.mem[_t_18 + 9] = _o_152;
-      e.mem[_t_18 + 10] = _o_153;
-      e.mem[_t_18 + 11] = _o_154;
-      e.mem[_t_18 + 12] = _o_155;
-      e.mem[_t_18 + 13] = _o_156;
-      e.mem[_t_18 + 14] = _o_157;
-      e.mem[_t_18 + 15] = _o_158;
-      e.mem[_t_18 + 16] = _o_144;
-      e.mem[_t_18 + 17] = _lq_5;
-      e.mem[_t_18 + 18] = _o_145;
-      e.mem[_t_18 + 19] = _f_15;
-      e.mem[_t_18 + 20] = _h_12;
-      e.mem[_t_18 + 21] = _k_11;
-      e.mem[_t_18 + 22] = _o_159;
-      e.mem[_t_18 + 23] = _o_160;
-      e.mem[_t_18 + 24] = _o_161;
-      e.mem[_t_18 + 25] = _h_13;
-      e.mem[_t_18 + 26] = _o_162;
-      e.mem[_t_18 + 27] = _nb_2;
-      e.mem[_t_18 + 28] = _h_11;
-      WL_CONT = term_tsk(FID_main_k23, _t_18);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_U32_show)) {
-      u64 _t_19 = task_node(e, FID_U32_show, WL_CONT, WL_IDX, 0);
-      e.mem[_t_19 + 0] = _k_10;
-      return term_tsk(FID_U32_show, _t_19);
-    }
-    r0 = _k_10;
-    WL_JMP(FID_U32_show);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k23)
-    WL_POPN(29);
-    Term _o_163 = STK(0);
-    Term _o_164 = STK(1);
-    Term _f_16 = STK(2);
-    u32 _o_165 = STK(3);
-    u32 _o_166 = STK(4);
-    u32 _o_167 = STK(5);
-    u32 _o_168 = STK(6);
-    u32 _o_169 = STK(7);
-    u32 _o_170 = STK(8);
-    u32 _o_171 = STK(9);
-    u32 _o_172 = STK(10);
-    u32 _o_173 = STK(11);
-    u32 _o_174 = STK(12);
-    u32 _o_175 = STK(13);
-    u32 _o_176 = STK(14);
-    u32 _o_177 = STK(15);
-    u32 _o_178 = STK(16);
-    u32 _lq_6 = STK(17);
-    u32 _o_179 = STK(18);
-    u32 _f_17 = STK(19);
-    u32 _h_15 = STK(20);
-    u32 _k_12 = STK(21);
-    u32 _o_180 = STK(22);
-    u32 _o_181 = STK(23);
-    u32 _o_182 = STK(24);
-    u32 _h_16 = STK(25);
-    u32 _o_183 = STK(26);
-    u32 _nb_3 = STK(27);
-    Term _h_17 = STK(28);
-    Term _h_14 = r0;
-    WL_OPEN
-    Term _o_184[5];
-    if (spin_pf_num_dec_parse(e, _o_184, _o_164) == 0) {
-      return 0;
-    }
-    term_sink(e, _o_164);
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_163;
-      STK(1) = _f_16;
-      STK(2) = _o_165;
-      STK(3) = _o_166;
-      STK(4) = _o_167;
-      STK(5) = _o_168;
-      STK(6) = _o_169;
-      STK(7) = _o_170;
-      STK(8) = _o_171;
-      STK(9) = _o_172;
-      STK(10) = _o_173;
-      STK(11) = _o_174;
-      STK(12) = _o_175;
-      STK(13) = _o_176;
-      STK(14) = _o_177;
-      STK(15) = _o_178;
-      STK(16) = _lq_6;
-      STK(17) = _o_179;
-      STK(18) = _f_17;
-      STK(19) = _h_15;
-      STK(20) = _k_12;
-      STK(21) = _o_180;
-      STK(22) = _o_181;
-      STK(23) = _o_182;
-      STK(24) = _h_16;
-      STK(25) = _o_183;
-      STK(26) = _nb_3;
-      STK(27) = _h_17;
-      STK(28) = _h_14;
-      STK(29) = FID_main_k25;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_20 = task_node(e, FID_main_k25, WL_CONT, WL_IDX, 1);
-      e.mem[_t_20 + 0] = _o_163;
-      e.mem[_t_20 + 1] = _f_16;
-      e.mem[_t_20 + 2] = _o_165;
-      e.mem[_t_20 + 3] = _o_166;
-      e.mem[_t_20 + 4] = _o_167;
-      e.mem[_t_20 + 5] = _o_168;
-      e.mem[_t_20 + 6] = _o_169;
-      e.mem[_t_20 + 7] = _o_170;
-      e.mem[_t_20 + 8] = _o_171;
-      e.mem[_t_20 + 9] = _o_172;
-      e.mem[_t_20 + 10] = _o_173;
-      e.mem[_t_20 + 11] = _o_174;
-      e.mem[_t_20 + 12] = _o_175;
-      e.mem[_t_20 + 13] = _o_176;
-      e.mem[_t_20 + 14] = _o_177;
-      e.mem[_t_20 + 15] = _o_178;
-      e.mem[_t_20 + 16] = _lq_6;
-      e.mem[_t_20 + 17] = _o_179;
-      e.mem[_t_20 + 18] = _f_17;
-      e.mem[_t_20 + 19] = _h_15;
-      e.mem[_t_20 + 20] = _k_12;
-      e.mem[_t_20 + 21] = _o_180;
-      e.mem[_t_20 + 22] = _o_181;
-      e.mem[_t_20 + 23] = _o_182;
-      e.mem[_t_20 + 24] = _h_16;
-      e.mem[_t_20 + 25] = _o_183;
-      e.mem[_t_20 + 26] = _nb_3;
-      e.mem[_t_20 + 27] = _h_17;
-      e.mem[_t_20 + 28] = _h_14;
-      WL_CONT = term_tsk(FID_main_k25, _t_20);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_pf_num_dec_g)) {
-      u64 _t_21 = task_node(e, FID_pf_num_dec_g, WL_CONT, WL_IDX, 0);
-      e.mem[_t_21 + 0] = (u32)_o_184[0];
-      e.mem[_t_21 + 1] = _o_184[1];
-      e.mem[_t_21 + 2] = (u32)_o_184[2];
-      e.mem[_t_21 + 3] = (u32)_o_184[3];
-      e.mem[_t_21 + 4] = (u32)_o_184[4];
-      return term_tsk(FID_pf_num_dec_g, _t_21);
-    }
-    r0 = (u32)_o_184[0];
-    r1 = _o_184[1];
-    r2 = (u32)_o_184[2];
-    r3 = (u32)_o_184[3];
-    r4 = (u32)_o_184[4];
-    WL_JMP(FID_pf_num_dec_g);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_main_k25)
-    WL_POPN(29);
-    Term _o_185 = STK(0);
-    Term _f_18 = STK(1);
-    u32 _o_186 = STK(2);
-    u32 _o_187 = STK(3);
-    u32 _o_188 = STK(4);
-    u32 _o_189 = STK(5);
-    u32 _o_190 = STK(6);
-    u32 _o_191 = STK(7);
-    u32 _o_192 = STK(8);
-    u32 _o_193 = STK(9);
-    u32 _o_194 = STK(10);
-    u32 _o_195 = STK(11);
-    u32 _o_196 = STK(12);
-    u32 _o_197 = STK(13);
-    u32 _o_198 = STK(14);
-    u32 _o_199 = STK(15);
-    u32 _lq_7 = STK(16);
-    u32 _o_200 = STK(17);
-    u32 _f_19 = STK(18);
-    u32 _h_19 = STK(19);
-    u32 _k_13 = STK(20);
-    u32 _o_201 = STK(21);
-    u32 _o_202 = STK(22);
-    u32 _o_203 = STK(23);
-    u32 _h_20 = STK(24);
-    u32 _o_204 = STK(25);
-    u32 _nb_4 = STK(26);
-    Term _h_21 = STK(27);
-    Term _h_22 = STK(28);
-    Term _h_18 = r0;
-    WL_OPEN
-    if (seq) {
-      WL_ROOM(30);
-      STK(0) = _o_185;
-      STK(1) = _f_18;
-      STK(2) = _o_186;
-      STK(3) = _o_187;
-      STK(4) = _o_188;
-      STK(5) = _o_189;
-      STK(6) = _o_190;
-      STK(7) = _o_191;
-      STK(8) = _o_192;
-      STK(9) = _o_193;
-      STK(10) = _o_194;
-      STK(11) = _o_195;
-      STK(12) = _o_196;
-      STK(13) = _o_197;
-      STK(14) = _o_198;
-      STK(15) = _o_199;
-      STK(16) = _lq_7;
-      STK(17) = _o_200;
-      STK(18) = _f_19;
-      STK(19) = _h_19;
-      STK(20) = _k_13;
-      STK(21) = _o_201;
-      STK(22) = _o_202;
-      STK(23) = _o_203;
-      STK(24) = _h_20;
-      STK(25) = _o_204;
-      STK(26) = _nb_4;
-      STK(27) = _h_21;
-      STK(28) = _h_22;
-      STK(29) = FID_main_k27;
-      WL_PUSHN(30);
-    } else {
-      u64 _t_22 = task_node(e, FID_main_k27, WL_CONT, WL_IDX, 1);
-      e.mem[_t_22 + 0] = _o_185;
-      e.mem[_t_22 + 1] = _f_18;
-      e.mem[_t_22 + 2] = _o_186;
-      e.mem[_t_22 + 3] = _o_187;
-      e.mem[_t_22 + 4] = _o_188;
-      e.mem[_t_22 + 5] = _o_189;
-      e.mem[_t_22 + 6] = _o_190;
-      e.mem[_t_22 + 7] = _o_191;
-      e.mem[_t_22 + 8] = _o_192;
-      e.mem[_t_22 + 9] = _o_193;
-      e.mem[_t_22 + 10] = _o_194;
-      e.mem[_t_22 + 11] = _o_195;
-      e.mem[_t_22 + 12] = _o_196;
-      e.mem[_t_22 + 13] = _o_197;
-      e.mem[_t_22 + 14] = _o_198;
-      e.mem[_t_22 + 15] = _o_199;
-      e.mem[_t_22 + 16] = _lq_7;
-      e.mem[_t_22 + 17] = _o_200;
-      e.mem[_t_22 + 18] = _f_19;
-      e.mem[_t_22 + 19] = _h_19;
-      e.mem[_t_22 + 20] = _k_13;
-      e.mem[_t_22 + 21] = _o_201;
-      e.mem[_t_22 + 22] = _o_202;
-      e.mem[_t_22 + 23] = _o_203;
-      e.mem[_t_22 + 24] = _h_20;
-      e.mem[_t_22 + 25] = _o_204;
-      e.mem[_t_22 + 26] = _nb_4;
-      e.mem[_t_22 + 27] = _h_21;
-      e.mem[_t_22 + 28] = _h_22;
-      WL_CONT = term_tsk(FID_main_k27, _t_22);
-      WL_IDX = 29;
-    }
-    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
-      u64 _t_23 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
-      e.mem[_t_23 + 0] = _h_18;
-      e.mem[_t_23 + 1] = term_ctr(CID_SCon, STAT_OFF + 14);
-      return term_tsk(FID_String_append, _t_23);
-    }
-    r0 = _h_18;
-    r1 = term_ctr(CID_SCon, STAT_OFF + 14);
-    WL_JMP(FID_String_append);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k27)
-    WL_POPN(29);
-    Term _o_205 = STK(0);
-    Term _f_20 = STK(1);
-    u32 _o_206 = STK(2);
-    u32 _o_207 = STK(3);
-    u32 _o_208 = STK(4);
-    u32 _o_209 = STK(5);
-    u32 _o_210 = STK(6);
-    u32 _o_211 = STK(7);
-    u32 _o_212 = STK(8);
-    u32 _o_213 = STK(9);
-    u32 _o_214 = STK(10);
-    u32 _o_215 = STK(11);
-    u32 _o_216 = STK(12);
-    u32 _o_217 = STK(13);
-    u32 _o_218 = STK(14);
-    u32 _o_219 = STK(15);
-    u32 _lq_8 = STK(16);
-    u32 _o_220 = STK(17);
-    u32 _f_21 = STK(18);
-    u32 _h_24 = STK(19);
-    u32 _k_14 = STK(20);
-    u32 _o_221 = STK(21);
-    u32 _o_222 = STK(22);
-    u32 _o_223 = STK(23);
-    u32 _h_25 = STK(24);
-    u32 _o_224 = STK(25);
-    u32 _nb_5 = STK(26);
-    Term _h_26 = STK(27);
-    Term _h_27 = STK(28);
-    Term _h_23 = r0;
+    WL_POPN(26);
+    Term _o_169 = STK(0);
+    u32 _k_15 = STK(1);
+    u32 _f_34 = STK(2);
+    Term _o_170 = STK(3);
+    Term _o_171 = STK(4);
+    Term _o_172 = STK(5);
+    Term _f_35 = STK(6);
+    Term _o_173 = STK(7);
+    u32 _o_174 = STK(8);
+    u32 _lq_2 = STK(9);
+    u32 _o_175 = STK(10);
+    u32 _f_36 = STK(11);
+    u32 _o_176 = STK(12);
+    u32 _o_177 = STK(13);
+    u32 _o_178 = STK(14);
+    u32 _o_179 = STK(15);
+    u32 _o_180 = STK(16);
+    u32 _o_181 = STK(17);
+    u32 _o_182 = STK(18);
+    u32 _o_183 = STK(19);
+    u32 _o_184 = STK(20);
+    u32 _o_185 = STK(21);
+    u32 _o_186 = STK(22);
+    u32 _o_187 = STK(23);
+    u32 _o_188 = STK(24);
+    u32 _h_8 = STK(25);
+    u32 _h_7 = r0;
     WL_OPEN
+    Term _o_189[5];
+    if (spin_pf_num_dec_parse(e, _o_189, _o_170) == 0) {
+      return 0;
+    }
+    term_sink(e, _o_170);
+    Term _o_190[4];
+    if (spin_pf_num_dec_value(e, _o_190, (u32)_o_189[0], _o_189[1], (u32)_o_189[2], (u32)_o_189[3], (u32)_o_189[4]) == 0) {
+      return 0;
+    }
+    Term _o_191[3];
+    if (spin_pf_num_thr_of(e, _o_191, (u32)_o_190[0], (u32)_o_190[1], (u32)_o_190[2], (u32)_o_190[3]) == 0) {
+      return 0;
+    }
     if (seq) {
       WL_ROOM(30);
-      STK(0) = _o_205;
-      STK(1) = _f_20;
-      STK(2) = _o_206;
-      STK(3) = _o_207;
-      STK(4) = _o_208;
-      STK(5) = _o_209;
-      STK(6) = _o_210;
-      STK(7) = _o_211;
-      STK(8) = _o_212;
-      STK(9) = _o_213;
-      STK(10) = _o_214;
-      STK(11) = _o_215;
-      STK(12) = _o_216;
-      STK(13) = _o_217;
-      STK(14) = _o_218;
-      STK(15) = _o_219;
-      STK(16) = _lq_8;
-      STK(17) = _o_220;
-      STK(18) = _f_21;
-      STK(19) = _h_24;
-      STK(20) = _k_14;
-      STK(21) = _o_221;
-      STK(22) = _o_222;
-      STK(23) = _o_223;
-      STK(24) = _h_25;
-      STK(25) = _o_224;
-      STK(26) = _nb_5;
-      STK(27) = _h_26;
-      STK(28) = _h_27;
+      STK(0) = _o_169;
+      STK(1) = _k_15;
+      STK(2) = _f_34;
+      STK(3) = _o_172;
+      STK(4) = _f_35;
+      STK(5) = _o_173;
+      STK(6) = _o_174;
+      STK(7) = _lq_2;
+      STK(8) = _o_175;
+      STK(9) = _f_36;
+      STK(10) = _o_176;
+      STK(11) = _o_177;
+      STK(12) = _o_178;
+      STK(13) = _o_179;
+      STK(14) = _o_180;
+      STK(15) = _o_181;
+      STK(16) = _o_182;
+      STK(17) = _o_183;
+      STK(18) = _o_184;
+      STK(19) = _o_185;
+      STK(20) = _o_186;
+      STK(21) = _o_187;
+      STK(22) = _o_188;
+      STK(23) = _h_8;
+      STK(24) = _k_15;
+      STK(25) = (u32)_o_191[0];
+      STK(26) = (u32)_o_191[1];
+      STK(27) = (u32)_o_191[2];
+      STK(28) = _h_7;
       STK(29) = FID_main_k29;
       WL_PUSHN(30);
     } else {
-      u64 _t_24 = task_node(e, FID_main_k29, WL_CONT, WL_IDX, 1);
-      e.mem[_t_24 + 0] = _o_205;
-      e.mem[_t_24 + 1] = _f_20;
-      e.mem[_t_24 + 2] = _o_206;
-      e.mem[_t_24 + 3] = _o_207;
-      e.mem[_t_24 + 4] = _o_208;
-      e.mem[_t_24 + 5] = _o_209;
-      e.mem[_t_24 + 6] = _o_210;
-      e.mem[_t_24 + 7] = _o_211;
-      e.mem[_t_24 + 8] = _o_212;
-      e.mem[_t_24 + 9] = _o_213;
-      e.mem[_t_24 + 10] = _o_214;
-      e.mem[_t_24 + 11] = _o_215;
-      e.mem[_t_24 + 12] = _o_216;
-      e.mem[_t_24 + 13] = _o_217;
-      e.mem[_t_24 + 14] = _o_218;
-      e.mem[_t_24 + 15] = _o_219;
-      e.mem[_t_24 + 16] = _lq_8;
-      e.mem[_t_24 + 17] = _o_220;
-      e.mem[_t_24 + 18] = _f_21;
-      e.mem[_t_24 + 19] = _h_24;
-      e.mem[_t_24 + 20] = _k_14;
-      e.mem[_t_24 + 21] = _o_221;
-      e.mem[_t_24 + 22] = _o_222;
-      e.mem[_t_24 + 23] = _o_223;
-      e.mem[_t_24 + 24] = _h_25;
-      e.mem[_t_24 + 25] = _o_224;
-      e.mem[_t_24 + 26] = _nb_5;
-      e.mem[_t_24 + 27] = _h_26;
-      e.mem[_t_24 + 28] = _h_27;
-      WL_CONT = term_tsk(FID_main_k29, _t_24);
+      u64 _t_16 = task_node(e, FID_main_k29, WL_CONT, WL_IDX, 1);
+      e.mem[_t_16 + 0] = _o_169;
+      e.mem[_t_16 + 1] = _k_15;
+      e.mem[_t_16 + 2] = _f_34;
+      e.mem[_t_16 + 3] = _o_172;
+      e.mem[_t_16 + 4] = _f_35;
+      e.mem[_t_16 + 5] = _o_173;
+      e.mem[_t_16 + 6] = _o_174;
+      e.mem[_t_16 + 7] = _lq_2;
+      e.mem[_t_16 + 8] = _o_175;
+      e.mem[_t_16 + 9] = _f_36;
+      e.mem[_t_16 + 10] = _o_176;
+      e.mem[_t_16 + 11] = _o_177;
+      e.mem[_t_16 + 12] = _o_178;
+      e.mem[_t_16 + 13] = _o_179;
+      e.mem[_t_16 + 14] = _o_180;
+      e.mem[_t_16 + 15] = _o_181;
+      e.mem[_t_16 + 16] = _o_182;
+      e.mem[_t_16 + 17] = _o_183;
+      e.mem[_t_16 + 18] = _o_184;
+      e.mem[_t_16 + 19] = _o_185;
+      e.mem[_t_16 + 20] = _o_186;
+      e.mem[_t_16 + 21] = _o_187;
+      e.mem[_t_16 + 22] = _o_188;
+      e.mem[_t_16 + 23] = _h_8;
+      e.mem[_t_16 + 24] = _k_15;
+      e.mem[_t_16 + 25] = (u32)_o_191[0];
+      e.mem[_t_16 + 26] = (u32)_o_191[1];
+      e.mem[_t_16 + 27] = (u32)_o_191[2];
+      e.mem[_t_16 + 28] = _h_7;
+      WL_CONT = term_tsk(FID_main_k29, _t_16);
       WL_IDX = 29;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
-      u64 _t_25 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
-      e.mem[_t_25 + 0] = term_ctr(CID_SCon, STAT_OFF + 120);
-      e.mem[_t_25 + 1] = _h_23;
-      return term_tsk(FID_String_append, _t_25);
+    if (!DEVICE && !seq && fid_nofk(FID_u32_or)) {
+      u64 _t_17 = task_node(e, FID_u32_or, WL_CONT, WL_IDX, 0);
+      e.mem[_t_17 + 0] = _o_171;
+      e.mem[_t_17 + 1] = 0ull;
+      return term_tsk(FID_u32_or, _t_17);
     }
-    r0 = term_ctr(CID_SCon, STAT_OFF + 120);
-    r1 = _h_23;
-    WL_JMP(FID_String_append);
+    r0 = _o_171;
+    r1 = 0ull;
+    WL_JMP(FID_u32_or);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k29)
     WL_POPN(29);
-    Term _o_225 = STK(0);
-    Term _f_22 = STK(1);
-    u32 _o_226 = STK(2);
-    u32 _o_227 = STK(3);
-    u32 _o_228 = STK(4);
-    u32 _o_229 = STK(5);
-    u32 _o_230 = STK(6);
-    u32 _o_231 = STK(7);
-    u32 _o_232 = STK(8);
-    u32 _o_233 = STK(9);
-    u32 _o_234 = STK(10);
-    u32 _o_235 = STK(11);
-    u32 _o_236 = STK(12);
-    u32 _o_237 = STK(13);
-    u32 _o_238 = STK(14);
-    u32 _o_239 = STK(15);
-    u32 _lq_9 = STK(16);
-    u32 _o_240 = STK(17);
-    u32 _f_23 = STK(18);
-    u32 _h_29 = STK(19);
-    u32 _k_15 = STK(20);
-    u32 _o_241 = STK(21);
-    u32 _o_242 = STK(22);
-    u32 _o_243 = STK(23);
-    u32 _h_30 = STK(24);
-    u32 _o_244 = STK(25);
-    u32 _nb_6 = STK(26);
-    Term _h_31 = STK(27);
-    Term _h_32 = STK(28);
-    Term _h_28 = r0;
+    Term _o_192 = STK(0);
+    u32 _k_16 = STK(1);
+    u32 _f_37 = STK(2);
+    Term _o_193 = STK(3);
+    Term _f_38 = STK(4);
+    Term _o_194 = STK(5);
+    u32 _o_195 = STK(6);
+    u32 _lq_3 = STK(7);
+    u32 _o_196 = STK(8);
+    u32 _f_39 = STK(9);
+    u32 _o_197 = STK(10);
+    u32 _o_198 = STK(11);
+    u32 _o_199 = STK(12);
+    u32 _o_200 = STK(13);
+    u32 _o_201 = STK(14);
+    u32 _o_202 = STK(15);
+    u32 _o_203 = STK(16);
+    u32 _o_204 = STK(17);
+    u32 _o_205 = STK(18);
+    u32 _o_206 = STK(19);
+    u32 _o_207 = STK(20);
+    u32 _o_208 = STK(21);
+    u32 _o_209 = STK(22);
+    u32 _h_9 = STK(23);
+    u32 _k_17 = STK(24);
+    u32 _o_210 = STK(25);
+    u32 _o_211 = STK(26);
+    u32 _o_212 = STK(27);
+    u32 _h_10 = STK(28);
+    u32 _bs_0 = r0;
     WL_OPEN
+    Term _o_213[1];
+    if (spin_U32_max(e, _o_213, _f_37, 1ull) == 0) {
+      return 0;
+    }
+    Term _o_214[1];
+    if (spin_pf_core_sel(e, _o_214, U32_BIN(_bs_0, ==, 0ull), (u32)_o_213[0], _bs_0) == 0) {
+      return 0;
+    }
+    Term _a_0 = U32_BIN(_f_37, +, (u32)_o_214[0]);
+    Term _a_1 = U32_BIN(_a_0, -, 1ull);
+    u32 _nb_0 = ((u32)((u32)_o_214[0]) == 0 ? 0 : (u64)U32_QUO((u32)(_a_1), (u32)((u32)_o_214[0])));
     if (seq) {
-      WL_ROOM(29);
-      STK(0) = _o_225;
-      STK(1) = _f_22;
-      STK(2) = _o_226;
-      STK(3) = _o_227;
-      STK(4) = _o_228;
-      STK(5) = _o_229;
-      STK(6) = _o_230;
-      STK(7) = _o_231;
-      STK(8) = _o_232;
-      STK(9) = _o_233;
-      STK(10) = _o_234;
-      STK(11) = _o_235;
-      STK(12) = _o_236;
-      STK(13) = _o_237;
-      STK(14) = _o_238;
-      STK(15) = _o_239;
-      STK(16) = _lq_9;
-      STK(17) = _o_240;
-      STK(18) = _f_23;
-      STK(19) = _h_29;
-      STK(20) = _k_15;
-      STK(21) = _o_241;
-      STK(22) = _o_242;
-      STK(23) = _o_243;
-      STK(24) = _h_30;
-      STK(25) = _o_244;
-      STK(26) = _nb_6;
-      STK(27) = _h_31;
-      STK(28) = FID_main_k31;
-      WL_PUSHN(29);
+      WL_ROOM(30);
+      STK(0) = _o_192;
+      STK(1) = _k_16;
+      STK(2) = _o_193;
+      STK(3) = _f_38;
+      STK(4) = _o_195;
+      STK(5) = _lq_3;
+      STK(6) = _o_196;
+      STK(7) = _f_39;
+      STK(8) = _o_197;
+      STK(9) = _o_198;
+      STK(10) = _o_199;
+      STK(11) = _o_200;
+      STK(12) = _o_201;
+      STK(13) = _o_202;
+      STK(14) = _o_203;
+      STK(15) = _o_204;
+      STK(16) = _o_205;
+      STK(17) = _o_206;
+      STK(18) = _o_207;
+      STK(19) = _o_208;
+      STK(20) = _o_209;
+      STK(21) = _h_9;
+      STK(22) = _k_17;
+      STK(23) = _o_210;
+      STK(24) = _o_211;
+      STK(25) = _o_212;
+      STK(26) = _h_10;
+      STK(27) = (u32)_o_214[0];
+      STK(28) = _nb_0;
+      STK(29) = FID_main_k31;
+      WL_PUSHN(30);
     } else {
-      u64 _t_26 = task_node(e, FID_main_k31, WL_CONT, WL_IDX, 1);
-      e.mem[_t_26 + 0] = _o_225;
-      e.mem[_t_26 + 1] = _f_22;
-      e.mem[_t_26 + 2] = _o_226;
-      e.mem[_t_26 + 3] = _o_227;
-      e.mem[_t_26 + 4] = _o_228;
-      e.mem[_t_26 + 5] = _o_229;
-      e.mem[_t_26 + 6] = _o_230;
-      e.mem[_t_26 + 7] = _o_231;
-      e.mem[_t_26 + 8] = _o_232;
-      e.mem[_t_26 + 9] = _o_233;
-      e.mem[_t_26 + 10] = _o_234;
-      e.mem[_t_26 + 11] = _o_235;
-      e.mem[_t_26 + 12] = _o_236;
-      e.mem[_t_26 + 13] = _o_237;
-      e.mem[_t_26 + 14] = _o_238;
-      e.mem[_t_26 + 15] = _o_239;
-      e.mem[_t_26 + 16] = _lq_9;
-      e.mem[_t_26 + 17] = _o_240;
-      e.mem[_t_26 + 18] = _f_23;
-      e.mem[_t_26 + 19] = _h_29;
-      e.mem[_t_26 + 20] = _k_15;
-      e.mem[_t_26 + 21] = _o_241;
-      e.mem[_t_26 + 22] = _o_242;
-      e.mem[_t_26 + 23] = _o_243;
-      e.mem[_t_26 + 24] = _h_30;
-      e.mem[_t_26 + 25] = _o_244;
-      e.mem[_t_26 + 26] = _nb_6;
-      e.mem[_t_26 + 27] = _h_31;
-      WL_CONT = term_tsk(FID_main_k31, _t_26);
-      WL_IDX = 28;
+      u64 _t_18 = task_node(e, FID_main_k31, WL_CONT, WL_IDX, 1);
+      e.mem[_t_18 + 0] = _o_192;
+      e.mem[_t_18 + 1] = _k_16;
+      e.mem[_t_18 + 2] = _o_193;
+      e.mem[_t_18 + 3] = _f_38;
+      e.mem[_t_18 + 4] = _o_195;
+      e.mem[_t_18 + 5] = _lq_3;
+      e.mem[_t_18 + 6] = _o_196;
+      e.mem[_t_18 + 7] = _f_39;
+      e.mem[_t_18 + 8] = _o_197;
+      e.mem[_t_18 + 9] = _o_198;
+      e.mem[_t_18 + 10] = _o_199;
+      e.mem[_t_18 + 11] = _o_200;
+      e.mem[_t_18 + 12] = _o_201;
+      e.mem[_t_18 + 13] = _o_202;
+      e.mem[_t_18 + 14] = _o_203;
+      e.mem[_t_18 + 15] = _o_204;
+      e.mem[_t_18 + 16] = _o_205;
+      e.mem[_t_18 + 17] = _o_206;
+      e.mem[_t_18 + 18] = _o_207;
+      e.mem[_t_18 + 19] = _o_208;
+      e.mem[_t_18 + 20] = _o_209;
+      e.mem[_t_18 + 21] = _h_9;
+      e.mem[_t_18 + 22] = _k_17;
+      e.mem[_t_18 + 23] = _o_210;
+      e.mem[_t_18 + 24] = _o_211;
+      e.mem[_t_18 + 25] = _o_212;
+      e.mem[_t_18 + 26] = _h_10;
+      e.mem[_t_18 + 27] = (u32)_o_214[0];
+      e.mem[_t_18 + 28] = _nb_0;
+      WL_CONT = term_tsk(FID_main_k31, _t_18);
+      WL_IDX = 29;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
-      u64 _t_27 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
-      e.mem[_t_27 + 0] = _h_32;
-      e.mem[_t_27 + 1] = _h_28;
-      return term_tsk(FID_String_append, _t_27);
+    if (!DEVICE && !seq && fid_nofk(FID_tree_of)) {
+      u64 _t_19 = task_node(e, FID_tree_of, WL_CONT, WL_IDX, 0);
+      e.mem[_t_19 + 0] = _f_37;
+      e.mem[_t_19 + 1] = _o_194;
+      return term_tsk(FID_tree_of, _t_19);
     }
-    r0 = _h_32;
-    r1 = _h_28;
-    WL_JMP(FID_String_append);
+    r0 = _f_37;
+    r1 = _o_194;
+    WL_JMP(FID_tree_of);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k31)
-    WL_POPN(28);
-    Term _o_245 = STK(0);
-    Term _f_24 = STK(1);
-    u32 _o_246 = STK(2);
-    u32 _o_247 = STK(3);
-    u32 _o_248 = STK(4);
-    u32 _o_249 = STK(5);
-    u32 _o_250 = STK(6);
-    u32 _o_251 = STK(7);
-    u32 _o_252 = STK(8);
-    u32 _o_253 = STK(9);
-    u32 _o_254 = STK(10);
-    u32 _o_255 = STK(11);
-    u32 _o_256 = STK(12);
-    u32 _o_257 = STK(13);
-    u32 _o_258 = STK(14);
-    u32 _o_259 = STK(15);
-    u32 _lq_10 = STK(16);
-    u32 _o_260 = STK(17);
-    u32 _f_25 = STK(18);
-    u32 _h_34 = STK(19);
-    u32 _k_16 = STK(20);
-    u32 _o_261 = STK(21);
-    u32 _o_262 = STK(22);
-    u32 _o_263 = STK(23);
-    u32 _h_35 = STK(24);
-    u32 _o_264 = STK(25);
-    u32 _nb_7 = STK(26);
-    Term _h_36 = STK(27);
-    Term _h_33 = r0;
+    WL_POPN(29);
+    Term _o_215 = STK(0);
+    u32 _k_18 = STK(1);
+    Term _o_216 = STK(2);
+    Term _f_40 = STK(3);
+    u32 _o_217 = STK(4);
+    u32 _lq_4 = STK(5);
+    u32 _o_218 = STK(6);
+    u32 _f_41 = STK(7);
+    u32 _o_219 = STK(8);
+    u32 _o_220 = STK(9);
+    u32 _o_221 = STK(10);
+    u32 _o_222 = STK(11);
+    u32 _o_223 = STK(12);
+    u32 _o_224 = STK(13);
+    u32 _o_225 = STK(14);
+    u32 _o_226 = STK(15);
+    u32 _o_227 = STK(16);
+    u32 _o_228 = STK(17);
+    u32 _o_229 = STK(18);
+    u32 _o_230 = STK(19);
+    u32 _o_231 = STK(20);
+    u32 _h_12 = STK(21);
+    u32 _k_19 = STK(22);
+    u32 _o_232 = STK(23);
+    u32 _o_233 = STK(24);
+    u32 _o_234 = STK(25);
+    u32 _h_13 = STK(26);
+    u32 _o_235 = STK(27);
+    u32 _nb_1 = STK(28);
+    Term _h_11 = r0;
     WL_OPEN
     if (seq) {
-      WL_ROOM(29);
-      STK(0) = _o_245;
-      STK(1) = _f_24;
-      STK(2) = _o_246;
-      STK(3) = _o_247;
-      STK(4) = _o_248;
-      STK(5) = _o_249;
-      STK(6) = _o_250;
-      STK(7) = _o_251;
-      STK(8) = _o_252;
-      STK(9) = _o_253;
-      STK(10) = _o_254;
-      STK(11) = _o_255;
-      STK(12) = _o_256;
-      STK(13) = _o_257;
-      STK(14) = _o_258;
-      STK(15) = _o_259;
-      STK(16) = _lq_10;
-      STK(17) = _o_260;
-      STK(18) = _f_25;
-      STK(19) = _h_34;
-      STK(20) = _k_16;
-      STK(21) = _o_261;
-      STK(22) = _o_262;
-      STK(23) = _o_263;
-      STK(24) = _h_35;
-      STK(25) = _o_264;
-      STK(26) = _nb_7;
-      STK(27) = _h_36;
-      STK(28) = FID_main_k33;
-      WL_PUSHN(29);
+      WL_ROOM(30);
+      STK(0) = _o_215;
+      STK(1) = _k_18;
+      STK(2) = _o_216;
+      STK(3) = _f_40;
+      STK(4) = _o_217;
+      STK(5) = _lq_4;
+      STK(6) = _o_218;
+      STK(7) = _f_41;
+      STK(8) = _o_219;
+      STK(9) = _o_220;
+      STK(10) = _o_221;
+      STK(11) = _o_222;
+      STK(12) = _o_223;
+      STK(13) = _o_224;
+      STK(14) = _o_225;
+      STK(15) = _o_226;
+      STK(16) = _o_227;
+      STK(17) = _o_228;
+      STK(18) = _o_229;
+      STK(19) = _o_230;
+      STK(20) = _o_231;
+      STK(21) = _h_12;
+      STK(22) = _k_19;
+      STK(23) = _o_232;
+      STK(24) = _o_233;
+      STK(25) = _o_234;
+      STK(26) = _h_13;
+      STK(27) = _o_235;
+      STK(28) = _nb_1;
+      STK(29) = FID_main_k33;
+      WL_PUSHN(30);
     } else {
-      u64 _t_28 = task_node(e, FID_main_k33, WL_CONT, WL_IDX, 1);
-      e.mem[_t_28 + 0] = _o_245;
-      e.mem[_t_28 + 1] = _f_24;
-      e.mem[_t_28 + 2] = _o_246;
-      e.mem[_t_28 + 3] = _o_247;
-      e.mem[_t_28 + 4] = _o_248;
-      e.mem[_t_28 + 5] = _o_249;
-      e.mem[_t_28 + 6] = _o_250;
-      e.mem[_t_28 + 7] = _o_251;
-      e.mem[_t_28 + 8] = _o_252;
-      e.mem[_t_28 + 9] = _o_253;
-      e.mem[_t_28 + 10] = _o_254;
-      e.mem[_t_28 + 11] = _o_255;
-      e.mem[_t_28 + 12] = _o_256;
-      e.mem[_t_28 + 13] = _o_257;
-      e.mem[_t_28 + 14] = _o_258;
-      e.mem[_t_28 + 15] = _o_259;
-      e.mem[_t_28 + 16] = _lq_10;
-      e.mem[_t_28 + 17] = _o_260;
-      e.mem[_t_28 + 18] = _f_25;
-      e.mem[_t_28 + 19] = _h_34;
-      e.mem[_t_28 + 20] = _k_16;
-      e.mem[_t_28 + 21] = _o_261;
-      e.mem[_t_28 + 22] = _o_262;
-      e.mem[_t_28 + 23] = _o_263;
-      e.mem[_t_28 + 24] = _h_35;
-      e.mem[_t_28 + 25] = _o_264;
-      e.mem[_t_28 + 26] = _nb_7;
-      e.mem[_t_28 + 27] = _h_36;
-      WL_CONT = term_tsk(FID_main_k33, _t_28);
-      WL_IDX = 28;
+      u64 _t_20 = task_node(e, FID_main_k33, WL_CONT, WL_IDX, 1);
+      e.mem[_t_20 + 0] = _o_215;
+      e.mem[_t_20 + 1] = _k_18;
+      e.mem[_t_20 + 2] = _o_216;
+      e.mem[_t_20 + 3] = _f_40;
+      e.mem[_t_20 + 4] = _o_217;
+      e.mem[_t_20 + 5] = _lq_4;
+      e.mem[_t_20 + 6] = _o_218;
+      e.mem[_t_20 + 7] = _f_41;
+      e.mem[_t_20 + 8] = _o_219;
+      e.mem[_t_20 + 9] = _o_220;
+      e.mem[_t_20 + 10] = _o_221;
+      e.mem[_t_20 + 11] = _o_222;
+      e.mem[_t_20 + 12] = _o_223;
+      e.mem[_t_20 + 13] = _o_224;
+      e.mem[_t_20 + 14] = _o_225;
+      e.mem[_t_20 + 15] = _o_226;
+      e.mem[_t_20 + 16] = _o_227;
+      e.mem[_t_20 + 17] = _o_228;
+      e.mem[_t_20 + 18] = _o_229;
+      e.mem[_t_20 + 19] = _o_230;
+      e.mem[_t_20 + 20] = _o_231;
+      e.mem[_t_20 + 21] = _h_12;
+      e.mem[_t_20 + 22] = _k_19;
+      e.mem[_t_20 + 23] = _o_232;
+      e.mem[_t_20 + 24] = _o_233;
+      e.mem[_t_20 + 25] = _o_234;
+      e.mem[_t_20 + 26] = _h_13;
+      e.mem[_t_20 + 27] = _o_235;
+      e.mem[_t_20 + 28] = _nb_1;
+      WL_CONT = term_tsk(FID_main_k33, _t_20);
+      WL_IDX = 29;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
-      u64 _t_29 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
-      e.mem[_t_29 + 0] = term_ctr(CID_SCon, STAT_OFF + 142);
-      e.mem[_t_29 + 1] = _h_33;
-      return term_tsk(FID_String_append, _t_29);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_core_count_pass)) {
+      u64 _t_21 = task_node(e, FID_pf_core_count_pass, WL_CONT, WL_IDX, 0);
+      e.mem[_t_21 + 0] = _h_11;
+      e.mem[_t_21 + 1] = _o_219;
+      e.mem[_t_21 + 2] = _o_220;
+      e.mem[_t_21 + 3] = _o_221;
+      e.mem[_t_21 + 4] = _o_222;
+      e.mem[_t_21 + 5] = _o_223;
+      e.mem[_t_21 + 6] = _o_224;
+      e.mem[_t_21 + 7] = _o_225;
+      e.mem[_t_21 + 8] = _o_226;
+      e.mem[_t_21 + 9] = _o_227;
+      e.mem[_t_21 + 10] = _o_228;
+      e.mem[_t_21 + 11] = _o_229;
+      e.mem[_t_21 + 12] = _o_230;
+      e.mem[_t_21 + 13] = _o_231;
+      e.mem[_t_21 + 14] = _o_217;
+      e.mem[_t_21 + 15] = _lq_4;
+      e.mem[_t_21 + 16] = _o_218;
+      e.mem[_t_21 + 17] = _f_41;
+      return term_tsk(FID_pf_core_count_pass, _t_21);
     }
-    r0 = term_ctr(CID_SCon, STAT_OFF + 142);
-    r1 = _h_33;
-    WL_JMP(FID_String_append);
+    r0 = _h_11;
+    r1 = _o_219;
+    r2 = _o_220;
+    r3 = _o_221;
+    r4 = _o_222;
+    r5 = _o_223;
+    r6 = _o_224;
+    r7 = _o_225;
+    r8 = _o_226;
+    r9 = _o_227;
+    r10 = _o_228;
+    r11 = _o_229;
+    r12 = _o_230;
+    r13 = _o_231;
+    r14 = _o_217;
+    r15 = _lq_4;
+    r16 = _o_218;
+    r17 = _f_41;
+    WL_JMP(FID_pf_core_count_pass);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k33)
-    WL_POPN(28);
-    Term _o_265 = STK(0);
-    Term _f_26 = STK(1);
-    u32 _o_266 = STK(2);
-    u32 _o_267 = STK(3);
-    u32 _o_268 = STK(4);
-    u32 _o_269 = STK(5);
-    u32 _o_270 = STK(6);
-    u32 _o_271 = STK(7);
-    u32 _o_272 = STK(8);
-    u32 _o_273 = STK(9);
-    u32 _o_274 = STK(10);
-    u32 _o_275 = STK(11);
-    u32 _o_276 = STK(12);
-    u32 _o_277 = STK(13);
-    u32 _o_278 = STK(14);
-    u32 _o_279 = STK(15);
-    u32 _lq_11 = STK(16);
-    u32 _o_280 = STK(17);
-    u32 _f_27 = STK(18);
-    u32 _h_38 = STK(19);
-    u32 _k_17 = STK(20);
-    u32 _o_281 = STK(21);
-    u32 _o_282 = STK(22);
-    u32 _o_283 = STK(23);
-    u32 _h_39 = STK(24);
-    u32 _o_284 = STK(25);
-    u32 _nb_8 = STK(26);
-    Term _h_40 = STK(27);
-    Term _h_37 = r0;
+    WL_POPN(29);
+    Term _o_236 = STK(0);
+    u32 _k_20 = STK(1);
+    Term _o_237 = STK(2);
+    Term _f_42 = STK(3);
+    u32 _o_238 = STK(4);
+    u32 _lq_5 = STK(5);
+    u32 _o_239 = STK(6);
+    u32 _f_43 = STK(7);
+    u32 _o_240 = STK(8);
+    u32 _o_241 = STK(9);
+    u32 _o_242 = STK(10);
+    u32 _o_243 = STK(11);
+    u32 _o_244 = STK(12);
+    u32 _o_245 = STK(13);
+    u32 _o_246 = STK(14);
+    u32 _o_247 = STK(15);
+    u32 _o_248 = STK(16);
+    u32 _o_249 = STK(17);
+    u32 _o_250 = STK(18);
+    u32 _o_251 = STK(19);
+    u32 _o_252 = STK(20);
+    u32 _h_15 = STK(21);
+    u32 _k_21 = STK(22);
+    u32 _o_253 = STK(23);
+    u32 _o_254 = STK(24);
+    u32 _o_255 = STK(25);
+    u32 _h_16 = STK(26);
+    u32 _o_256 = STK(27);
+    u32 _nb_2 = STK(28);
+    Term _h_14 = r0;
     WL_OPEN
     if (seq) {
       WL_ROOM(30);
-      STK(0) = _o_265;
-      STK(1) = _f_26;
-      STK(2) = _o_266;
-      STK(3) = _o_267;
-      STK(4) = _o_268;
-      STK(5) = _o_269;
-      STK(6) = _o_270;
-      STK(7) = _o_271;
-      STK(8) = _o_272;
-      STK(9) = _o_273;
-      STK(10) = _o_274;
-      STK(11) = _o_275;
-      STK(12) = _o_276;
-      STK(13) = _o_277;
-      STK(14) = _o_278;
-      STK(15) = _o_279;
-      STK(16) = _lq_11;
-      STK(17) = _o_280;
-      STK(18) = _f_27;
-      STK(19) = _h_38;
-      STK(20) = _k_17;
-      STK(21) = _o_281;
-      STK(22) = _o_282;
-      STK(23) = _o_283;
-      STK(24) = _h_39;
-      STK(25) = _o_284;
-      STK(26) = _nb_8;
-      STK(27) = _h_40;
-      STK(28) = _h_37;
+      STK(0) = _o_236;
+      STK(1) = _o_237;
+      STK(2) = _f_42;
+      STK(3) = _o_240;
+      STK(4) = _o_241;
+      STK(5) = _o_242;
+      STK(6) = _o_243;
+      STK(7) = _o_244;
+      STK(8) = _o_245;
+      STK(9) = _o_246;
+      STK(10) = _o_247;
+      STK(11) = _o_248;
+      STK(12) = _o_249;
+      STK(13) = _o_250;
+      STK(14) = _o_251;
+      STK(15) = _o_252;
+      STK(16) = _o_238;
+      STK(17) = _lq_5;
+      STK(18) = _o_239;
+      STK(19) = _f_43;
+      STK(20) = _h_15;
+      STK(21) = _k_21;
+      STK(22) = _o_253;
+      STK(23) = _o_254;
+      STK(24) = _o_255;
+      STK(25) = _h_16;
+      STK(26) = _o_256;
+      STK(27) = _nb_2;
+      STK(28) = _h_14;
       STK(29) = FID_main_k35;
       WL_PUSHN(30);
     } else {
-      u64 _t_30 = task_node(e, FID_main_k35, WL_CONT, WL_IDX, 1);
-      e.mem[_t_30 + 0] = _o_265;
-      e.mem[_t_30 + 1] = _f_26;
-      e.mem[_t_30 + 2] = _o_266;
-      e.mem[_t_30 + 3] = _o_267;
-      e.mem[_t_30 + 4] = _o_268;
-      e.mem[_t_30 + 5] = _o_269;
-      e.mem[_t_30 + 6] = _o_270;
-      e.mem[_t_30 + 7] = _o_271;
-      e.mem[_t_30 + 8] = _o_272;
-      e.mem[_t_30 + 9] = _o_273;
-      e.mem[_t_30 + 10] = _o_274;
-      e.mem[_t_30 + 11] = _o_275;
-      e.mem[_t_30 + 12] = _o_276;
-      e.mem[_t_30 + 13] = _o_277;
-      e.mem[_t_30 + 14] = _o_278;
-      e.mem[_t_30 + 15] = _o_279;
-      e.mem[_t_30 + 16] = _lq_11;
-      e.mem[_t_30 + 17] = _o_280;
-      e.mem[_t_30 + 18] = _f_27;
-      e.mem[_t_30 + 19] = _h_38;
-      e.mem[_t_30 + 20] = _k_17;
-      e.mem[_t_30 + 21] = _o_281;
-      e.mem[_t_30 + 22] = _o_282;
-      e.mem[_t_30 + 23] = _o_283;
-      e.mem[_t_30 + 24] = _h_39;
-      e.mem[_t_30 + 25] = _o_284;
-      e.mem[_t_30 + 26] = _nb_8;
-      e.mem[_t_30 + 27] = _h_40;
-      e.mem[_t_30 + 28] = _h_37;
-      WL_CONT = term_tsk(FID_main_k35, _t_30);
+      u64 _t_22 = task_node(e, FID_main_k35, WL_CONT, WL_IDX, 1);
+      e.mem[_t_22 + 0] = _o_236;
+      e.mem[_t_22 + 1] = _o_237;
+      e.mem[_t_22 + 2] = _f_42;
+      e.mem[_t_22 + 3] = _o_240;
+      e.mem[_t_22 + 4] = _o_241;
+      e.mem[_t_22 + 5] = _o_242;
+      e.mem[_t_22 + 6] = _o_243;
+      e.mem[_t_22 + 7] = _o_244;
+      e.mem[_t_22 + 8] = _o_245;
+      e.mem[_t_22 + 9] = _o_246;
+      e.mem[_t_22 + 10] = _o_247;
+      e.mem[_t_22 + 11] = _o_248;
+      e.mem[_t_22 + 12] = _o_249;
+      e.mem[_t_22 + 13] = _o_250;
+      e.mem[_t_22 + 14] = _o_251;
+      e.mem[_t_22 + 15] = _o_252;
+      e.mem[_t_22 + 16] = _o_238;
+      e.mem[_t_22 + 17] = _lq_5;
+      e.mem[_t_22 + 18] = _o_239;
+      e.mem[_t_22 + 19] = _f_43;
+      e.mem[_t_22 + 20] = _h_15;
+      e.mem[_t_22 + 21] = _k_21;
+      e.mem[_t_22 + 22] = _o_253;
+      e.mem[_t_22 + 23] = _o_254;
+      e.mem[_t_22 + 24] = _o_255;
+      e.mem[_t_22 + 25] = _h_16;
+      e.mem[_t_22 + 26] = _o_256;
+      e.mem[_t_22 + 27] = _nb_2;
+      e.mem[_t_22 + 28] = _h_14;
+      WL_CONT = term_tsk(FID_main_k35, _t_22);
       WL_IDX = 29;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_names_line)) {
-      u64 _t_31 = task_node(e, FID_names_line, WL_CONT, WL_IDX, 0);
-      e.mem[_t_31 + 0] = _f_26;
-      e.mem[_t_31 + 1] = term_ctr(CID_Con, STAT_OFF + 144);
-      return term_tsk(FID_names_line, _t_31);
+    if (!DEVICE && !seq && fid_nofk(FID_U32_show)) {
+      u64 _t_23 = task_node(e, FID_U32_show, WL_CONT, WL_IDX, 0);
+      e.mem[_t_23 + 0] = _k_20;
+      return term_tsk(FID_U32_show, _t_23);
     }
-    r0 = _f_26;
-    r1 = term_ctr(CID_Con, STAT_OFF + 144);
-    WL_JMP(FID_names_line);
+    r0 = _k_20;
+    WL_JMP(FID_U32_show);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k35)
     WL_POPN(29);
-    Term _o_285 = STK(0);
-    Term _f_28 = STK(1);
-    u32 _o_286 = STK(2);
-    u32 _o_287 = STK(3);
-    u32 _o_288 = STK(4);
-    u32 _o_289 = STK(5);
-    u32 _o_290 = STK(6);
-    u32 _o_291 = STK(7);
-    u32 _o_292 = STK(8);
-    u32 _o_293 = STK(9);
-    u32 _o_294 = STK(10);
-    u32 _o_295 = STK(11);
-    u32 _o_296 = STK(12);
-    u32 _o_297 = STK(13);
-    u32 _o_298 = STK(14);
-    u32 _o_299 = STK(15);
-    u32 _lq_12 = STK(16);
-    u32 _o_300 = STK(17);
-    u32 _f_29 = STK(18);
-    u32 _h_42 = STK(19);
-    u32 _k_18 = STK(20);
-    u32 _o_301 = STK(21);
-    u32 _o_302 = STK(22);
-    u32 _o_303 = STK(23);
-    u32 _h_43 = STK(24);
-    u32 _o_304 = STK(25);
-    u32 _nb_9 = STK(26);
-    Term _h_44 = STK(27);
-    Term _h_45 = STK(28);
-    Term _h_41 = r0;
+    Term _o_257 = STK(0);
+    Term _o_258 = STK(1);
+    Term _f_44 = STK(2);
+    u32 _o_259 = STK(3);
+    u32 _o_260 = STK(4);
+    u32 _o_261 = STK(5);
+    u32 _o_262 = STK(6);
+    u32 _o_263 = STK(7);
+    u32 _o_264 = STK(8);
+    u32 _o_265 = STK(9);
+    u32 _o_266 = STK(10);
+    u32 _o_267 = STK(11);
+    u32 _o_268 = STK(12);
+    u32 _o_269 = STK(13);
+    u32 _o_270 = STK(14);
+    u32 _o_271 = STK(15);
+    u32 _o_272 = STK(16);
+    u32 _lq_6 = STK(17);
+    u32 _o_273 = STK(18);
+    u32 _f_45 = STK(19);
+    u32 _h_18 = STK(20);
+    u32 _k_22 = STK(21);
+    u32 _o_274 = STK(22);
+    u32 _o_275 = STK(23);
+    u32 _o_276 = STK(24);
+    u32 _h_19 = STK(25);
+    u32 _o_277 = STK(26);
+    u32 _nb_3 = STK(27);
+    Term _h_20 = STK(28);
+    Term _h_17 = r0;
     WL_OPEN
-    Term _o_305[1];
-    if (spin_str_bytes(e, _o_305, _h_45, term_pak(CID_Nil, 0)) == 0) {
+    Term _o_278[5];
+    if (spin_pf_num_dec_parse(e, _o_278, _o_258) == 0) {
       return 0;
     }
+    term_sink(e, _o_258);
     if (seq) {
-      WL_ROOM(29);
-      STK(0) = _o_285;
-      STK(1) = _f_28;
-      STK(2) = _o_286;
-      STK(3) = _o_287;
-      STK(4) = _o_288;
-      STK(5) = _o_289;
-      STK(6) = _o_290;
-      STK(7) = _o_291;
-      STK(8) = _o_292;
-      STK(9) = _o_293;
-      STK(10) = _o_294;
-      STK(11) = _o_295;
-      STK(12) = _o_296;
-      STK(13) = _o_297;
-      STK(14) = _o_298;
-      STK(15) = _o_299;
-      STK(16) = _lq_12;
-      STK(17) = _o_300;
-      STK(18) = _f_29;
-      STK(19) = _h_42;
-      STK(20) = _k_18;
-      STK(21) = _o_301;
-      STK(22) = _o_302;
-      STK(23) = _o_303;
-      STK(24) = _h_43;
-      STK(25) = _o_304;
-      STK(26) = _nb_9;
-      STK(27) = _h_44;
-      STK(28) = FID_main_k37;
-      WL_PUSHN(29);
+      WL_ROOM(30);
+      STK(0) = _o_257;
+      STK(1) = _f_44;
+      STK(2) = _o_259;
+      STK(3) = _o_260;
+      STK(4) = _o_261;
+      STK(5) = _o_262;
+      STK(6) = _o_263;
+      STK(7) = _o_264;
+      STK(8) = _o_265;
+      STK(9) = _o_266;
+      STK(10) = _o_267;
+      STK(11) = _o_268;
+      STK(12) = _o_269;
+      STK(13) = _o_270;
+      STK(14) = _o_271;
+      STK(15) = _o_272;
+      STK(16) = _lq_6;
+      STK(17) = _o_273;
+      STK(18) = _f_45;
+      STK(19) = _h_18;
+      STK(20) = _k_22;
+      STK(21) = _o_274;
+      STK(22) = _o_275;
+      STK(23) = _o_276;
+      STK(24) = _h_19;
+      STK(25) = _o_277;
+      STK(26) = _nb_3;
+      STK(27) = _h_20;
+      STK(28) = _h_17;
+      STK(29) = FID_main_k37;
+      WL_PUSHN(30);
     } else {
-      u64 _t_32 = task_node(e, FID_main_k37, WL_CONT, WL_IDX, 1);
-      e.mem[_t_32 + 0] = _o_285;
-      e.mem[_t_32 + 1] = _f_28;
-      e.mem[_t_32 + 2] = _o_286;
-      e.mem[_t_32 + 3] = _o_287;
-      e.mem[_t_32 + 4] = _o_288;
-      e.mem[_t_32 + 5] = _o_289;
-      e.mem[_t_32 + 6] = _o_290;
-      e.mem[_t_32 + 7] = _o_291;
-      e.mem[_t_32 + 8] = _o_292;
-      e.mem[_t_32 + 9] = _o_293;
-      e.mem[_t_32 + 10] = _o_294;
-      e.mem[_t_32 + 11] = _o_295;
-      e.mem[_t_32 + 12] = _o_296;
-      e.mem[_t_32 + 13] = _o_297;
-      e.mem[_t_32 + 14] = _o_298;
-      e.mem[_t_32 + 15] = _o_299;
-      e.mem[_t_32 + 16] = _lq_12;
-      e.mem[_t_32 + 17] = _o_300;
-      e.mem[_t_32 + 18] = _f_29;
-      e.mem[_t_32 + 19] = _h_42;
-      e.mem[_t_32 + 20] = _k_18;
-      e.mem[_t_32 + 21] = _o_301;
-      e.mem[_t_32 + 22] = _o_302;
-      e.mem[_t_32 + 23] = _o_303;
-      e.mem[_t_32 + 24] = _h_43;
-      e.mem[_t_32 + 25] = _o_304;
-      e.mem[_t_32 + 26] = _nb_9;
-      e.mem[_t_32 + 27] = _h_44;
-      WL_CONT = term_tsk(FID_main_k37, _t_32);
-      WL_IDX = 28;
+      u64 _t_24 = task_node(e, FID_main_k37, WL_CONT, WL_IDX, 1);
+      e.mem[_t_24 + 0] = _o_257;
+      e.mem[_t_24 + 1] = _f_44;
+      e.mem[_t_24 + 2] = _o_259;
+      e.mem[_t_24 + 3] = _o_260;
+      e.mem[_t_24 + 4] = _o_261;
+      e.mem[_t_24 + 5] = _o_262;
+      e.mem[_t_24 + 6] = _o_263;
+      e.mem[_t_24 + 7] = _o_264;
+      e.mem[_t_24 + 8] = _o_265;
+      e.mem[_t_24 + 9] = _o_266;
+      e.mem[_t_24 + 10] = _o_267;
+      e.mem[_t_24 + 11] = _o_268;
+      e.mem[_t_24 + 12] = _o_269;
+      e.mem[_t_24 + 13] = _o_270;
+      e.mem[_t_24 + 14] = _o_271;
+      e.mem[_t_24 + 15] = _o_272;
+      e.mem[_t_24 + 16] = _lq_6;
+      e.mem[_t_24 + 17] = _o_273;
+      e.mem[_t_24 + 18] = _f_45;
+      e.mem[_t_24 + 19] = _h_18;
+      e.mem[_t_24 + 20] = _k_22;
+      e.mem[_t_24 + 21] = _o_274;
+      e.mem[_t_24 + 22] = _o_275;
+      e.mem[_t_24 + 23] = _o_276;
+      e.mem[_t_24 + 24] = _h_19;
+      e.mem[_t_24 + 25] = _o_277;
+      e.mem[_t_24 + 26] = _nb_3;
+      e.mem[_t_24 + 27] = _h_20;
+      e.mem[_t_24 + 28] = _h_17;
+      WL_CONT = term_tsk(FID_main_k37, _t_24);
+      WL_IDX = 29;
     }
-    if (!DEVICE && !seq && fid_nofk(FID_bytes_app)) {
-      u64 _t_33 = task_node(e, FID_bytes_app, WL_CONT, WL_IDX, 0);
-      e.mem[_t_33 + 0] = _o_305[0];
-      e.mem[_t_33 + 1] = _h_41;
-      return term_tsk(FID_bytes_app, _t_33);
+    if (!DEVICE && !seq && fid_nofk(FID_pf_num_dec_g)) {
+      u64 _t_25 = task_node(e, FID_pf_num_dec_g, WL_CONT, WL_IDX, 0);
+      e.mem[_t_25 + 0] = (u32)_o_278[0];
+      e.mem[_t_25 + 1] = _o_278[1];
+      e.mem[_t_25 + 2] = (u32)_o_278[2];
+      e.mem[_t_25 + 3] = (u32)_o_278[3];
+      e.mem[_t_25 + 4] = (u32)_o_278[4];
+      return term_tsk(FID_pf_num_dec_g, _t_25);
     }
-    r0 = _o_305[0];
-    r1 = _h_41;
-    WL_JMP(FID_bytes_app);
+    r0 = (u32)_o_278[0];
+    r1 = _o_278[1];
+    r2 = (u32)_o_278[2];
+    r3 = (u32)_o_278[3];
+    r4 = (u32)_o_278[4];
+    WL_JMP(FID_pf_num_dec_g);
   }}
 #endif
 
 #if !DEVICE
   WL_CASE(FID_main_k37)
+    WL_POPN(29);
+    Term _o_279 = STK(0);
+    Term _f_46 = STK(1);
+    u32 _o_280 = STK(2);
+    u32 _o_281 = STK(3);
+    u32 _o_282 = STK(4);
+    u32 _o_283 = STK(5);
+    u32 _o_284 = STK(6);
+    u32 _o_285 = STK(7);
+    u32 _o_286 = STK(8);
+    u32 _o_287 = STK(9);
+    u32 _o_288 = STK(10);
+    u32 _o_289 = STK(11);
+    u32 _o_290 = STK(12);
+    u32 _o_291 = STK(13);
+    u32 _o_292 = STK(14);
+    u32 _o_293 = STK(15);
+    u32 _lq_7 = STK(16);
+    u32 _o_294 = STK(17);
+    u32 _f_47 = STK(18);
+    u32 _h_22 = STK(19);
+    u32 _k_23 = STK(20);
+    u32 _o_295 = STK(21);
+    u32 _o_296 = STK(22);
+    u32 _o_297 = STK(23);
+    u32 _h_23 = STK(24);
+    u32 _o_298 = STK(25);
+    u32 _nb_4 = STK(26);
+    Term _h_24 = STK(27);
+    Term _h_25 = STK(28);
+    Term _h_21 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(30);
+      STK(0) = _o_279;
+      STK(1) = _f_46;
+      STK(2) = _o_280;
+      STK(3) = _o_281;
+      STK(4) = _o_282;
+      STK(5) = _o_283;
+      STK(6) = _o_284;
+      STK(7) = _o_285;
+      STK(8) = _o_286;
+      STK(9) = _o_287;
+      STK(10) = _o_288;
+      STK(11) = _o_289;
+      STK(12) = _o_290;
+      STK(13) = _o_291;
+      STK(14) = _o_292;
+      STK(15) = _o_293;
+      STK(16) = _lq_7;
+      STK(17) = _o_294;
+      STK(18) = _f_47;
+      STK(19) = _h_22;
+      STK(20) = _k_23;
+      STK(21) = _o_295;
+      STK(22) = _o_296;
+      STK(23) = _o_297;
+      STK(24) = _h_23;
+      STK(25) = _o_298;
+      STK(26) = _nb_4;
+      STK(27) = _h_24;
+      STK(28) = _h_25;
+      STK(29) = FID_main_k39;
+      WL_PUSHN(30);
+    } else {
+      u64 _t_26 = task_node(e, FID_main_k39, WL_CONT, WL_IDX, 1);
+      e.mem[_t_26 + 0] = _o_279;
+      e.mem[_t_26 + 1] = _f_46;
+      e.mem[_t_26 + 2] = _o_280;
+      e.mem[_t_26 + 3] = _o_281;
+      e.mem[_t_26 + 4] = _o_282;
+      e.mem[_t_26 + 5] = _o_283;
+      e.mem[_t_26 + 6] = _o_284;
+      e.mem[_t_26 + 7] = _o_285;
+      e.mem[_t_26 + 8] = _o_286;
+      e.mem[_t_26 + 9] = _o_287;
+      e.mem[_t_26 + 10] = _o_288;
+      e.mem[_t_26 + 11] = _o_289;
+      e.mem[_t_26 + 12] = _o_290;
+      e.mem[_t_26 + 13] = _o_291;
+      e.mem[_t_26 + 14] = _o_292;
+      e.mem[_t_26 + 15] = _o_293;
+      e.mem[_t_26 + 16] = _lq_7;
+      e.mem[_t_26 + 17] = _o_294;
+      e.mem[_t_26 + 18] = _f_47;
+      e.mem[_t_26 + 19] = _h_22;
+      e.mem[_t_26 + 20] = _k_23;
+      e.mem[_t_26 + 21] = _o_295;
+      e.mem[_t_26 + 22] = _o_296;
+      e.mem[_t_26 + 23] = _o_297;
+      e.mem[_t_26 + 24] = _h_23;
+      e.mem[_t_26 + 25] = _o_298;
+      e.mem[_t_26 + 26] = _nb_4;
+      e.mem[_t_26 + 27] = _h_24;
+      e.mem[_t_26 + 28] = _h_25;
+      WL_CONT = term_tsk(FID_main_k39, _t_26);
+      WL_IDX = 29;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
+      u64 _t_27 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
+      e.mem[_t_27 + 0] = _h_21;
+      e.mem[_t_27 + 1] = term_ctr(CID_SCon, STAT_OFF + 14);
+      return term_tsk(FID_String_append, _t_27);
+    }
+    r0 = _h_21;
+    r1 = term_ctr(CID_SCon, STAT_OFF + 14);
+    WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k39)
+    WL_POPN(29);
+    Term _o_299 = STK(0);
+    Term _f_48 = STK(1);
+    u32 _o_300 = STK(2);
+    u32 _o_301 = STK(3);
+    u32 _o_302 = STK(4);
+    u32 _o_303 = STK(5);
+    u32 _o_304 = STK(6);
+    u32 _o_305 = STK(7);
+    u32 _o_306 = STK(8);
+    u32 _o_307 = STK(9);
+    u32 _o_308 = STK(10);
+    u32 _o_309 = STK(11);
+    u32 _o_310 = STK(12);
+    u32 _o_311 = STK(13);
+    u32 _o_312 = STK(14);
+    u32 _o_313 = STK(15);
+    u32 _lq_8 = STK(16);
+    u32 _o_314 = STK(17);
+    u32 _f_49 = STK(18);
+    u32 _h_27 = STK(19);
+    u32 _k_24 = STK(20);
+    u32 _o_315 = STK(21);
+    u32 _o_316 = STK(22);
+    u32 _o_317 = STK(23);
+    u32 _h_28 = STK(24);
+    u32 _o_318 = STK(25);
+    u32 _nb_5 = STK(26);
+    Term _h_29 = STK(27);
+    Term _h_30 = STK(28);
+    Term _h_26 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(30);
+      STK(0) = _o_299;
+      STK(1) = _f_48;
+      STK(2) = _o_300;
+      STK(3) = _o_301;
+      STK(4) = _o_302;
+      STK(5) = _o_303;
+      STK(6) = _o_304;
+      STK(7) = _o_305;
+      STK(8) = _o_306;
+      STK(9) = _o_307;
+      STK(10) = _o_308;
+      STK(11) = _o_309;
+      STK(12) = _o_310;
+      STK(13) = _o_311;
+      STK(14) = _o_312;
+      STK(15) = _o_313;
+      STK(16) = _lq_8;
+      STK(17) = _o_314;
+      STK(18) = _f_49;
+      STK(19) = _h_27;
+      STK(20) = _k_24;
+      STK(21) = _o_315;
+      STK(22) = _o_316;
+      STK(23) = _o_317;
+      STK(24) = _h_28;
+      STK(25) = _o_318;
+      STK(26) = _nb_5;
+      STK(27) = _h_29;
+      STK(28) = _h_30;
+      STK(29) = FID_main_k41;
+      WL_PUSHN(30);
+    } else {
+      u64 _t_28 = task_node(e, FID_main_k41, WL_CONT, WL_IDX, 1);
+      e.mem[_t_28 + 0] = _o_299;
+      e.mem[_t_28 + 1] = _f_48;
+      e.mem[_t_28 + 2] = _o_300;
+      e.mem[_t_28 + 3] = _o_301;
+      e.mem[_t_28 + 4] = _o_302;
+      e.mem[_t_28 + 5] = _o_303;
+      e.mem[_t_28 + 6] = _o_304;
+      e.mem[_t_28 + 7] = _o_305;
+      e.mem[_t_28 + 8] = _o_306;
+      e.mem[_t_28 + 9] = _o_307;
+      e.mem[_t_28 + 10] = _o_308;
+      e.mem[_t_28 + 11] = _o_309;
+      e.mem[_t_28 + 12] = _o_310;
+      e.mem[_t_28 + 13] = _o_311;
+      e.mem[_t_28 + 14] = _o_312;
+      e.mem[_t_28 + 15] = _o_313;
+      e.mem[_t_28 + 16] = _lq_8;
+      e.mem[_t_28 + 17] = _o_314;
+      e.mem[_t_28 + 18] = _f_49;
+      e.mem[_t_28 + 19] = _h_27;
+      e.mem[_t_28 + 20] = _k_24;
+      e.mem[_t_28 + 21] = _o_315;
+      e.mem[_t_28 + 22] = _o_316;
+      e.mem[_t_28 + 23] = _o_317;
+      e.mem[_t_28 + 24] = _h_28;
+      e.mem[_t_28 + 25] = _o_318;
+      e.mem[_t_28 + 26] = _nb_5;
+      e.mem[_t_28 + 27] = _h_29;
+      e.mem[_t_28 + 28] = _h_30;
+      WL_CONT = term_tsk(FID_main_k41, _t_28);
+      WL_IDX = 29;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
+      u64 _t_29 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
+      e.mem[_t_29 + 0] = term_ctr(CID_SCon, STAT_OFF + 120);
+      e.mem[_t_29 + 1] = _h_26;
+      return term_tsk(FID_String_append, _t_29);
+    }
+    r0 = term_ctr(CID_SCon, STAT_OFF + 120);
+    r1 = _h_26;
+    WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k41)
+    WL_POPN(29);
+    Term _o_319 = STK(0);
+    Term _f_50 = STK(1);
+    u32 _o_320 = STK(2);
+    u32 _o_321 = STK(3);
+    u32 _o_322 = STK(4);
+    u32 _o_323 = STK(5);
+    u32 _o_324 = STK(6);
+    u32 _o_325 = STK(7);
+    u32 _o_326 = STK(8);
+    u32 _o_327 = STK(9);
+    u32 _o_328 = STK(10);
+    u32 _o_329 = STK(11);
+    u32 _o_330 = STK(12);
+    u32 _o_331 = STK(13);
+    u32 _o_332 = STK(14);
+    u32 _o_333 = STK(15);
+    u32 _lq_9 = STK(16);
+    u32 _o_334 = STK(17);
+    u32 _f_51 = STK(18);
+    u32 _h_32 = STK(19);
+    u32 _k_25 = STK(20);
+    u32 _o_335 = STK(21);
+    u32 _o_336 = STK(22);
+    u32 _o_337 = STK(23);
+    u32 _h_33 = STK(24);
+    u32 _o_338 = STK(25);
+    u32 _nb_6 = STK(26);
+    Term _h_34 = STK(27);
+    Term _h_35 = STK(28);
+    Term _h_31 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(29);
+      STK(0) = _o_319;
+      STK(1) = _f_50;
+      STK(2) = _o_320;
+      STK(3) = _o_321;
+      STK(4) = _o_322;
+      STK(5) = _o_323;
+      STK(6) = _o_324;
+      STK(7) = _o_325;
+      STK(8) = _o_326;
+      STK(9) = _o_327;
+      STK(10) = _o_328;
+      STK(11) = _o_329;
+      STK(12) = _o_330;
+      STK(13) = _o_331;
+      STK(14) = _o_332;
+      STK(15) = _o_333;
+      STK(16) = _lq_9;
+      STK(17) = _o_334;
+      STK(18) = _f_51;
+      STK(19) = _h_32;
+      STK(20) = _k_25;
+      STK(21) = _o_335;
+      STK(22) = _o_336;
+      STK(23) = _o_337;
+      STK(24) = _h_33;
+      STK(25) = _o_338;
+      STK(26) = _nb_6;
+      STK(27) = _h_34;
+      STK(28) = FID_main_k43;
+      WL_PUSHN(29);
+    } else {
+      u64 _t_30 = task_node(e, FID_main_k43, WL_CONT, WL_IDX, 1);
+      e.mem[_t_30 + 0] = _o_319;
+      e.mem[_t_30 + 1] = _f_50;
+      e.mem[_t_30 + 2] = _o_320;
+      e.mem[_t_30 + 3] = _o_321;
+      e.mem[_t_30 + 4] = _o_322;
+      e.mem[_t_30 + 5] = _o_323;
+      e.mem[_t_30 + 6] = _o_324;
+      e.mem[_t_30 + 7] = _o_325;
+      e.mem[_t_30 + 8] = _o_326;
+      e.mem[_t_30 + 9] = _o_327;
+      e.mem[_t_30 + 10] = _o_328;
+      e.mem[_t_30 + 11] = _o_329;
+      e.mem[_t_30 + 12] = _o_330;
+      e.mem[_t_30 + 13] = _o_331;
+      e.mem[_t_30 + 14] = _o_332;
+      e.mem[_t_30 + 15] = _o_333;
+      e.mem[_t_30 + 16] = _lq_9;
+      e.mem[_t_30 + 17] = _o_334;
+      e.mem[_t_30 + 18] = _f_51;
+      e.mem[_t_30 + 19] = _h_32;
+      e.mem[_t_30 + 20] = _k_25;
+      e.mem[_t_30 + 21] = _o_335;
+      e.mem[_t_30 + 22] = _o_336;
+      e.mem[_t_30 + 23] = _o_337;
+      e.mem[_t_30 + 24] = _h_33;
+      e.mem[_t_30 + 25] = _o_338;
+      e.mem[_t_30 + 26] = _nb_6;
+      e.mem[_t_30 + 27] = _h_34;
+      WL_CONT = term_tsk(FID_main_k43, _t_30);
+      WL_IDX = 28;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
+      u64 _t_31 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
+      e.mem[_t_31 + 0] = _h_35;
+      e.mem[_t_31 + 1] = _h_31;
+      return term_tsk(FID_String_append, _t_31);
+    }
+    r0 = _h_35;
+    r1 = _h_31;
+    WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k43)
     WL_POPN(28);
-    Term _o_306 = STK(0);
-    Term _f_30 = STK(1);
-    u32 _o_307 = STK(2);
-    u32 _o_308 = STK(3);
-    u32 _o_309 = STK(4);
-    u32 _o_310 = STK(5);
-    u32 _o_311 = STK(6);
-    u32 _o_312 = STK(7);
-    u32 _o_313 = STK(8);
-    u32 _o_314 = STK(9);
-    u32 _o_315 = STK(10);
-    u32 _o_316 = STK(11);
-    u32 _o_317 = STK(12);
-    u32 _o_318 = STK(13);
-    u32 _o_319 = STK(14);
-    u32 _o_320 = STK(15);
+    Term _o_339 = STK(0);
+    Term _f_52 = STK(1);
+    u32 _o_340 = STK(2);
+    u32 _o_341 = STK(3);
+    u32 _o_342 = STK(4);
+    u32 _o_343 = STK(5);
+    u32 _o_344 = STK(6);
+    u32 _o_345 = STK(7);
+    u32 _o_346 = STK(8);
+    u32 _o_347 = STK(9);
+    u32 _o_348 = STK(10);
+    u32 _o_349 = STK(11);
+    u32 _o_350 = STK(12);
+    u32 _o_351 = STK(13);
+    u32 _o_352 = STK(14);
+    u32 _o_353 = STK(15);
+    u32 _lq_10 = STK(16);
+    u32 _o_354 = STK(17);
+    u32 _f_53 = STK(18);
+    u32 _h_37 = STK(19);
+    u32 _k_26 = STK(20);
+    u32 _o_355 = STK(21);
+    u32 _o_356 = STK(22);
+    u32 _o_357 = STK(23);
+    u32 _h_38 = STK(24);
+    u32 _o_358 = STK(25);
+    u32 _nb_7 = STK(26);
+    Term _h_39 = STK(27);
+    Term _h_36 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(29);
+      STK(0) = _o_339;
+      STK(1) = _f_52;
+      STK(2) = _o_340;
+      STK(3) = _o_341;
+      STK(4) = _o_342;
+      STK(5) = _o_343;
+      STK(6) = _o_344;
+      STK(7) = _o_345;
+      STK(8) = _o_346;
+      STK(9) = _o_347;
+      STK(10) = _o_348;
+      STK(11) = _o_349;
+      STK(12) = _o_350;
+      STK(13) = _o_351;
+      STK(14) = _o_352;
+      STK(15) = _o_353;
+      STK(16) = _lq_10;
+      STK(17) = _o_354;
+      STK(18) = _f_53;
+      STK(19) = _h_37;
+      STK(20) = _k_26;
+      STK(21) = _o_355;
+      STK(22) = _o_356;
+      STK(23) = _o_357;
+      STK(24) = _h_38;
+      STK(25) = _o_358;
+      STK(26) = _nb_7;
+      STK(27) = _h_39;
+      STK(28) = FID_main_k45;
+      WL_PUSHN(29);
+    } else {
+      u64 _t_32 = task_node(e, FID_main_k45, WL_CONT, WL_IDX, 1);
+      e.mem[_t_32 + 0] = _o_339;
+      e.mem[_t_32 + 1] = _f_52;
+      e.mem[_t_32 + 2] = _o_340;
+      e.mem[_t_32 + 3] = _o_341;
+      e.mem[_t_32 + 4] = _o_342;
+      e.mem[_t_32 + 5] = _o_343;
+      e.mem[_t_32 + 6] = _o_344;
+      e.mem[_t_32 + 7] = _o_345;
+      e.mem[_t_32 + 8] = _o_346;
+      e.mem[_t_32 + 9] = _o_347;
+      e.mem[_t_32 + 10] = _o_348;
+      e.mem[_t_32 + 11] = _o_349;
+      e.mem[_t_32 + 12] = _o_350;
+      e.mem[_t_32 + 13] = _o_351;
+      e.mem[_t_32 + 14] = _o_352;
+      e.mem[_t_32 + 15] = _o_353;
+      e.mem[_t_32 + 16] = _lq_10;
+      e.mem[_t_32 + 17] = _o_354;
+      e.mem[_t_32 + 18] = _f_53;
+      e.mem[_t_32 + 19] = _h_37;
+      e.mem[_t_32 + 20] = _k_26;
+      e.mem[_t_32 + 21] = _o_355;
+      e.mem[_t_32 + 22] = _o_356;
+      e.mem[_t_32 + 23] = _o_357;
+      e.mem[_t_32 + 24] = _h_38;
+      e.mem[_t_32 + 25] = _o_358;
+      e.mem[_t_32 + 26] = _nb_7;
+      e.mem[_t_32 + 27] = _h_39;
+      WL_CONT = term_tsk(FID_main_k45, _t_32);
+      WL_IDX = 28;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_String_append)) {
+      u64 _t_33 = task_node(e, FID_String_append, WL_CONT, WL_IDX, 0);
+      e.mem[_t_33 + 0] = term_ctr(CID_SCon, STAT_OFF + 142);
+      e.mem[_t_33 + 1] = _h_36;
+      return term_tsk(FID_String_append, _t_33);
+    }
+    r0 = term_ctr(CID_SCon, STAT_OFF + 142);
+    r1 = _h_36;
+    WL_JMP(FID_String_append);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k45)
+    WL_POPN(28);
+    Term _o_359 = STK(0);
+    Term _f_54 = STK(1);
+    u32 _o_360 = STK(2);
+    u32 _o_361 = STK(3);
+    u32 _o_362 = STK(4);
+    u32 _o_363 = STK(5);
+    u32 _o_364 = STK(6);
+    u32 _o_365 = STK(7);
+    u32 _o_366 = STK(8);
+    u32 _o_367 = STK(9);
+    u32 _o_368 = STK(10);
+    u32 _o_369 = STK(11);
+    u32 _o_370 = STK(12);
+    u32 _o_371 = STK(13);
+    u32 _o_372 = STK(14);
+    u32 _o_373 = STK(15);
+    u32 _lq_11 = STK(16);
+    u32 _o_374 = STK(17);
+    u32 _f_55 = STK(18);
+    u32 _h_41 = STK(19);
+    u32 _k_27 = STK(20);
+    u32 _o_375 = STK(21);
+    u32 _o_376 = STK(22);
+    u32 _o_377 = STK(23);
+    u32 _h_42 = STK(24);
+    u32 _o_378 = STK(25);
+    u32 _nb_8 = STK(26);
+    Term _h_43 = STK(27);
+    Term _h_40 = r0;
+    WL_OPEN
+    if (seq) {
+      WL_ROOM(30);
+      STK(0) = _o_359;
+      STK(1) = _f_54;
+      STK(2) = _o_360;
+      STK(3) = _o_361;
+      STK(4) = _o_362;
+      STK(5) = _o_363;
+      STK(6) = _o_364;
+      STK(7) = _o_365;
+      STK(8) = _o_366;
+      STK(9) = _o_367;
+      STK(10) = _o_368;
+      STK(11) = _o_369;
+      STK(12) = _o_370;
+      STK(13) = _o_371;
+      STK(14) = _o_372;
+      STK(15) = _o_373;
+      STK(16) = _lq_11;
+      STK(17) = _o_374;
+      STK(18) = _f_55;
+      STK(19) = _h_41;
+      STK(20) = _k_27;
+      STK(21) = _o_375;
+      STK(22) = _o_376;
+      STK(23) = _o_377;
+      STK(24) = _h_42;
+      STK(25) = _o_378;
+      STK(26) = _nb_8;
+      STK(27) = _h_43;
+      STK(28) = _h_40;
+      STK(29) = FID_main_k47;
+      WL_PUSHN(30);
+    } else {
+      u64 _t_34 = task_node(e, FID_main_k47, WL_CONT, WL_IDX, 1);
+      e.mem[_t_34 + 0] = _o_359;
+      e.mem[_t_34 + 1] = _f_54;
+      e.mem[_t_34 + 2] = _o_360;
+      e.mem[_t_34 + 3] = _o_361;
+      e.mem[_t_34 + 4] = _o_362;
+      e.mem[_t_34 + 5] = _o_363;
+      e.mem[_t_34 + 6] = _o_364;
+      e.mem[_t_34 + 7] = _o_365;
+      e.mem[_t_34 + 8] = _o_366;
+      e.mem[_t_34 + 9] = _o_367;
+      e.mem[_t_34 + 10] = _o_368;
+      e.mem[_t_34 + 11] = _o_369;
+      e.mem[_t_34 + 12] = _o_370;
+      e.mem[_t_34 + 13] = _o_371;
+      e.mem[_t_34 + 14] = _o_372;
+      e.mem[_t_34 + 15] = _o_373;
+      e.mem[_t_34 + 16] = _lq_11;
+      e.mem[_t_34 + 17] = _o_374;
+      e.mem[_t_34 + 18] = _f_55;
+      e.mem[_t_34 + 19] = _h_41;
+      e.mem[_t_34 + 20] = _k_27;
+      e.mem[_t_34 + 21] = _o_375;
+      e.mem[_t_34 + 22] = _o_376;
+      e.mem[_t_34 + 23] = _o_377;
+      e.mem[_t_34 + 24] = _h_42;
+      e.mem[_t_34 + 25] = _o_378;
+      e.mem[_t_34 + 26] = _nb_8;
+      e.mem[_t_34 + 27] = _h_43;
+      e.mem[_t_34 + 28] = _h_40;
+      WL_CONT = term_tsk(FID_main_k47, _t_34);
+      WL_IDX = 29;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_names_line)) {
+      u64 _t_35 = task_node(e, FID_names_line, WL_CONT, WL_IDX, 0);
+      e.mem[_t_35 + 0] = _f_54;
+      e.mem[_t_35 + 1] = term_ctr(CID_Con, STAT_OFF + 144);
+      return term_tsk(FID_names_line, _t_35);
+    }
+    r0 = _f_54;
+    r1 = term_ctr(CID_Con, STAT_OFF + 144);
+    WL_JMP(FID_names_line);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k47)
+    WL_POPN(29);
+    Term _o_379 = STK(0);
+    Term _f_56 = STK(1);
+    u32 _o_380 = STK(2);
+    u32 _o_381 = STK(3);
+    u32 _o_382 = STK(4);
+    u32 _o_383 = STK(5);
+    u32 _o_384 = STK(6);
+    u32 _o_385 = STK(7);
+    u32 _o_386 = STK(8);
+    u32 _o_387 = STK(9);
+    u32 _o_388 = STK(10);
+    u32 _o_389 = STK(11);
+    u32 _o_390 = STK(12);
+    u32 _o_391 = STK(13);
+    u32 _o_392 = STK(14);
+    u32 _o_393 = STK(15);
+    u32 _lq_12 = STK(16);
+    u32 _o_394 = STK(17);
+    u32 _f_57 = STK(18);
+    u32 _h_45 = STK(19);
+    u32 _k_28 = STK(20);
+    u32 _o_395 = STK(21);
+    u32 _o_396 = STK(22);
+    u32 _o_397 = STK(23);
+    u32 _h_46 = STK(24);
+    u32 _o_398 = STK(25);
+    u32 _nb_9 = STK(26);
+    Term _h_47 = STK(27);
+    Term _h_48 = STK(28);
+    Term _h_44 = r0;
+    WL_OPEN
+    Term _o_399[1];
+    if (spin_str_bytes(e, _o_399, _h_48, term_pak(CID_Nil, 0)) == 0) {
+      return 0;
+    }
+    if (seq) {
+      WL_ROOM(29);
+      STK(0) = _o_379;
+      STK(1) = _f_56;
+      STK(2) = _o_380;
+      STK(3) = _o_381;
+      STK(4) = _o_382;
+      STK(5) = _o_383;
+      STK(6) = _o_384;
+      STK(7) = _o_385;
+      STK(8) = _o_386;
+      STK(9) = _o_387;
+      STK(10) = _o_388;
+      STK(11) = _o_389;
+      STK(12) = _o_390;
+      STK(13) = _o_391;
+      STK(14) = _o_392;
+      STK(15) = _o_393;
+      STK(16) = _lq_12;
+      STK(17) = _o_394;
+      STK(18) = _f_57;
+      STK(19) = _h_45;
+      STK(20) = _k_28;
+      STK(21) = _o_395;
+      STK(22) = _o_396;
+      STK(23) = _o_397;
+      STK(24) = _h_46;
+      STK(25) = _o_398;
+      STK(26) = _nb_9;
+      STK(27) = _h_47;
+      STK(28) = FID_main_k49;
+      WL_PUSHN(29);
+    } else {
+      u64 _t_36 = task_node(e, FID_main_k49, WL_CONT, WL_IDX, 1);
+      e.mem[_t_36 + 0] = _o_379;
+      e.mem[_t_36 + 1] = _f_56;
+      e.mem[_t_36 + 2] = _o_380;
+      e.mem[_t_36 + 3] = _o_381;
+      e.mem[_t_36 + 4] = _o_382;
+      e.mem[_t_36 + 5] = _o_383;
+      e.mem[_t_36 + 6] = _o_384;
+      e.mem[_t_36 + 7] = _o_385;
+      e.mem[_t_36 + 8] = _o_386;
+      e.mem[_t_36 + 9] = _o_387;
+      e.mem[_t_36 + 10] = _o_388;
+      e.mem[_t_36 + 11] = _o_389;
+      e.mem[_t_36 + 12] = _o_390;
+      e.mem[_t_36 + 13] = _o_391;
+      e.mem[_t_36 + 14] = _o_392;
+      e.mem[_t_36 + 15] = _o_393;
+      e.mem[_t_36 + 16] = _lq_12;
+      e.mem[_t_36 + 17] = _o_394;
+      e.mem[_t_36 + 18] = _f_57;
+      e.mem[_t_36 + 19] = _h_45;
+      e.mem[_t_36 + 20] = _k_28;
+      e.mem[_t_36 + 21] = _o_395;
+      e.mem[_t_36 + 22] = _o_396;
+      e.mem[_t_36 + 23] = _o_397;
+      e.mem[_t_36 + 24] = _h_46;
+      e.mem[_t_36 + 25] = _o_398;
+      e.mem[_t_36 + 26] = _nb_9;
+      e.mem[_t_36 + 27] = _h_47;
+      WL_CONT = term_tsk(FID_main_k49, _t_36);
+      WL_IDX = 28;
+    }
+    if (!DEVICE && !seq && fid_nofk(FID_bytes_app)) {
+      u64 _t_37 = task_node(e, FID_bytes_app, WL_CONT, WL_IDX, 0);
+      e.mem[_t_37 + 0] = _o_399[0];
+      e.mem[_t_37 + 1] = _h_44;
+      return term_tsk(FID_bytes_app, _t_37);
+    }
+    r0 = _o_399[0];
+    r1 = _h_44;
+    WL_JMP(FID_bytes_app);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_main_k49)
+    WL_POPN(28);
+    Term _o_400 = STK(0);
+    Term _f_58 = STK(1);
+    u32 _o_401 = STK(2);
+    u32 _o_402 = STK(3);
+    u32 _o_403 = STK(4);
+    u32 _o_404 = STK(5);
+    u32 _o_405 = STK(6);
+    u32 _o_406 = STK(7);
+    u32 _o_407 = STK(8);
+    u32 _o_408 = STK(9);
+    u32 _o_409 = STK(10);
+    u32 _o_410 = STK(11);
+    u32 _o_411 = STK(12);
+    u32 _o_412 = STK(13);
+    u32 _o_413 = STK(14);
+    u32 _o_414 = STK(15);
     u32 _lq_13 = STK(16);
-    u32 _o_321 = STK(17);
-    u32 _f_31 = STK(18);
-    u32 _h_46 = STK(19);
-    u32 _k_19 = STK(20);
-    u32 _o_322 = STK(21);
-    u32 _o_323 = STK(22);
-    u32 _o_324 = STK(23);
-    u32 _h_47 = STK(24);
-    u32 _o_325 = STK(25);
+    u32 _o_415 = STK(17);
+    u32 _f_59 = STK(18);
+    u32 _h_49 = STK(19);
+    u32 _k_29 = STK(20);
+    u32 _o_416 = STK(21);
+    u32 _o_417 = STK(22);
+    u32 _o_418 = STK(23);
+    u32 _h_50 = STK(24);
+    u32 _o_419 = STK(25);
     u32 _nb_10 = STK(26);
-    Term _h_48 = STK(27);
+    Term _h_51 = STK(27);
     Term _hdr_0 = r0;
     WL_OPEN
-    u64 _nd_3 = heap_alloc(e, 5);
-    e.mem[_nd_3 + 0] = _o_306;
-    e.mem[_nd_3 + 1] = _f_30;
-    e.mem[_nd_3 + 2] = _o_307;
-    e.mem[_nd_3 + 3] = _o_308;
-    e.mem[_nd_3 + 4] = _o_309;
-    e.mem[_nd_3 + 5] = _o_310;
-    e.mem[_nd_3 + 6] = _o_311;
-    e.mem[_nd_3 + 7] = _o_312;
-    e.mem[_nd_3 + 8] = _o_313;
-    e.mem[_nd_3 + 9] = _o_314;
-    e.mem[_nd_3 + 10] = _o_315;
-    e.mem[_nd_3 + 11] = _o_316;
-    e.mem[_nd_3 + 12] = _o_317;
-    e.mem[_nd_3 + 13] = _o_318;
-    e.mem[_nd_3 + 14] = _o_319;
-    e.mem[_nd_3 + 15] = _o_320;
-    e.mem[_nd_3 + 16] = _lq_13;
-    e.mem[_nd_3 + 17] = _o_321;
-    e.mem[_nd_3 + 18] = _f_31;
-    e.mem[_nd_3 + 19] = _h_46;
-    e.mem[_nd_3 + 20] = _k_19;
-    e.mem[_nd_3 + 21] = _o_322;
-    e.mem[_nd_3 + 22] = _o_323;
-    e.mem[_nd_3 + 23] = _o_324;
-    e.mem[_nd_3 + 24] = _h_47;
-    e.mem[_nd_3 + 25] = _o_325;
-    e.mem[_nd_3 + 26] = _nb_10;
-    e.mem[_nd_3 + 27] = _h_48;
-    e.mem[_nd_3 + 28] = _hdr_0;
-    r0 = term_clo(FID_main_c38, _nd_3);
+    u64 _nd_12 = heap_alloc(e, 5);
+    e.mem[_nd_12 + 0] = _o_400;
+    e.mem[_nd_12 + 1] = _f_58;
+    e.mem[_nd_12 + 2] = _o_401;
+    e.mem[_nd_12 + 3] = _o_402;
+    e.mem[_nd_12 + 4] = _o_403;
+    e.mem[_nd_12 + 5] = _o_404;
+    e.mem[_nd_12 + 6] = _o_405;
+    e.mem[_nd_12 + 7] = _o_406;
+    e.mem[_nd_12 + 8] = _o_407;
+    e.mem[_nd_12 + 9] = _o_408;
+    e.mem[_nd_12 + 10] = _o_409;
+    e.mem[_nd_12 + 11] = _o_410;
+    e.mem[_nd_12 + 12] = _o_411;
+    e.mem[_nd_12 + 13] = _o_412;
+    e.mem[_nd_12 + 14] = _o_413;
+    e.mem[_nd_12 + 15] = _o_414;
+    e.mem[_nd_12 + 16] = _lq_13;
+    e.mem[_nd_12 + 17] = _o_415;
+    e.mem[_nd_12 + 18] = _f_59;
+    e.mem[_nd_12 + 19] = _h_49;
+    e.mem[_nd_12 + 20] = _k_29;
+    e.mem[_nd_12 + 21] = _o_416;
+    e.mem[_nd_12 + 22] = _o_417;
+    e.mem[_nd_12 + 23] = _o_418;
+    e.mem[_nd_12 + 24] = _h_50;
+    e.mem[_nd_12 + 25] = _o_419;
+    e.mem[_nd_12 + 26] = _nb_10;
+    e.mem[_nd_12 + 27] = _h_51;
+    e.mem[_nd_12 + 28] = _hdr_0;
+    r0 = term_clo(FID_main_c50, _nd_12);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c38)
-    Term _o_326 = r0;
-    Term _f_32 = r1;
-    u32 _o_327 = r2;
-    u32 _o_328 = r3;
-    u32 _o_329 = r4;
-    u32 _o_330 = r5;
-    u32 _o_331 = r6;
-    u32 _o_332 = r7;
-    u32 _o_333 = r8;
-    u32 _o_334 = r9;
-    u32 _o_335 = r10;
-    u32 _o_336 = r11;
-    u32 _o_337 = r12;
-    u32 _o_338 = r13;
-    u32 _o_339 = r14;
-    u32 _o_340 = r15;
+  WL_CASE(FID_main_c50)
+    Term _o_420 = r0;
+    Term _f_60 = r1;
+    u32 _o_421 = r2;
+    u32 _o_422 = r3;
+    u32 _o_423 = r4;
+    u32 _o_424 = r5;
+    u32 _o_425 = r6;
+    u32 _o_426 = r7;
+    u32 _o_427 = r8;
+    u32 _o_428 = r9;
+    u32 _o_429 = r10;
+    u32 _o_430 = r11;
+    u32 _o_431 = r12;
+    u32 _o_432 = r13;
+    u32 _o_433 = r14;
+    u32 _o_434 = r15;
     u32 _lq_14 = r16;
-    u32 _o_341 = r17;
-    u32 _f_33 = r18;
-    u32 _h_49 = r19;
-    u32 _k_20 = r20;
-    u32 _o_342 = r21;
-    u32 _o_343 = r22;
-    u32 _o_344 = r23;
-    u32 _h_50 = r24;
-    u32 _o_345 = r25;
+    u32 _o_435 = r17;
+    u32 _f_61 = r18;
+    u32 _h_52 = r19;
+    u32 _k_30 = r20;
+    u32 _o_436 = r21;
+    u32 _o_437 = r22;
+    u32 _o_438 = r23;
+    u32 _h_53 = r24;
+    u32 _o_439 = r25;
     u32 _nb_11 = r26;
-    Term _h_51 = r27;
+    Term _h_54 = r27;
     Term _hdr_1 = r28;
-    Term _x_4 = r29;
+    Term _x_21 = r29;
     WL_OPEN
-    u64 _nd_4 = heap_alloc(e, 1);
-    e.mem[_nd_4 + 0] = _o_326;
-    e.mem[_nd_4 + 1] = term_ctr(CID_SCon, STAT_OFF + 146);
-    Term _o_346[1];
-    if (spin_IO_try(e, _o_346, term_clo(FID_File_open, _nd_4)) == 0) {
+    u64 _nd_13 = heap_alloc(e, 1);
+    e.mem[_nd_13 + 0] = _o_420;
+    e.mem[_nd_13 + 1] = term_ctr(CID_SCon, STAT_OFF + 146);
+    Term _o_440[1];
+    if (spin_IO_try(e, _o_440, term_clo(FID_File_open, _nd_13)) == 0) {
       return 0;
     }
-    u64 _nd_5 = heap_alloc(e, 5);
-    e.mem[_nd_5 + 0] = _f_32;
-    e.mem[_nd_5 + 1] = _o_327;
-    e.mem[_nd_5 + 2] = _o_328;
-    e.mem[_nd_5 + 3] = _o_329;
-    e.mem[_nd_5 + 4] = _o_330;
-    e.mem[_nd_5 + 5] = _o_331;
-    e.mem[_nd_5 + 6] = _o_332;
-    e.mem[_nd_5 + 7] = _o_333;
-    e.mem[_nd_5 + 8] = _o_334;
-    e.mem[_nd_5 + 9] = _o_335;
-    e.mem[_nd_5 + 10] = _o_336;
-    e.mem[_nd_5 + 11] = _o_337;
-    e.mem[_nd_5 + 12] = _o_338;
-    e.mem[_nd_5 + 13] = _o_339;
-    e.mem[_nd_5 + 14] = _o_340;
-    e.mem[_nd_5 + 15] = _lq_14;
-    e.mem[_nd_5 + 16] = _o_341;
-    e.mem[_nd_5 + 17] = _f_33;
-    e.mem[_nd_5 + 18] = _h_49;
-    e.mem[_nd_5 + 19] = _k_20;
-    e.mem[_nd_5 + 20] = _o_342;
-    e.mem[_nd_5 + 21] = _o_343;
-    e.mem[_nd_5 + 22] = _o_344;
-    e.mem[_nd_5 + 23] = _h_50;
-    e.mem[_nd_5 + 24] = _o_345;
-    e.mem[_nd_5 + 25] = _nb_11;
-    e.mem[_nd_5 + 26] = _h_51;
-    e.mem[_nd_5 + 27] = _hdr_1;
+    u64 _nd_14 = heap_alloc(e, 5);
+    e.mem[_nd_14 + 0] = _f_60;
+    e.mem[_nd_14 + 1] = _o_421;
+    e.mem[_nd_14 + 2] = _o_422;
+    e.mem[_nd_14 + 3] = _o_423;
+    e.mem[_nd_14 + 4] = _o_424;
+    e.mem[_nd_14 + 5] = _o_425;
+    e.mem[_nd_14 + 6] = _o_426;
+    e.mem[_nd_14 + 7] = _o_427;
+    e.mem[_nd_14 + 8] = _o_428;
+    e.mem[_nd_14 + 9] = _o_429;
+    e.mem[_nd_14 + 10] = _o_430;
+    e.mem[_nd_14 + 11] = _o_431;
+    e.mem[_nd_14 + 12] = _o_432;
+    e.mem[_nd_14 + 13] = _o_433;
+    e.mem[_nd_14 + 14] = _o_434;
+    e.mem[_nd_14 + 15] = _lq_14;
+    e.mem[_nd_14 + 16] = _o_435;
+    e.mem[_nd_14 + 17] = _f_61;
+    e.mem[_nd_14 + 18] = _h_52;
+    e.mem[_nd_14 + 19] = _k_30;
+    e.mem[_nd_14 + 20] = _o_436;
+    e.mem[_nd_14 + 21] = _o_437;
+    e.mem[_nd_14 + 22] = _o_438;
+    e.mem[_nd_14 + 23] = _h_53;
+    e.mem[_nd_14 + 24] = _o_439;
+    e.mem[_nd_14 + 25] = _nb_11;
+    e.mem[_nd_14 + 26] = _h_54;
+    e.mem[_nd_14 + 27] = _hdr_1;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_44 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_44 + 0] = _o_346[0];
-      e.mem[_t_44 + 1] = term_clo(FID_main_c39, _nd_5);
-      e.mem[_t_44 + 2] = _x_4;
-      return term_tsk(FID_IO_bind, _t_44);
+      u64 _t_48 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_48 + 0] = _o_440[0];
+      e.mem[_t_48 + 1] = term_clo(FID_main_c51, _nd_14);
+      e.mem[_t_48 + 2] = _x_21;
+      return term_tsk(FID_IO_bind, _t_48);
     }
-    r0 = _o_346[0];
-    r1 = term_clo(FID_main_c39, _nd_5);
-    r2 = _x_4;
+    r0 = _o_440[0];
+    r1 = term_clo(FID_main_c51, _nd_14);
+    r2 = _x_21;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c39)
-    Term _f_34 = r0;
-    u32 _o_347 = r1;
-    u32 _o_348 = r2;
-    u32 _o_349 = r3;
-    u32 _o_350 = r4;
-    u32 _o_351 = r5;
-    u32 _o_352 = r6;
-    u32 _o_353 = r7;
-    u32 _o_354 = r8;
-    u32 _o_355 = r9;
-    u32 _o_356 = r10;
-    u32 _o_357 = r11;
-    u32 _o_358 = r12;
-    u32 _o_359 = r13;
-    u32 _o_360 = r14;
+  WL_CASE(FID_main_c51)
+    Term _f_62 = r0;
+    u32 _o_441 = r1;
+    u32 _o_442 = r2;
+    u32 _o_443 = r3;
+    u32 _o_444 = r4;
+    u32 _o_445 = r5;
+    u32 _o_446 = r6;
+    u32 _o_447 = r7;
+    u32 _o_448 = r8;
+    u32 _o_449 = r9;
+    u32 _o_450 = r10;
+    u32 _o_451 = r11;
+    u32 _o_452 = r12;
+    u32 _o_453 = r13;
+    u32 _o_454 = r14;
     u32 _lq_15 = r15;
-    u32 _o_361 = r16;
-    u32 _f_35 = r17;
-    u32 _h_52 = r18;
-    u32 _k_21 = r19;
-    u32 _o_362 = r20;
-    u32 _o_363 = r21;
-    u32 _o_364 = r22;
-    u32 _h_53 = r23;
-    u32 _o_365 = r24;
+    u32 _o_455 = r16;
+    u32 _f_63 = r17;
+    u32 _h_55 = r18;
+    u32 _k_31 = r19;
+    u32 _o_456 = r20;
+    u32 _o_457 = r21;
+    u32 _o_458 = r22;
+    u32 _h_56 = r23;
+    u32 _o_459 = r24;
     u32 _nb_12 = r25;
-    Term _h_54 = r26;
+    Term _h_57 = r26;
     Term _hdr_2 = r27;
-    Term _x_5 = r28;
+    Term _x_22 = r28;
     WL_OPEN
     if (seq) {
       WL_ROOM(29);
-      STK(0) = _f_34;
-      STK(1) = _o_347;
-      STK(2) = _o_348;
-      STK(3) = _o_349;
-      STK(4) = _o_350;
-      STK(5) = _o_351;
-      STK(6) = _o_352;
-      STK(7) = _o_353;
-      STK(8) = _o_354;
-      STK(9) = _o_355;
-      STK(10) = _o_356;
-      STK(11) = _o_357;
-      STK(12) = _o_358;
-      STK(13) = _o_359;
-      STK(14) = _o_360;
+      STK(0) = _f_62;
+      STK(1) = _o_441;
+      STK(2) = _o_442;
+      STK(3) = _o_443;
+      STK(4) = _o_444;
+      STK(5) = _o_445;
+      STK(6) = _o_446;
+      STK(7) = _o_447;
+      STK(8) = _o_448;
+      STK(9) = _o_449;
+      STK(10) = _o_450;
+      STK(11) = _o_451;
+      STK(12) = _o_452;
+      STK(13) = _o_453;
+      STK(14) = _o_454;
       STK(15) = _lq_15;
-      STK(16) = _o_361;
-      STK(17) = _f_35;
-      STK(18) = _h_52;
-      STK(19) = _k_21;
-      STK(20) = _o_362;
-      STK(21) = _o_363;
-      STK(22) = _o_364;
-      STK(23) = _h_53;
-      STK(24) = _o_365;
+      STK(16) = _o_455;
+      STK(17) = _f_63;
+      STK(18) = _h_55;
+      STK(19) = _k_31;
+      STK(20) = _o_456;
+      STK(21) = _o_457;
+      STK(22) = _o_458;
+      STK(23) = _h_56;
+      STK(24) = _o_459;
       STK(25) = _nb_12;
-      STK(26) = _h_54;
-      STK(27) = _x_5;
-      STK(28) = FID_main_k41;
+      STK(26) = _h_57;
+      STK(27) = _x_22;
+      STK(28) = FID_main_k53;
       WL_PUSHN(29);
     } else {
-      u64 _t_34 = task_node(e, FID_main_k41, WL_CONT, WL_IDX, 1);
-      e.mem[_t_34 + 0] = _f_34;
-      e.mem[_t_34 + 1] = _o_347;
-      e.mem[_t_34 + 2] = _o_348;
-      e.mem[_t_34 + 3] = _o_349;
-      e.mem[_t_34 + 4] = _o_350;
-      e.mem[_t_34 + 5] = _o_351;
-      e.mem[_t_34 + 6] = _o_352;
-      e.mem[_t_34 + 7] = _o_353;
-      e.mem[_t_34 + 8] = _o_354;
-      e.mem[_t_34 + 9] = _o_355;
-      e.mem[_t_34 + 10] = _o_356;
-      e.mem[_t_34 + 11] = _o_357;
-      e.mem[_t_34 + 12] = _o_358;
-      e.mem[_t_34 + 13] = _o_359;
-      e.mem[_t_34 + 14] = _o_360;
-      e.mem[_t_34 + 15] = _lq_15;
-      e.mem[_t_34 + 16] = _o_361;
-      e.mem[_t_34 + 17] = _f_35;
-      e.mem[_t_34 + 18] = _h_52;
-      e.mem[_t_34 + 19] = _k_21;
-      e.mem[_t_34 + 20] = _o_362;
-      e.mem[_t_34 + 21] = _o_363;
-      e.mem[_t_34 + 22] = _o_364;
-      e.mem[_t_34 + 23] = _h_53;
-      e.mem[_t_34 + 24] = _o_365;
-      e.mem[_t_34 + 25] = _nb_12;
-      e.mem[_t_34 + 26] = _h_54;
-      e.mem[_t_34 + 27] = _x_5;
-      WL_CONT = term_tsk(FID_main_k41, _t_34);
+      u64 _t_38 = task_node(e, FID_main_k53, WL_CONT, WL_IDX, 1);
+      e.mem[_t_38 + 0] = _f_62;
+      e.mem[_t_38 + 1] = _o_441;
+      e.mem[_t_38 + 2] = _o_442;
+      e.mem[_t_38 + 3] = _o_443;
+      e.mem[_t_38 + 4] = _o_444;
+      e.mem[_t_38 + 5] = _o_445;
+      e.mem[_t_38 + 6] = _o_446;
+      e.mem[_t_38 + 7] = _o_447;
+      e.mem[_t_38 + 8] = _o_448;
+      e.mem[_t_38 + 9] = _o_449;
+      e.mem[_t_38 + 10] = _o_450;
+      e.mem[_t_38 + 11] = _o_451;
+      e.mem[_t_38 + 12] = _o_452;
+      e.mem[_t_38 + 13] = _o_453;
+      e.mem[_t_38 + 14] = _o_454;
+      e.mem[_t_38 + 15] = _lq_15;
+      e.mem[_t_38 + 16] = _o_455;
+      e.mem[_t_38 + 17] = _f_63;
+      e.mem[_t_38 + 18] = _h_55;
+      e.mem[_t_38 + 19] = _k_31;
+      e.mem[_t_38 + 20] = _o_456;
+      e.mem[_t_38 + 21] = _o_457;
+      e.mem[_t_38 + 22] = _o_458;
+      e.mem[_t_38 + 23] = _h_56;
+      e.mem[_t_38 + 24] = _o_459;
+      e.mem[_t_38 + 25] = _nb_12;
+      e.mem[_t_38 + 26] = _h_57;
+      e.mem[_t_38 + 27] = _x_22;
+      WL_CONT = term_tsk(FID_main_k53, _t_38);
       WL_IDX = 28;
     }
     if (!DEVICE && !seq && fid_nofk(FID_bytes_app)) {
-      u64 _t_35 = task_node(e, FID_bytes_app, WL_CONT, WL_IDX, 0);
-      e.mem[_t_35 + 0] = _hdr_2;
-      e.mem[_t_35 + 1] = term_ctr(CID_Con, STAT_OFF + 12);
-      return term_tsk(FID_bytes_app, _t_35);
+      u64 _t_39 = task_node(e, FID_bytes_app, WL_CONT, WL_IDX, 0);
+      e.mem[_t_39 + 0] = _hdr_2;
+      e.mem[_t_39 + 1] = term_ctr(CID_Con, STAT_OFF + 12);
+      return term_tsk(FID_bytes_app, _t_39);
     }
     r0 = _hdr_2;
     r1 = term_ctr(CID_Con, STAT_OFF + 12);
@@ -25880,736 +27465,736 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_k41)
+  WL_CASE(FID_main_k53)
     WL_POPN(28);
-    Term _f_36 = STK(0);
-    u32 _o_366 = STK(1);
-    u32 _o_367 = STK(2);
-    u32 _o_368 = STK(3);
-    u32 _o_369 = STK(4);
-    u32 _o_370 = STK(5);
-    u32 _o_371 = STK(6);
-    u32 _o_372 = STK(7);
-    u32 _o_373 = STK(8);
-    u32 _o_374 = STK(9);
-    u32 _o_375 = STK(10);
-    u32 _o_376 = STK(11);
-    u32 _o_377 = STK(12);
-    u32 _o_378 = STK(13);
-    u32 _o_379 = STK(14);
+    Term _f_64 = STK(0);
+    u32 _o_460 = STK(1);
+    u32 _o_461 = STK(2);
+    u32 _o_462 = STK(3);
+    u32 _o_463 = STK(4);
+    u32 _o_464 = STK(5);
+    u32 _o_465 = STK(6);
+    u32 _o_466 = STK(7);
+    u32 _o_467 = STK(8);
+    u32 _o_468 = STK(9);
+    u32 _o_469 = STK(10);
+    u32 _o_470 = STK(11);
+    u32 _o_471 = STK(12);
+    u32 _o_472 = STK(13);
+    u32 _o_473 = STK(14);
     u32 _lq_16 = STK(15);
-    u32 _o_380 = STK(16);
-    u32 _f_37 = STK(17);
-    u32 _h_56 = STK(18);
-    u32 _k_22 = STK(19);
-    u32 _o_381 = STK(20);
-    u32 _o_382 = STK(21);
-    u32 _o_383 = STK(22);
-    u32 _h_57 = STK(23);
-    u32 _o_384 = STK(24);
+    u32 _o_474 = STK(16);
+    u32 _f_65 = STK(17);
+    u32 _h_59 = STK(18);
+    u32 _k_32 = STK(19);
+    u32 _o_475 = STK(20);
+    u32 _o_476 = STK(21);
+    u32 _o_477 = STK(22);
+    u32 _h_60 = STK(23);
+    u32 _o_478 = STK(24);
     u32 _nb_13 = STK(25);
-    Term _h_58 = STK(26);
-    Term _x_6 = STK(27);
-    Term _h_55 = r0;
+    Term _h_61 = STK(26);
+    Term _x_23 = STK(27);
+    Term _h_58 = r0;
     WL_OPEN
-    u64 _nd_6 = heap_alloc(e, 5);
-    e.mem[_nd_6 + 0] = _f_36;
-    e.mem[_nd_6 + 1] = _o_366;
-    e.mem[_nd_6 + 2] = _o_367;
-    e.mem[_nd_6 + 3] = _o_368;
-    e.mem[_nd_6 + 4] = _o_369;
-    e.mem[_nd_6 + 5] = _o_370;
-    e.mem[_nd_6 + 6] = _o_371;
-    e.mem[_nd_6 + 7] = _o_372;
-    e.mem[_nd_6 + 8] = _o_373;
-    e.mem[_nd_6 + 9] = _o_374;
-    e.mem[_nd_6 + 10] = _o_375;
-    e.mem[_nd_6 + 11] = _o_376;
-    e.mem[_nd_6 + 12] = _o_377;
-    e.mem[_nd_6 + 13] = _o_378;
-    e.mem[_nd_6 + 14] = _o_379;
-    e.mem[_nd_6 + 15] = _lq_16;
-    e.mem[_nd_6 + 16] = _o_380;
-    e.mem[_nd_6 + 17] = _f_37;
-    e.mem[_nd_6 + 18] = _h_56;
-    e.mem[_nd_6 + 19] = _k_22;
-    e.mem[_nd_6 + 20] = _o_381;
-    e.mem[_nd_6 + 21] = _o_382;
-    e.mem[_nd_6 + 22] = _o_383;
-    e.mem[_nd_6 + 23] = _h_57;
-    e.mem[_nd_6 + 24] = _o_384;
-    e.mem[_nd_6 + 25] = _nb_13;
-    e.mem[_nd_6 + 26] = _h_58;
-    e.mem[_nd_6 + 27] = _x_6;
-    e.mem[_nd_6 + 28] = _h_55;
-    r0 = term_clo(FID_main_c42, _nd_6);
+    u64 _nd_15 = heap_alloc(e, 5);
+    e.mem[_nd_15 + 0] = _f_64;
+    e.mem[_nd_15 + 1] = _o_460;
+    e.mem[_nd_15 + 2] = _o_461;
+    e.mem[_nd_15 + 3] = _o_462;
+    e.mem[_nd_15 + 4] = _o_463;
+    e.mem[_nd_15 + 5] = _o_464;
+    e.mem[_nd_15 + 6] = _o_465;
+    e.mem[_nd_15 + 7] = _o_466;
+    e.mem[_nd_15 + 8] = _o_467;
+    e.mem[_nd_15 + 9] = _o_468;
+    e.mem[_nd_15 + 10] = _o_469;
+    e.mem[_nd_15 + 11] = _o_470;
+    e.mem[_nd_15 + 12] = _o_471;
+    e.mem[_nd_15 + 13] = _o_472;
+    e.mem[_nd_15 + 14] = _o_473;
+    e.mem[_nd_15 + 15] = _lq_16;
+    e.mem[_nd_15 + 16] = _o_474;
+    e.mem[_nd_15 + 17] = _f_65;
+    e.mem[_nd_15 + 18] = _h_59;
+    e.mem[_nd_15 + 19] = _k_32;
+    e.mem[_nd_15 + 20] = _o_475;
+    e.mem[_nd_15 + 21] = _o_476;
+    e.mem[_nd_15 + 22] = _o_477;
+    e.mem[_nd_15 + 23] = _h_60;
+    e.mem[_nd_15 + 24] = _o_478;
+    e.mem[_nd_15 + 25] = _nb_13;
+    e.mem[_nd_15 + 26] = _h_61;
+    e.mem[_nd_15 + 27] = _x_23;
+    e.mem[_nd_15 + 28] = _h_58;
+    r0 = term_clo(FID_main_c54, _nd_15);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c42)
-    Term _f_38 = r0;
-    u32 _o_385 = r1;
-    u32 _o_386 = r2;
-    u32 _o_387 = r3;
-    u32 _o_388 = r4;
-    u32 _o_389 = r5;
-    u32 _o_390 = r6;
-    u32 _o_391 = r7;
-    u32 _o_392 = r8;
-    u32 _o_393 = r9;
-    u32 _o_394 = r10;
-    u32 _o_395 = r11;
-    u32 _o_396 = r12;
-    u32 _o_397 = r13;
-    u32 _o_398 = r14;
+  WL_CASE(FID_main_c54)
+    Term _f_66 = r0;
+    u32 _o_479 = r1;
+    u32 _o_480 = r2;
+    u32 _o_481 = r3;
+    u32 _o_482 = r4;
+    u32 _o_483 = r5;
+    u32 _o_484 = r6;
+    u32 _o_485 = r7;
+    u32 _o_486 = r8;
+    u32 _o_487 = r9;
+    u32 _o_488 = r10;
+    u32 _o_489 = r11;
+    u32 _o_490 = r12;
+    u32 _o_491 = r13;
+    u32 _o_492 = r14;
     u32 _lq_17 = r15;
-    u32 _o_399 = r16;
-    u32 _f_39 = r17;
-    u32 _h_59 = r18;
-    u32 _k_23 = r19;
-    u32 _o_400 = r20;
-    u32 _o_401 = r21;
-    u32 _o_402 = r22;
-    u32 _h_60 = r23;
-    u32 _o_403 = r24;
+    u32 _o_493 = r16;
+    u32 _f_67 = r17;
+    u32 _h_62 = r18;
+    u32 _k_33 = r19;
+    u32 _o_494 = r20;
+    u32 _o_495 = r21;
+    u32 _o_496 = r22;
+    u32 _h_63 = r23;
+    u32 _o_497 = r24;
     u32 _nb_14 = r25;
-    Term _h_61 = r26;
-    Term _x_8 = r27;
-    Term _h_62 = r28;
-    Term _x_7 = r29;
+    Term _h_64 = r26;
+    Term _x_25 = r27;
+    Term _h_65 = r28;
+    Term _x_24 = r29;
     WL_OPEN
-    Term _o_404[1];
-    if (spin_put(e, _o_404, _x_8, _h_62) == 0) {
+    Term _o_498[1];
+    if (spin_put(e, _o_498, _x_25, _h_65) == 0) {
       return 0;
     }
-    u64 _nd_7 = heap_alloc(e, 5);
-    e.mem[_nd_7 + 0] = _f_38;
-    e.mem[_nd_7 + 1] = _o_385;
-    e.mem[_nd_7 + 2] = _o_386;
-    e.mem[_nd_7 + 3] = _o_387;
-    e.mem[_nd_7 + 4] = _o_388;
-    e.mem[_nd_7 + 5] = _o_389;
-    e.mem[_nd_7 + 6] = _o_390;
-    e.mem[_nd_7 + 7] = _o_391;
-    e.mem[_nd_7 + 8] = _o_392;
-    e.mem[_nd_7 + 9] = _o_393;
-    e.mem[_nd_7 + 10] = _o_394;
-    e.mem[_nd_7 + 11] = _o_395;
-    e.mem[_nd_7 + 12] = _o_396;
-    e.mem[_nd_7 + 13] = _o_397;
-    e.mem[_nd_7 + 14] = _o_398;
-    e.mem[_nd_7 + 15] = _lq_17;
-    e.mem[_nd_7 + 16] = _o_399;
-    e.mem[_nd_7 + 17] = _f_39;
-    e.mem[_nd_7 + 18] = _h_59;
-    e.mem[_nd_7 + 19] = _k_23;
-    e.mem[_nd_7 + 20] = _o_400;
-    e.mem[_nd_7 + 21] = _o_401;
-    e.mem[_nd_7 + 22] = _o_402;
-    e.mem[_nd_7 + 23] = _h_60;
-    e.mem[_nd_7 + 24] = _o_403;
-    e.mem[_nd_7 + 25] = _nb_14;
-    e.mem[_nd_7 + 26] = _h_61;
+    u64 _nd_16 = heap_alloc(e, 5);
+    e.mem[_nd_16 + 0] = _f_66;
+    e.mem[_nd_16 + 1] = _o_479;
+    e.mem[_nd_16 + 2] = _o_480;
+    e.mem[_nd_16 + 3] = _o_481;
+    e.mem[_nd_16 + 4] = _o_482;
+    e.mem[_nd_16 + 5] = _o_483;
+    e.mem[_nd_16 + 6] = _o_484;
+    e.mem[_nd_16 + 7] = _o_485;
+    e.mem[_nd_16 + 8] = _o_486;
+    e.mem[_nd_16 + 9] = _o_487;
+    e.mem[_nd_16 + 10] = _o_488;
+    e.mem[_nd_16 + 11] = _o_489;
+    e.mem[_nd_16 + 12] = _o_490;
+    e.mem[_nd_16 + 13] = _o_491;
+    e.mem[_nd_16 + 14] = _o_492;
+    e.mem[_nd_16 + 15] = _lq_17;
+    e.mem[_nd_16 + 16] = _o_493;
+    e.mem[_nd_16 + 17] = _f_67;
+    e.mem[_nd_16 + 18] = _h_62;
+    e.mem[_nd_16 + 19] = _k_33;
+    e.mem[_nd_16 + 20] = _o_494;
+    e.mem[_nd_16 + 21] = _o_495;
+    e.mem[_nd_16 + 22] = _o_496;
+    e.mem[_nd_16 + 23] = _h_63;
+    e.mem[_nd_16 + 24] = _o_497;
+    e.mem[_nd_16 + 25] = _nb_14;
+    e.mem[_nd_16 + 26] = _h_64;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_43 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_43 + 0] = _o_404[0];
-      e.mem[_t_43 + 1] = term_clo(FID_main_c43, _nd_7);
-      e.mem[_t_43 + 2] = _x_7;
-      return term_tsk(FID_IO_bind, _t_43);
+      u64 _t_47 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_47 + 0] = _o_498[0];
+      e.mem[_t_47 + 1] = term_clo(FID_main_c55, _nd_16);
+      e.mem[_t_47 + 2] = _x_24;
+      return term_tsk(FID_IO_bind, _t_47);
     }
-    r0 = _o_404[0];
-    r1 = term_clo(FID_main_c43, _nd_7);
-    r2 = _x_7;
+    r0 = _o_498[0];
+    r1 = term_clo(FID_main_c55, _nd_16);
+    r2 = _x_24;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c43)
-    Term _f_40 = r0;
-    u32 _o_405 = r1;
-    u32 _o_406 = r2;
-    u32 _o_407 = r3;
-    u32 _o_408 = r4;
-    u32 _o_409 = r5;
-    u32 _o_410 = r6;
-    u32 _o_411 = r7;
-    u32 _o_412 = r8;
-    u32 _o_413 = r9;
-    u32 _o_414 = r10;
-    u32 _o_415 = r11;
-    u32 _o_416 = r12;
-    u32 _o_417 = r13;
-    u32 _o_418 = r14;
+  WL_CASE(FID_main_c55)
+    Term _f_68 = r0;
+    u32 _o_499 = r1;
+    u32 _o_500 = r2;
+    u32 _o_501 = r3;
+    u32 _o_502 = r4;
+    u32 _o_503 = r5;
+    u32 _o_504 = r6;
+    u32 _o_505 = r7;
+    u32 _o_506 = r8;
+    u32 _o_507 = r9;
+    u32 _o_508 = r10;
+    u32 _o_509 = r11;
+    u32 _o_510 = r12;
+    u32 _o_511 = r13;
+    u32 _o_512 = r14;
     u32 _lq_18 = r15;
-    u32 _o_419 = r16;
-    u32 _f_41 = r17;
-    u32 _h_63 = r18;
-    u32 _k_24 = r19;
-    u32 _o_420 = r20;
-    u32 _o_421 = r21;
-    u32 _o_422 = r22;
-    u32 _h_64 = r23;
-    u32 _o_423 = r24;
+    u32 _o_513 = r16;
+    u32 _f_69 = r17;
+    u32 _h_66 = r18;
+    u32 _k_34 = r19;
+    u32 _o_514 = r20;
+    u32 _o_515 = r21;
+    u32 _o_516 = r22;
+    u32 _h_67 = r23;
+    u32 _o_517 = r24;
     u32 _nb_15 = r25;
-    Term _h_65 = r26;
-    Term _x_9 = r27;
+    Term _h_68 = r26;
+    Term _x_26 = r27;
     WL_OPEN
-    u64 _nd_8 = heap_alloc(e, 5);
-    e.mem[_nd_8 + 0] = _f_40;
-    e.mem[_nd_8 + 1] = _o_405;
-    e.mem[_nd_8 + 2] = _o_406;
-    e.mem[_nd_8 + 3] = _o_407;
-    e.mem[_nd_8 + 4] = _o_408;
-    e.mem[_nd_8 + 5] = _o_409;
-    e.mem[_nd_8 + 6] = _o_410;
-    e.mem[_nd_8 + 7] = _o_411;
-    e.mem[_nd_8 + 8] = _o_412;
-    e.mem[_nd_8 + 9] = _o_413;
-    e.mem[_nd_8 + 10] = _o_414;
-    e.mem[_nd_8 + 11] = _o_415;
-    e.mem[_nd_8 + 12] = _o_416;
-    e.mem[_nd_8 + 13] = _o_417;
-    e.mem[_nd_8 + 14] = _o_418;
-    e.mem[_nd_8 + 15] = _lq_18;
-    e.mem[_nd_8 + 16] = _o_419;
-    e.mem[_nd_8 + 17] = _f_41;
-    e.mem[_nd_8 + 18] = _h_63;
-    e.mem[_nd_8 + 19] = _k_24;
-    e.mem[_nd_8 + 20] = _o_420;
-    e.mem[_nd_8 + 21] = _o_421;
-    e.mem[_nd_8 + 22] = _o_422;
-    e.mem[_nd_8 + 23] = _h_64;
-    e.mem[_nd_8 + 24] = _o_423;
-    e.mem[_nd_8 + 25] = _nb_15;
-    e.mem[_nd_8 + 26] = _h_65;
-    e.mem[_nd_8 + 27] = _x_9;
-    r0 = term_clo(FID_main_c44, _nd_8);
+    u64 _nd_17 = heap_alloc(e, 5);
+    e.mem[_nd_17 + 0] = _f_68;
+    e.mem[_nd_17 + 1] = _o_499;
+    e.mem[_nd_17 + 2] = _o_500;
+    e.mem[_nd_17 + 3] = _o_501;
+    e.mem[_nd_17 + 4] = _o_502;
+    e.mem[_nd_17 + 5] = _o_503;
+    e.mem[_nd_17 + 6] = _o_504;
+    e.mem[_nd_17 + 7] = _o_505;
+    e.mem[_nd_17 + 8] = _o_506;
+    e.mem[_nd_17 + 9] = _o_507;
+    e.mem[_nd_17 + 10] = _o_508;
+    e.mem[_nd_17 + 11] = _o_509;
+    e.mem[_nd_17 + 12] = _o_510;
+    e.mem[_nd_17 + 13] = _o_511;
+    e.mem[_nd_17 + 14] = _o_512;
+    e.mem[_nd_17 + 15] = _lq_18;
+    e.mem[_nd_17 + 16] = _o_513;
+    e.mem[_nd_17 + 17] = _f_69;
+    e.mem[_nd_17 + 18] = _h_66;
+    e.mem[_nd_17 + 19] = _k_34;
+    e.mem[_nd_17 + 20] = _o_514;
+    e.mem[_nd_17 + 21] = _o_515;
+    e.mem[_nd_17 + 22] = _o_516;
+    e.mem[_nd_17 + 23] = _h_67;
+    e.mem[_nd_17 + 24] = _o_517;
+    e.mem[_nd_17 + 25] = _nb_15;
+    e.mem[_nd_17 + 26] = _h_68;
+    e.mem[_nd_17 + 27] = _x_26;
+    r0 = term_clo(FID_main_c56, _nd_17);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c44)
-    Term _f_42 = r0;
-    u32 _o_424 = r1;
-    u32 _o_425 = r2;
-    u32 _o_426 = r3;
-    u32 _o_427 = r4;
-    u32 _o_428 = r5;
-    u32 _o_429 = r6;
-    u32 _o_430 = r7;
-    u32 _o_431 = r8;
-    u32 _o_432 = r9;
-    u32 _o_433 = r10;
-    u32 _o_434 = r11;
-    u32 _o_435 = r12;
-    u32 _o_436 = r13;
-    u32 _o_437 = r14;
+  WL_CASE(FID_main_c56)
+    Term _f_70 = r0;
+    u32 _o_518 = r1;
+    u32 _o_519 = r2;
+    u32 _o_520 = r3;
+    u32 _o_521 = r4;
+    u32 _o_522 = r5;
+    u32 _o_523 = r6;
+    u32 _o_524 = r7;
+    u32 _o_525 = r8;
+    u32 _o_526 = r9;
+    u32 _o_527 = r10;
+    u32 _o_528 = r11;
+    u32 _o_529 = r12;
+    u32 _o_530 = r13;
+    u32 _o_531 = r14;
     u32 _lq_19 = r15;
-    u32 _o_438 = r16;
-    u32 _f_43 = r17;
-    u32 _h_66 = r18;
-    u32 _k_25 = r19;
-    u32 _o_439 = r20;
-    u32 _o_440 = r21;
-    u32 _o_441 = r22;
-    u32 _h_67 = r23;
-    u32 _o_442 = r24;
+    u32 _o_532 = r16;
+    u32 _f_71 = r17;
+    u32 _h_69 = r18;
+    u32 _k_35 = r19;
+    u32 _o_533 = r20;
+    u32 _o_534 = r21;
+    u32 _o_535 = r22;
+    u32 _h_70 = r23;
+    u32 _o_536 = r24;
     u32 _nb_16 = r25;
-    Term _h_68 = r26;
-    Term _x_11 = r27;
-    Term _x_10 = r28;
+    Term _h_71 = r26;
+    Term _x_28 = r27;
+    Term _x_27 = r28;
     WL_OPEN
-    u64 _nd_9 = heap_alloc(e, 0);
-    e.mem[_nd_9 + 0] = term_ctr(CID_SCon, STAT_OFF + 160);
-    u64 _nd_10 = heap_alloc(e, 5);
-    e.mem[_nd_10 + 0] = _f_42;
-    e.mem[_nd_10 + 1] = _o_424;
-    e.mem[_nd_10 + 2] = _o_425;
-    e.mem[_nd_10 + 3] = _o_426;
-    e.mem[_nd_10 + 4] = _o_427;
-    e.mem[_nd_10 + 5] = _o_428;
-    e.mem[_nd_10 + 6] = _o_429;
-    e.mem[_nd_10 + 7] = _o_430;
-    e.mem[_nd_10 + 8] = _o_431;
-    e.mem[_nd_10 + 9] = _o_432;
-    e.mem[_nd_10 + 10] = _o_433;
-    e.mem[_nd_10 + 11] = _o_434;
-    e.mem[_nd_10 + 12] = _o_435;
-    e.mem[_nd_10 + 13] = _o_436;
-    e.mem[_nd_10 + 14] = _o_437;
-    e.mem[_nd_10 + 15] = _lq_19;
-    e.mem[_nd_10 + 16] = _o_438;
-    e.mem[_nd_10 + 17] = _f_43;
-    e.mem[_nd_10 + 18] = _h_66;
-    e.mem[_nd_10 + 19] = _k_25;
-    e.mem[_nd_10 + 20] = _o_439;
-    e.mem[_nd_10 + 21] = _o_440;
-    e.mem[_nd_10 + 22] = _o_441;
-    e.mem[_nd_10 + 23] = _h_67;
-    e.mem[_nd_10 + 24] = _o_442;
-    e.mem[_nd_10 + 25] = _nb_16;
-    e.mem[_nd_10 + 26] = _h_68;
-    e.mem[_nd_10 + 27] = _x_11;
+    u64 _nd_18 = heap_alloc(e, 0);
+    e.mem[_nd_18 + 0] = term_ctr(CID_SCon, STAT_OFF + 160);
+    u64 _nd_19 = heap_alloc(e, 5);
+    e.mem[_nd_19 + 0] = _f_70;
+    e.mem[_nd_19 + 1] = _o_518;
+    e.mem[_nd_19 + 2] = _o_519;
+    e.mem[_nd_19 + 3] = _o_520;
+    e.mem[_nd_19 + 4] = _o_521;
+    e.mem[_nd_19 + 5] = _o_522;
+    e.mem[_nd_19 + 6] = _o_523;
+    e.mem[_nd_19 + 7] = _o_524;
+    e.mem[_nd_19 + 8] = _o_525;
+    e.mem[_nd_19 + 9] = _o_526;
+    e.mem[_nd_19 + 10] = _o_527;
+    e.mem[_nd_19 + 11] = _o_528;
+    e.mem[_nd_19 + 12] = _o_529;
+    e.mem[_nd_19 + 13] = _o_530;
+    e.mem[_nd_19 + 14] = _o_531;
+    e.mem[_nd_19 + 15] = _lq_19;
+    e.mem[_nd_19 + 16] = _o_532;
+    e.mem[_nd_19 + 17] = _f_71;
+    e.mem[_nd_19 + 18] = _h_69;
+    e.mem[_nd_19 + 19] = _k_35;
+    e.mem[_nd_19 + 20] = _o_533;
+    e.mem[_nd_19 + 21] = _o_534;
+    e.mem[_nd_19 + 22] = _o_535;
+    e.mem[_nd_19 + 23] = _h_70;
+    e.mem[_nd_19 + 24] = _o_536;
+    e.mem[_nd_19 + 25] = _nb_16;
+    e.mem[_nd_19 + 26] = _h_71;
+    e.mem[_nd_19 + 27] = _x_28;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_42 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_42 + 0] = term_clo(FID_IO_get_env, _nd_9);
-      e.mem[_t_42 + 1] = term_clo(FID_main_c45, _nd_10);
-      e.mem[_t_42 + 2] = _x_10;
-      return term_tsk(FID_IO_bind, _t_42);
+      u64 _t_46 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_46 + 0] = term_clo(FID_IO_get_env, _nd_18);
+      e.mem[_t_46 + 1] = term_clo(FID_main_c57, _nd_19);
+      e.mem[_t_46 + 2] = _x_27;
+      return term_tsk(FID_IO_bind, _t_46);
     }
-    r0 = term_clo(FID_IO_get_env, _nd_9);
-    r1 = term_clo(FID_main_c45, _nd_10);
-    r2 = _x_10;
+    r0 = term_clo(FID_IO_get_env, _nd_18);
+    r1 = term_clo(FID_main_c57, _nd_19);
+    r2 = _x_27;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c45)
-    Term _f_44 = r0;
-    u32 _o_443 = r1;
-    u32 _o_444 = r2;
-    u32 _o_445 = r3;
-    u32 _o_446 = r4;
-    u32 _o_447 = r5;
-    u32 _o_448 = r6;
-    u32 _o_449 = r7;
-    u32 _o_450 = r8;
-    u32 _o_451 = r9;
-    u32 _o_452 = r10;
-    u32 _o_453 = r11;
-    u32 _o_454 = r12;
-    u32 _o_455 = r13;
-    u32 _o_456 = r14;
+  WL_CASE(FID_main_c57)
+    Term _f_72 = r0;
+    u32 _o_537 = r1;
+    u32 _o_538 = r2;
+    u32 _o_539 = r3;
+    u32 _o_540 = r4;
+    u32 _o_541 = r5;
+    u32 _o_542 = r6;
+    u32 _o_543 = r7;
+    u32 _o_544 = r8;
+    u32 _o_545 = r9;
+    u32 _o_546 = r10;
+    u32 _o_547 = r11;
+    u32 _o_548 = r12;
+    u32 _o_549 = r13;
+    u32 _o_550 = r14;
     u32 _lq_20 = r15;
-    u32 _o_457 = r16;
-    u32 _f_45 = r17;
-    u32 _h_69 = r18;
-    u32 _k_26 = r19;
-    u32 _o_458 = r20;
-    u32 _o_459 = r21;
-    u32 _o_460 = r22;
-    u32 _h_70 = r23;
-    u32 _o_461 = r24;
+    u32 _o_551 = r16;
+    u32 _f_73 = r17;
+    u32 _h_72 = r18;
+    u32 _k_36 = r19;
+    u32 _o_552 = r20;
+    u32 _o_553 = r21;
+    u32 _o_554 = r22;
+    u32 _h_73 = r23;
+    u32 _o_555 = r24;
     u32 _nb_17 = r25;
-    Term _h_71 = r26;
-    Term _x_13 = r27;
-    Term _x_12 = r28;
+    Term _h_74 = r26;
+    Term _x_30 = r27;
+    Term _x_29 = r28;
     WL_OPEN
-    u32 _o_462 = 0;
-    Term _o_463 = 0;
-    Term _o_464 = 0;
-    if (term_aux(_x_12) == CID_Fail) {
-      _o_462 = 0;
-      u64 _sp_1 = term_loc(_x_12);
-      Term _f_46 = e.mem[_sp_1 + 0];
-      heap_free(e, 0, _sp_1);
-      u64 _sp_2 = term_loc(_f_46);
-      Term _f_47 = e.mem[_sp_2 + 0];
-      Term _f_48 = e.mem[_sp_2 + 1];
-      heap_free(e, 1, _sp_2);
-      _o_463 = _f_47;
-      _o_464 = _f_48;
+    u32 _o_556 = 0;
+    Term _o_557 = 0;
+    Term _o_558 = 0;
+    if (term_aux(_x_29) == CID_Fail) {
+      _o_556 = 0;
+      u64 _sp_4 = term_loc(_x_29);
+      Term _f_74 = e.mem[_sp_4 + 0];
+      heap_free(e, 0, _sp_4);
+      u64 _sp_5 = term_loc(_f_74);
+      Term _f_75 = e.mem[_sp_5 + 0];
+      Term _f_76 = e.mem[_sp_5 + 1];
+      heap_free(e, 1, _sp_5);
+      _o_557 = _f_75;
+      _o_558 = _f_76;
     } else {
-      _o_462 = 1;
-      u64 _sp_3 = term_loc(_x_12);
-      Term _f_49 = e.mem[_sp_3 + 0];
-      heap_free(e, 0, _sp_3);
-      _o_463 = _f_49;
+      _o_556 = 1;
+      u64 _sp_6 = term_loc(_x_29);
+      Term _f_77 = e.mem[_sp_6 + 0];
+      heap_free(e, 0, _sp_6);
+      _o_557 = _f_77;
     }
-    Term _o_465[1];
-    if (spin_is_done(e, _o_465, _o_462, _o_463, _o_464) == 0) {
+    Term _o_559[1];
+    if (spin_is_done(e, _o_559, _o_556, _o_557, _o_558) == 0) {
       return 0;
     }
     if (seq) {
       WL_ROOM(25);
-      STK(0) = _o_443;
-      STK(1) = _o_444;
-      STK(2) = _o_445;
-      STK(3) = _o_446;
-      STK(4) = _o_447;
-      STK(5) = _o_448;
-      STK(6) = _o_449;
-      STK(7) = _o_450;
-      STK(8) = _o_451;
-      STK(9) = _o_452;
-      STK(10) = _o_453;
-      STK(11) = _o_454;
-      STK(12) = _o_455;
-      STK(13) = _o_456;
+      STK(0) = _o_537;
+      STK(1) = _o_538;
+      STK(2) = _o_539;
+      STK(3) = _o_540;
+      STK(4) = _o_541;
+      STK(5) = _o_542;
+      STK(6) = _o_543;
+      STK(7) = _o_544;
+      STK(8) = _o_545;
+      STK(9) = _o_546;
+      STK(10) = _o_547;
+      STK(11) = _o_548;
+      STK(12) = _o_549;
+      STK(13) = _o_550;
       STK(14) = _lq_20;
-      STK(15) = _o_457;
-      STK(16) = _f_45;
-      STK(17) = _h_69;
-      STK(18) = _k_26;
-      STK(19) = _o_458;
-      STK(20) = _o_459;
-      STK(21) = _o_460;
-      STK(22) = _h_70;
-      STK(23) = _o_461;
-      STK(24) = FID_main_k47;
+      STK(15) = _o_551;
+      STK(16) = _f_73;
+      STK(17) = _h_72;
+      STK(18) = _k_36;
+      STK(19) = _o_552;
+      STK(20) = _o_553;
+      STK(21) = _o_554;
+      STK(22) = _h_73;
+      STK(23) = _o_555;
+      STK(24) = FID_main_k59;
       WL_PUSHN(25);
     } else {
-      u64 _t_36 = task_node(e, FID_main_k47, WL_CONT, WL_IDX, 1);
-      e.mem[_t_36 + 0] = _o_443;
-      e.mem[_t_36 + 1] = _o_444;
-      e.mem[_t_36 + 2] = _o_445;
-      e.mem[_t_36 + 3] = _o_446;
-      e.mem[_t_36 + 4] = _o_447;
-      e.mem[_t_36 + 5] = _o_448;
-      e.mem[_t_36 + 6] = _o_449;
-      e.mem[_t_36 + 7] = _o_450;
-      e.mem[_t_36 + 8] = _o_451;
-      e.mem[_t_36 + 9] = _o_452;
-      e.mem[_t_36 + 10] = _o_453;
-      e.mem[_t_36 + 11] = _o_454;
-      e.mem[_t_36 + 12] = _o_455;
-      e.mem[_t_36 + 13] = _o_456;
-      e.mem[_t_36 + 14] = _lq_20;
-      e.mem[_t_36 + 15] = _o_457;
-      e.mem[_t_36 + 16] = _f_45;
-      e.mem[_t_36 + 17] = _h_69;
-      e.mem[_t_36 + 18] = _k_26;
-      e.mem[_t_36 + 19] = _o_458;
-      e.mem[_t_36 + 20] = _o_459;
-      e.mem[_t_36 + 21] = _o_460;
-      e.mem[_t_36 + 22] = _h_70;
-      e.mem[_t_36 + 23] = _o_461;
-      WL_CONT = term_tsk(FID_main_k47, _t_36);
+      u64 _t_40 = task_node(e, FID_main_k59, WL_CONT, WL_IDX, 1);
+      e.mem[_t_40 + 0] = _o_537;
+      e.mem[_t_40 + 1] = _o_538;
+      e.mem[_t_40 + 2] = _o_539;
+      e.mem[_t_40 + 3] = _o_540;
+      e.mem[_t_40 + 4] = _o_541;
+      e.mem[_t_40 + 5] = _o_542;
+      e.mem[_t_40 + 6] = _o_543;
+      e.mem[_t_40 + 7] = _o_544;
+      e.mem[_t_40 + 8] = _o_545;
+      e.mem[_t_40 + 9] = _o_546;
+      e.mem[_t_40 + 10] = _o_547;
+      e.mem[_t_40 + 11] = _o_548;
+      e.mem[_t_40 + 12] = _o_549;
+      e.mem[_t_40 + 13] = _o_550;
+      e.mem[_t_40 + 14] = _lq_20;
+      e.mem[_t_40 + 15] = _o_551;
+      e.mem[_t_40 + 16] = _f_73;
+      e.mem[_t_40 + 17] = _h_72;
+      e.mem[_t_40 + 18] = _k_36;
+      e.mem[_t_40 + 19] = _o_552;
+      e.mem[_t_40 + 20] = _o_553;
+      e.mem[_t_40 + 21] = _o_554;
+      e.mem[_t_40 + 22] = _h_73;
+      e.mem[_t_40 + 23] = _o_555;
+      WL_CONT = term_tsk(FID_main_k59, _t_40);
       WL_IDX = 24;
     }
     if (!DEVICE && !seq && fid_nofk(FID_batch_loop)) {
-      u64 _t_37 = task_node(e, FID_batch_loop, WL_CONT, WL_IDX, 0);
-      e.mem[_t_37 + 0] = ((u64)(_nb_17));
-      e.mem[_t_37 + 1] = _h_71;
-      e.mem[_t_37 + 2] = 0ull;
-      e.mem[_t_37 + 3] = _o_443;
-      e.mem[_t_37 + 4] = _o_444;
-      e.mem[_t_37 + 5] = _o_445;
-      e.mem[_t_37 + 6] = _o_446;
-      e.mem[_t_37 + 7] = _o_447;
-      e.mem[_t_37 + 8] = _o_448;
-      e.mem[_t_37 + 9] = _o_449;
-      e.mem[_t_37 + 10] = _o_450;
-      e.mem[_t_37 + 11] = _o_451;
-      e.mem[_t_37 + 12] = _o_452;
-      e.mem[_t_37 + 13] = _o_453;
-      e.mem[_t_37 + 14] = _o_454;
-      e.mem[_t_37 + 15] = _o_455;
-      e.mem[_t_37 + 16] = _o_456;
-      e.mem[_t_37 + 17] = _lq_20;
-      e.mem[_t_37 + 18] = _o_457;
-      e.mem[_t_37 + 19] = _f_45;
-      e.mem[_t_37 + 20] = _h_69;
-      e.mem[_t_37 + 21] = _k_26;
-      e.mem[_t_37 + 22] = _o_458;
-      e.mem[_t_37 + 23] = _o_459;
-      e.mem[_t_37 + 24] = _o_460;
-      e.mem[_t_37 + 25] = _h_70;
-      e.mem[_t_37 + 26] = _o_461;
-      e.mem[_t_37 + 27] = (u32)_o_465[0];
-      e.mem[_t_37 + 28] = _x_13;
-      e.mem[_t_37 + 29] = _f_44;
-      e.mem[_t_37 + 30] = term_pak(CID_Nil, 0);
-      return term_tsk(FID_batch_loop, _t_37);
+      u64 _t_41 = task_node(e, FID_batch_loop, WL_CONT, WL_IDX, 0);
+      e.mem[_t_41 + 0] = ((u64)(_nb_17));
+      e.mem[_t_41 + 1] = _h_74;
+      e.mem[_t_41 + 2] = 0ull;
+      e.mem[_t_41 + 3] = _o_537;
+      e.mem[_t_41 + 4] = _o_538;
+      e.mem[_t_41 + 5] = _o_539;
+      e.mem[_t_41 + 6] = _o_540;
+      e.mem[_t_41 + 7] = _o_541;
+      e.mem[_t_41 + 8] = _o_542;
+      e.mem[_t_41 + 9] = _o_543;
+      e.mem[_t_41 + 10] = _o_544;
+      e.mem[_t_41 + 11] = _o_545;
+      e.mem[_t_41 + 12] = _o_546;
+      e.mem[_t_41 + 13] = _o_547;
+      e.mem[_t_41 + 14] = _o_548;
+      e.mem[_t_41 + 15] = _o_549;
+      e.mem[_t_41 + 16] = _o_550;
+      e.mem[_t_41 + 17] = _lq_20;
+      e.mem[_t_41 + 18] = _o_551;
+      e.mem[_t_41 + 19] = _f_73;
+      e.mem[_t_41 + 20] = _h_72;
+      e.mem[_t_41 + 21] = _k_36;
+      e.mem[_t_41 + 22] = _o_552;
+      e.mem[_t_41 + 23] = _o_553;
+      e.mem[_t_41 + 24] = _o_554;
+      e.mem[_t_41 + 25] = _h_73;
+      e.mem[_t_41 + 26] = _o_555;
+      e.mem[_t_41 + 27] = (u32)_o_559[0];
+      e.mem[_t_41 + 28] = _x_30;
+      e.mem[_t_41 + 29] = _f_72;
+      e.mem[_t_41 + 30] = term_pak(CID_Nil, 0);
+      return term_tsk(FID_batch_loop, _t_41);
     }
     r0 = ((u64)(_nb_17));
-    r1 = _h_71;
+    r1 = _h_74;
     r2 = 0ull;
-    r3 = _o_443;
-    r4 = _o_444;
-    r5 = _o_445;
-    r6 = _o_446;
-    r7 = _o_447;
-    r8 = _o_448;
-    r9 = _o_449;
-    r10 = _o_450;
-    r11 = _o_451;
-    r12 = _o_452;
-    r13 = _o_453;
-    r14 = _o_454;
-    r15 = _o_455;
-    r16 = _o_456;
+    r3 = _o_537;
+    r4 = _o_538;
+    r5 = _o_539;
+    r6 = _o_540;
+    r7 = _o_541;
+    r8 = _o_542;
+    r9 = _o_543;
+    r10 = _o_544;
+    r11 = _o_545;
+    r12 = _o_546;
+    r13 = _o_547;
+    r14 = _o_548;
+    r15 = _o_549;
+    r16 = _o_550;
     r17 = _lq_20;
-    r18 = _o_457;
-    r19 = _f_45;
-    r20 = _h_69;
-    r21 = _k_26;
-    r22 = _o_458;
-    r23 = _o_459;
-    r24 = _o_460;
-    r25 = _h_70;
-    r26 = _o_461;
-    r27 = (u32)_o_465[0];
-    r28 = _x_13;
-    r29 = _f_44;
+    r18 = _o_551;
+    r19 = _f_73;
+    r20 = _h_72;
+    r21 = _k_36;
+    r22 = _o_552;
+    r23 = _o_553;
+    r24 = _o_554;
+    r25 = _h_73;
+    r26 = _o_555;
+    r27 = (u32)_o_559[0];
+    r28 = _x_30;
+    r29 = _f_72;
     r30 = term_pak(CID_Nil, 0);
     WL_JMP(FID_batch_loop);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_k47)
+  WL_CASE(FID_main_k59)
     WL_POPN(24);
-    u32 _o_466 = STK(0);
-    u32 _o_467 = STK(1);
-    u32 _o_468 = STK(2);
-    u32 _o_469 = STK(3);
-    u32 _o_470 = STK(4);
-    u32 _o_471 = STK(5);
-    u32 _o_472 = STK(6);
-    u32 _o_473 = STK(7);
-    u32 _o_474 = STK(8);
-    u32 _o_475 = STK(9);
-    u32 _o_476 = STK(10);
-    u32 _o_477 = STK(11);
-    u32 _o_478 = STK(12);
-    u32 _o_479 = STK(13);
+    u32 _o_560 = STK(0);
+    u32 _o_561 = STK(1);
+    u32 _o_562 = STK(2);
+    u32 _o_563 = STK(3);
+    u32 _o_564 = STK(4);
+    u32 _o_565 = STK(5);
+    u32 _o_566 = STK(6);
+    u32 _o_567 = STK(7);
+    u32 _o_568 = STK(8);
+    u32 _o_569 = STK(9);
+    u32 _o_570 = STK(10);
+    u32 _o_571 = STK(11);
+    u32 _o_572 = STK(12);
+    u32 _o_573 = STK(13);
     u32 _lq_21 = STK(14);
-    u32 _o_480 = STK(15);
-    u32 _f_50 = STK(16);
-    u32 _h_73 = STK(17);
-    u32 _k_27 = STK(18);
-    u32 _o_481 = STK(19);
-    u32 _o_482 = STK(20);
-    u32 _o_483 = STK(21);
-    u32 _h_74 = STK(22);
-    u32 _o_484 = STK(23);
-    Term _h_72 = r0;
+    u32 _o_574 = STK(15);
+    u32 _f_78 = STK(16);
+    u32 _h_76 = STK(17);
+    u32 _k_37 = STK(18);
+    u32 _o_575 = STK(19);
+    u32 _o_576 = STK(20);
+    u32 _o_577 = STK(21);
+    u32 _h_77 = STK(22);
+    u32 _o_578 = STK(23);
+    Term _h_75 = r0;
     WL_OPEN
-    u64 _nd_11 = heap_alloc(e, 5);
-    e.mem[_nd_11 + 0] = _o_466;
-    e.mem[_nd_11 + 1] = _o_467;
-    e.mem[_nd_11 + 2] = _o_468;
-    e.mem[_nd_11 + 3] = _o_469;
-    e.mem[_nd_11 + 4] = _o_470;
-    e.mem[_nd_11 + 5] = _o_471;
-    e.mem[_nd_11 + 6] = _o_472;
-    e.mem[_nd_11 + 7] = _o_473;
-    e.mem[_nd_11 + 8] = _o_474;
-    e.mem[_nd_11 + 9] = _o_475;
-    e.mem[_nd_11 + 10] = _o_476;
-    e.mem[_nd_11 + 11] = _o_477;
-    e.mem[_nd_11 + 12] = _o_478;
-    e.mem[_nd_11 + 13] = _o_479;
-    e.mem[_nd_11 + 14] = _lq_21;
-    e.mem[_nd_11 + 15] = _o_480;
-    e.mem[_nd_11 + 16] = _f_50;
-    e.mem[_nd_11 + 17] = _h_73;
-    e.mem[_nd_11 + 18] = _k_27;
-    e.mem[_nd_11 + 19] = _o_481;
-    e.mem[_nd_11 + 20] = _o_482;
-    e.mem[_nd_11 + 21] = _o_483;
-    e.mem[_nd_11 + 22] = _h_74;
-    e.mem[_nd_11 + 23] = _o_484;
-    e.mem[_nd_11 + 24] = _h_72;
-    r0 = term_clo(FID_main_c48, _nd_11);
+    u64 _nd_20 = heap_alloc(e, 5);
+    e.mem[_nd_20 + 0] = _o_560;
+    e.mem[_nd_20 + 1] = _o_561;
+    e.mem[_nd_20 + 2] = _o_562;
+    e.mem[_nd_20 + 3] = _o_563;
+    e.mem[_nd_20 + 4] = _o_564;
+    e.mem[_nd_20 + 5] = _o_565;
+    e.mem[_nd_20 + 6] = _o_566;
+    e.mem[_nd_20 + 7] = _o_567;
+    e.mem[_nd_20 + 8] = _o_568;
+    e.mem[_nd_20 + 9] = _o_569;
+    e.mem[_nd_20 + 10] = _o_570;
+    e.mem[_nd_20 + 11] = _o_571;
+    e.mem[_nd_20 + 12] = _o_572;
+    e.mem[_nd_20 + 13] = _o_573;
+    e.mem[_nd_20 + 14] = _lq_21;
+    e.mem[_nd_20 + 15] = _o_574;
+    e.mem[_nd_20 + 16] = _f_78;
+    e.mem[_nd_20 + 17] = _h_76;
+    e.mem[_nd_20 + 18] = _k_37;
+    e.mem[_nd_20 + 19] = _o_575;
+    e.mem[_nd_20 + 20] = _o_576;
+    e.mem[_nd_20 + 21] = _o_577;
+    e.mem[_nd_20 + 22] = _h_77;
+    e.mem[_nd_20 + 23] = _o_578;
+    e.mem[_nd_20 + 24] = _h_75;
+    r0 = term_clo(FID_main_c60, _nd_20);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c48)
-    u32 _o_485 = r0;
-    u32 _o_486 = r1;
-    u32 _o_487 = r2;
-    u32 _o_488 = r3;
-    u32 _o_489 = r4;
-    u32 _o_490 = r5;
-    u32 _o_491 = r6;
-    u32 _o_492 = r7;
-    u32 _o_493 = r8;
-    u32 _o_494 = r9;
-    u32 _o_495 = r10;
-    u32 _o_496 = r11;
-    u32 _o_497 = r12;
-    u32 _o_498 = r13;
+  WL_CASE(FID_main_c60)
+    u32 _o_579 = r0;
+    u32 _o_580 = r1;
+    u32 _o_581 = r2;
+    u32 _o_582 = r3;
+    u32 _o_583 = r4;
+    u32 _o_584 = r5;
+    u32 _o_585 = r6;
+    u32 _o_586 = r7;
+    u32 _o_587 = r8;
+    u32 _o_588 = r9;
+    u32 _o_589 = r10;
+    u32 _o_590 = r11;
+    u32 _o_591 = r12;
+    u32 _o_592 = r13;
     u32 _lq_22 = r14;
-    u32 _o_499 = r15;
-    u32 _f_51 = r16;
-    u32 _h_75 = r17;
-    u32 _k_28 = r18;
-    u32 _o_500 = r19;
-    u32 _o_501 = r20;
-    u32 _o_502 = r21;
-    u32 _h_76 = r22;
-    u32 _o_503 = r23;
-    Term _h_77 = r24;
-    Term _x_14 = r25;
+    u32 _o_593 = r15;
+    u32 _f_79 = r16;
+    u32 _h_78 = r17;
+    u32 _k_38 = r18;
+    u32 _o_594 = r19;
+    u32 _o_595 = r20;
+    u32 _o_596 = r21;
+    u32 _h_79 = r22;
+    u32 _o_597 = r23;
+    Term _h_80 = r24;
+    Term _x_31 = r25;
     WL_OPEN
-    u64 _nd_12 = heap_alloc(e, 5);
-    e.mem[_nd_12 + 0] = _o_485;
-    e.mem[_nd_12 + 1] = _o_486;
-    e.mem[_nd_12 + 2] = _o_487;
-    e.mem[_nd_12 + 3] = _o_488;
-    e.mem[_nd_12 + 4] = _o_489;
-    e.mem[_nd_12 + 5] = _o_490;
-    e.mem[_nd_12 + 6] = _o_491;
-    e.mem[_nd_12 + 7] = _o_492;
-    e.mem[_nd_12 + 8] = _o_493;
-    e.mem[_nd_12 + 9] = _o_494;
-    e.mem[_nd_12 + 10] = _o_495;
-    e.mem[_nd_12 + 11] = _o_496;
-    e.mem[_nd_12 + 12] = _o_497;
-    e.mem[_nd_12 + 13] = _o_498;
-    e.mem[_nd_12 + 14] = _lq_22;
-    e.mem[_nd_12 + 15] = _o_499;
-    e.mem[_nd_12 + 16] = _f_51;
-    e.mem[_nd_12 + 17] = _h_75;
-    e.mem[_nd_12 + 18] = _k_28;
-    e.mem[_nd_12 + 19] = _o_500;
-    e.mem[_nd_12 + 20] = _o_501;
-    e.mem[_nd_12 + 21] = _o_502;
-    e.mem[_nd_12 + 22] = _h_76;
-    e.mem[_nd_12 + 23] = _o_503;
+    u64 _nd_21 = heap_alloc(e, 5);
+    e.mem[_nd_21 + 0] = _o_579;
+    e.mem[_nd_21 + 1] = _o_580;
+    e.mem[_nd_21 + 2] = _o_581;
+    e.mem[_nd_21 + 3] = _o_582;
+    e.mem[_nd_21 + 4] = _o_583;
+    e.mem[_nd_21 + 5] = _o_584;
+    e.mem[_nd_21 + 6] = _o_585;
+    e.mem[_nd_21 + 7] = _o_586;
+    e.mem[_nd_21 + 8] = _o_587;
+    e.mem[_nd_21 + 9] = _o_588;
+    e.mem[_nd_21 + 10] = _o_589;
+    e.mem[_nd_21 + 11] = _o_590;
+    e.mem[_nd_21 + 12] = _o_591;
+    e.mem[_nd_21 + 13] = _o_592;
+    e.mem[_nd_21 + 14] = _lq_22;
+    e.mem[_nd_21 + 15] = _o_593;
+    e.mem[_nd_21 + 16] = _f_79;
+    e.mem[_nd_21 + 17] = _h_78;
+    e.mem[_nd_21 + 18] = _k_38;
+    e.mem[_nd_21 + 19] = _o_594;
+    e.mem[_nd_21 + 20] = _o_595;
+    e.mem[_nd_21 + 21] = _o_596;
+    e.mem[_nd_21 + 22] = _h_79;
+    e.mem[_nd_21 + 23] = _o_597;
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_41 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_41 + 0] = _h_77;
-      e.mem[_t_41 + 1] = term_clo(FID_main_c49, _nd_12);
-      e.mem[_t_41 + 2] = _x_14;
-      return term_tsk(FID_IO_bind, _t_41);
+      u64 _t_45 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_45 + 0] = _h_80;
+      e.mem[_t_45 + 1] = term_clo(FID_main_c61, _nd_21);
+      e.mem[_t_45 + 2] = _x_31;
+      return term_tsk(FID_IO_bind, _t_45);
     }
-    r0 = _h_77;
-    r1 = term_clo(FID_main_c49, _nd_12);
-    r2 = _x_14;
+    r0 = _h_80;
+    r1 = term_clo(FID_main_c61, _nd_21);
+    r2 = _x_31;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c49)
-    u32 _o_504 = r0;
-    u32 _o_505 = r1;
-    u32 _o_506 = r2;
-    u32 _o_507 = r3;
-    u32 _o_508 = r4;
-    u32 _o_509 = r5;
-    u32 _o_510 = r6;
-    u32 _o_511 = r7;
-    u32 _o_512 = r8;
-    u32 _o_513 = r9;
-    u32 _o_514 = r10;
-    u32 _o_515 = r11;
-    u32 _o_516 = r12;
-    u32 _o_517 = r13;
+  WL_CASE(FID_main_c61)
+    u32 _o_598 = r0;
+    u32 _o_599 = r1;
+    u32 _o_600 = r2;
+    u32 _o_601 = r3;
+    u32 _o_602 = r4;
+    u32 _o_603 = r5;
+    u32 _o_604 = r6;
+    u32 _o_605 = r7;
+    u32 _o_606 = r8;
+    u32 _o_607 = r9;
+    u32 _o_608 = r10;
+    u32 _o_609 = r11;
+    u32 _o_610 = r12;
+    u32 _o_611 = r13;
     u32 _lq_23 = r14;
-    u32 _o_518 = r15;
-    u32 _f_52 = r16;
-    u32 _h_78 = r17;
-    u32 _k_29 = r18;
-    u32 _o_519 = r19;
-    u32 _o_520 = r20;
-    u32 _o_521 = r21;
-    u32 _h_79 = r22;
-    u32 _o_522 = r23;
-    Term _x_15 = r24;
+    u32 _o_612 = r15;
+    u32 _f_80 = r16;
+    u32 _h_81 = r17;
+    u32 _k_39 = r18;
+    u32 _o_613 = r19;
+    u32 _o_614 = r20;
+    u32 _o_615 = r21;
+    u32 _h_82 = r22;
+    u32 _o_616 = r23;
+    Term _x_32 = r24;
     WL_OPEN
-    u64 _sp_4 = term_loc(_x_15);
-    Term _f_53 = e.mem[_sp_4 + 0];
-    Term _f_54 = e.mem[_sp_4 + 1];
-    Term _f_55 = e.mem[_sp_4 + 2];
-    heap_free(e, 2, _sp_4);
-    Term _o_523[1];
-    if (spin_run_maxs(e, _o_523, _o_504, _o_505, _o_506, _o_507, _o_508, _o_509, _o_510, _o_511, _o_512, _o_513, _o_514, _o_515, _o_516, _o_517, _lq_23, _o_518, _f_52, _h_78, _k_29, _o_519, _o_520, _o_521, _h_79, _o_522) == 0) {
+    u64 _sp_7 = term_loc(_x_32);
+    Term _f_81 = e.mem[_sp_7 + 0];
+    Term _f_82 = e.mem[_sp_7 + 1];
+    Term _f_83 = e.mem[_sp_7 + 2];
+    heap_free(e, 2, _sp_7);
+    Term _o_617[1];
+    if (spin_run_maxs(e, _o_617, _o_598, _o_599, _o_600, _o_601, _o_602, _o_603, _o_604, _o_605, _o_606, _o_607, _o_608, _o_609, _o_610, _o_611, _lq_23, _o_612, _f_80, _h_81, _k_39, _o_613, _o_614, _o_615, _h_82, _o_616) == 0) {
       return 0;
     }
-    Term _o_524[1];
-    if (spin_run_n(e, _o_524, _o_504, _o_505, _o_506, _o_507, _o_508, _o_509, _o_510, _o_511, _o_512, _o_513, _o_514, _o_515, _o_516, _o_517, _lq_23, _o_518, _f_52, _h_78, _k_29, _o_519, _o_520, _o_521, _h_79, _o_522) == 0) {
+    Term _o_618[1];
+    if (spin_run_n(e, _o_618, _o_598, _o_599, _o_600, _o_601, _o_602, _o_603, _o_604, _o_605, _o_606, _o_607, _o_608, _o_609, _o_610, _o_611, _lq_23, _o_612, _f_80, _h_81, _k_39, _o_613, _o_614, _o_615, _h_82, _o_616) == 0) {
       return 0;
     }
-    Term _o_525[1];
-    if (spin_run_maxs(e, _o_525, _o_504, _o_505, _o_506, _o_507, _o_508, _o_509, _o_510, _o_511, _o_512, _o_513, _o_514, _o_515, _o_516, _o_517, _lq_23, _o_518, _f_52, _h_78, _k_29, _o_519, _o_520, _o_521, _h_79, _o_522) == 0) {
+    Term _o_619[1];
+    if (spin_run_maxs(e, _o_619, _o_598, _o_599, _o_600, _o_601, _o_602, _o_603, _o_604, _o_605, _o_606, _o_607, _o_608, _o_609, _o_610, _o_611, _lq_23, _o_612, _f_80, _h_81, _k_39, _o_613, _o_614, _o_615, _h_82, _o_616) == 0) {
       return 0;
     }
-    u32 _s_0 = U32_BIN((u32)_o_523[0], !=, 0ull);
+    u32 _s_0 = U32_BIN((u32)_o_617[0], !=, 0ull);
     if (_s_0 == 1) {
-      Term _o_526[1];
-      if (spin_rows_rev(e, _o_526, _f_55, term_pak(CID_Nil, 0)) == 0) {
+      Term _o_620[1];
+      if (spin_rows_rev(e, _o_620, _f_83, term_pak(CID_Nil, 0)) == 0) {
         return 0;
       }
-      Term _o_527[1];
-      if (spin_pf_sel_select(e, _o_527, (u32)_o_524[0], (u32)_o_525[0], _o_526[0]) == 0) {
+      Term _o_621[1];
+      if (spin_pf_sel_select(e, _o_621, (u32)_o_618[0], (u32)_o_619[0], _o_620[0]) == 0) {
         return 0;
       }
       if (seq) {
         WL_ROOM(1);
-        STK(0) = FID_main_k51;
+        STK(0) = FID_main_k63;
         WL_PUSHN(1);
       } else {
-        u64 _t_38 = task_node(e, FID_main_k51, WL_CONT, WL_IDX, 1);
-        WL_CONT = term_tsk(FID_main_k51, _t_38);
+        u64 _t_42 = task_node(e, FID_main_k63, WL_CONT, WL_IDX, 1);
+        WL_CONT = term_tsk(FID_main_k63, _t_42);
         WL_IDX = 0;
       }
       if (!DEVICE && !seq && fid_nofk(FID_write_rows)) {
-        u64 _t_39 = task_node(e, FID_write_rows, WL_CONT, WL_IDX, 0);
-        e.mem[_t_39 + 0] = _o_527[0];
-        e.mem[_t_39 + 1] = _f_53;
-        e.mem[_t_39 + 2] = _f_54;
-        return term_tsk(FID_write_rows, _t_39);
+        u64 _t_43 = task_node(e, FID_write_rows, WL_CONT, WL_IDX, 0);
+        e.mem[_t_43 + 0] = _o_621[0];
+        e.mem[_t_43 + 1] = _f_81;
+        e.mem[_t_43 + 2] = _f_82;
+        return term_tsk(FID_write_rows, _t_43);
       }
-      r0 = _o_527[0];
-      r1 = _f_53;
-      r2 = _f_54;
+      r0 = _o_621[0];
+      r1 = _f_81;
+      r2 = _f_82;
       WL_JMP(FID_write_rows);
     } else {
-      term_sink(e, _f_55);
-      Term _o_529[1];
-      if (spin_close_wf(e, _o_529, _f_53, _f_54) == 0) {
+      term_sink(e, _f_83);
+      Term _o_623[1];
+      if (spin_close_wf(e, _o_623, _f_81, _f_82) == 0) {
         return 0;
       }
-      r0 = _o_529[0];
+      r0 = _o_623[0];
       WL_RETN(1);
     }
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_k51)
-    Term _h_80 = r0;
+  WL_CASE(FID_main_k63)
+    Term _h_83 = r0;
     WL_OPEN
-    u64 _nd_13 = heap_alloc(e, 0);
-    e.mem[_nd_13 + 0] = _h_80;
-    r0 = term_clo(FID_main_c52, _nd_13);
+    u64 _nd_22 = heap_alloc(e, 0);
+    e.mem[_nd_22 + 0] = _h_83;
+    r0 = term_clo(FID_main_c64, _nd_22);
     WL_RETN(1);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c52)
-    Term _h_81 = r0;
-    Term _x_16 = r1;
+  WL_CASE(FID_main_c64)
+    Term _h_84 = r0;
+    Term _x_33 = r1;
     WL_OPEN
     if (!DEVICE && !seq && fid_nofk(FID_IO_bind)) {
-      u64 _t_40 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
-      e.mem[_t_40 + 0] = _h_81;
-      e.mem[_t_40 + 1] = term_clo(FID_main_c53, 0);
-      e.mem[_t_40 + 2] = _x_16;
-      return term_tsk(FID_IO_bind, _t_40);
+      u64 _t_44 = task_node(e, FID_IO_bind, WL_CONT, WL_IDX, 0);
+      e.mem[_t_44 + 0] = _h_84;
+      e.mem[_t_44 + 1] = term_clo(FID_main_c65, 0);
+      e.mem[_t_44 + 2] = _x_33;
+      return term_tsk(FID_IO_bind, _t_44);
     }
-    r0 = _h_81;
-    r1 = term_clo(FID_main_c53, 0);
-    r2 = _x_16;
+    r0 = _h_84;
+    r1 = term_clo(FID_main_c65, 0);
+    r2 = _x_33;
     WL_JMP(FID_IO_bind);
   }}
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_main_c53)
-    Term _x_17 = r0;
+  WL_CASE(FID_main_c65)
+    Term _x_34 = r0;
     WL_OPEN
-    u64 _sp_5 = term_loc(_x_17);
-    Term _f_56 = e.mem[_sp_5 + 0];
-    Term _f_57 = e.mem[_sp_5 + 1];
-    heap_free(e, 1, _sp_5);
-    Term _o_528[1];
-    if (spin_close_wf(e, _o_528, _f_56, _f_57) == 0) {
+    u64 _sp_8 = term_loc(_x_34);
+    Term _f_84 = e.mem[_sp_8 + 0];
+    Term _f_85 = e.mem[_sp_8 + 1];
+    heap_free(e, 1, _sp_8);
+    Term _o_622[1];
+    if (spin_close_wf(e, _o_622, _f_84, _f_85) == 0) {
       return 0;
     }
-    r0 = _o_528[0];
+    r0 = _o_622[0];
     WL_RETN(1);
   }}
 #endif
@@ -26634,6 +28219,30 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     e.mem[_nd_0 + 0] = _text_0;
     e.mem[_nd_0 + 1] = _k_0;
     r0 = term_ctr(CID_IO_print_err, _nd_0);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_IO_now)
+    Term _k_0 = r0;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 0);
+    e.mem[_nd_0 + 0] = _k_0;
+    r0 = term_ctr(CID_IO_now, _nd_0);
+    WL_RETN(1);
+  }}
+#endif
+
+#if !DEVICE
+  WL_CASE(FID_IO_get_env)
+    Term _name_0 = r0;
+    Term _k_0 = r1;
+    WL_OPEN
+    u64 _nd_0 = heap_alloc(e, 1);
+    e.mem[_nd_0 + 0] = _name_0;
+    e.mem[_nd_0 + 1] = _k_0;
+    r0 = term_ctr(CID_IO_get_env, _nd_0);
     WL_RETN(1);
   }}
 #endif
@@ -26682,19 +28291,6 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
 #endif
 
 #if !DEVICE
-  WL_CASE(FID_IO_get_env)
-    Term _name_0 = r0;
-    Term _k_0 = r1;
-    WL_OPEN
-    u64 _nd_0 = heap_alloc(e, 1);
-    e.mem[_nd_0 + 0] = _name_0;
-    e.mem[_nd_0 + 1] = _k_0;
-    r0 = term_ctr(CID_IO_get_env, _nd_0);
-    WL_RETN(1);
-  }}
-#endif
-
-#if !DEVICE
   WL_CASE(FID_File_write_bytes)
     Term _file_0 = r0;
     Term _data_0 = r1;
@@ -26705,17 +28301,6 @@ static Term work_loop(Env e, DEV Term* sp, Term t, u32 seq) {
     e.mem[_nd_0 + 1] = _data_0;
     e.mem[_nd_0 + 2] = _k_0;
     r0 = term_ctr(CID_File_write_bytes, _nd_0);
-    WL_RETN(1);
-  }}
-#endif
-
-#if !DEVICE
-  WL_CASE(FID_IO_now)
-    Term _k_0 = r0;
-    WL_OPEN
-    u64 _nd_0 = heap_alloc(e, 0);
-    e.mem[_nd_0 + 0] = _k_0;
-    r0 = term_ctr(CID_IO_now, _nd_0);
     WL_RETN(1);
   }}
 #endif
@@ -28475,6 +30060,33 @@ Term io_print_err_run(Env e, Term* f, IoWork* w) {
 static void __attribute__((constructor)) io_print_err_use(void) {
   io_eff(CID_IO_print_err, io_print_err_run);
 }
+// IO
+// ==
+
+Term io_now_run(Env e, Term* f, IoWork* w) {
+  return (Term)(io_tick() / 1000000);
+}
+
+static void __attribute__((constructor)) io_now_use(void) {
+  io_eff(CID_IO_now, io_now_run);
+}
+// IO
+// ==
+
+Term io_get_env_run(Env e, Term* f, IoWork* w) {
+  uint64_t n = 0;
+  char* name = io_cstr(e, f[0], &n);
+  // getenv("A=B") may match the entry "A=B=C" and answer part of A's value.
+  const char* got = io_nul(name, n) || strchr(name, '=') != NULL ? NULL
+    : getenv(name);
+  free(name);
+  return got == NULL ? io_fail(e, ENOENT, NULL)
+    : io_done(e, io_str(e, got, strlen(got)));
+}
+
+static void __attribute__((constructor)) io_get_env_use(void) {
+  io_eff(CID_IO_get_env, io_get_env_run);
+}
 // File
 // ====
 
@@ -28858,23 +30470,6 @@ static void __attribute__((constructor)) file_read_at_use(void) {
 }
 
 #endif
-// IO
-// ==
-
-Term io_get_env_run(Env e, Term* f, IoWork* w) {
-  uint64_t n = 0;
-  char* name = io_cstr(e, f[0], &n);
-  // getenv("A=B") may match the entry "A=B=C" and answer part of A's value.
-  const char* got = io_nul(name, n) || strchr(name, '=') != NULL ? NULL
-    : getenv(name);
-  free(name);
-  return got == NULL ? io_fail(e, ENOENT, NULL)
-    : io_done(e, io_str(e, got, strlen(got)));
-}
-
-static void __attribute__((constructor)) io_get_env_use(void) {
-  io_eff(CID_IO_get_env, io_get_env_run);
-}
 // File
 // ====
 
@@ -28976,16 +30571,6 @@ static void __attribute__((constructor)) file_write_at_use(void) {
 }
 
 #endif
-// IO
-// ==
-
-Term io_now_run(Env e, Term* f, IoWork* w) {
-  return (Term)(io_tick() / 1000000);
-}
-
-static void __attribute__((constructor)) io_now_use(void) {
-  io_eff(CID_IO_now, io_now_run);
-}
 
 
 // Main
